@@ -59,6 +59,13 @@ and ends hard, and every place is a little harder than the one before.
    godot --headless --path . --script tools/balance.gd -- campaign ../hakawy-packs/packs new 1
    ```
 
+   And to hold the big nights as they are after 12 nights, with everything that can be hired, with
+   one thing, and with nothing:
+
+   ```bash
+   godot --headless --path . --script tools/balance.gd -- parties 12
+   ```
+
 5. Commit and push `packs/` and `dist/` together. The game reads `dist/` on the `main` branch, so a
    pack is live as soon as it is pushed. Never delete or replace a zip that was pushed.
    Push to another branch first: the checks on GitHub say if something is wrong.
@@ -75,12 +82,19 @@ and ends hard, and every place is a little harder than the one before.
 | `upgrades.json` | things for the shop: `name`, `note`, a price for each level, the `effect` of one level, and `look` if it can be seen in the café. `nights` says how many nights must be won before each level, `shelf` is `tools`, `menu` or `decor`, `adds` is a drink that guests order everywhere from then on, and `needs` are other things that must be bought first |
 | `things.json` | decoration for the café: where each piece stands and the simple shapes it is made of |
 | `moves.json` | what the rival across the street does `after` so many won nights: `talk`, a `question` and two or three `choices`. An answer brings `money`, `fame` and `street` at once, and may have a `later` too. One answer must cost nothing |
+| `parties.json` | big nights: whoever books the whole café for one evening. `talk` and the answers to `yes`, `more`, `less` and `no`; the `price`, and what `each_night` adds to it; `picks`, the acts that can be hired, and the one they `loves`; the `banner` and four `colors`; the `hosts` and the `stand` on the stage, in metres from its middle with the guests at +z; the `moment` everybody waits for, a `beat` to hit or things to `touch_all`; and how it ends, `happy` or `sad` |
+| `acts.json` | who or what can be hired for a big night: the `part` of the price it costs, the `joy` it brings, its `people` with what they hold, or a `stand`. An act has words to `cheer` with and something that flies, `throws`. What is there the whole night `is_extra` |
+| `lands.json` | what the way through a place looks like on the map, by the id of the place: the `ground` (`street`, `sand` or `field`), `water` on one side or not, the sights `beside` the way, and the one `far` away at its end |
+| `sights.json` | sights for the map, such as a palm or a lighthouse: how `wide` they are, in metres from the middle, and the simple shapes they are made of |
+| `stations.json` | live stations for the radio: a `name` and a `url` that starts with `https://` and sends mp3. Ask the station first |
 | `street.json`, `stages.json` | the rival himself, and the stages of the café. Only one pack can have each, and the game brings both |
 | `art/upgrades/<id>` | icon of something in the shop |
 | `art/places/<id>_day`, `_night` | pictures of the street |
 | `art/people/<id>.person` and `.webp` | the 3D body and the portrait of a new person |
 | `art/drinks/<id>` | icon of a new drink |
 | `sound/<night>-<line>.mp3` | recorded lines |
+| `sound/cards/<card>-<line>.mp3` | recorded lines between two nights: `party-birthday-1`, `move-tea_war-1` |
+| `sound/parties/` | for a big night `<party>-song`, `-poem`, `-happy` and `-sad`, for an act `<act>-hi`, `-song` and `-bye` |
 
 A pack adds things. It cannot change what another pack brought, and it holds no code.
 
