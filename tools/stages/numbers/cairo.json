@@ -1,0 +1,98 @@
+{
+	"cairo-01": {
+		"combo": 9,
+		"count": 10,
+		"happy": 96,
+		"income": 353,
+		"patience": 1.418,
+		"reward": 94
+	},
+	"cairo-02": {
+		"combo": 10,
+		"count": 260,
+		"happy": 96,
+		"income": 569,
+		"patience": 1.26,
+		"reward": 143
+	},
+	"cairo-03": {
+		"combo": 13,
+		"count": 18,
+		"happy": 96,
+		"income": 883,
+		"patience": 1.176,
+		"reward": 221
+	},
+	"cairo-04": {
+		"combo": 14,
+		"count": 2,
+		"happy": 79,
+		"income": 692,
+		"patience": 0.521,
+		"reward": 173
+	},
+	"cairo-05": {
+		"combo": 16,
+		"count": 18,
+		"happy": 72,
+		"income": 849,
+		"patience": 0.521,
+		"reward": 207
+	},
+	"cairo-06": {
+		"combo": 19,
+		"count": 10,
+		"happy": 79,
+		"income": 1172,
+		"patience": 0.569,
+		"reward": 297
+	},
+	"cairo-07": {
+		"combo": 18,
+		"count": 2,
+		"happy": 66,
+		"income": 948,
+		"patience": 0.521,
+		"reward": 245
+	},
+	"cairo-08": {
+		"combo": 23,
+		"count": 67,
+		"happy": 77,
+		"income": 1293,
+		"patience": 0.573,
+		"reward": 311
+	},
+	"cairo-09": {
+		"combo": 22,
+		"count": 37,
+		"happy": 78,
+		"income": 1338,
+		"patience": 0.569,
+		"reward": 312
+	},
+	"cairo-10": {
+		"combo": 21,
+		"count": 2,
+		"happy": 72,
+		"income": 1114,
+		"patience": 0.526,
+		"reward": 264
+	},
+	"cairo-11": {
+		"combo": 22,
+		"count": 770,
+		"happy": 69,
+		"income": 1325,
+		"patience": 0.521,
+		"reward": 299
+	},
+	"cairo-12": {
+		"combo": 21,
+		"count": 5,
+		"happy": 70,
+		"income": 1672,
+		"patience": 0.478,
+		"reward": 342
+	}
+}

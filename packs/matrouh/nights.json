@@ -1,0 +1,484 @@
+[
+	{
+		"id": "matrouh-01",
+		"place": "matrouh",
+		"title": "أول ليلة في مطروح",
+		"time": "day",
+		"talk": [
+			["kahr", "مرحبتين! نورتوا مطروح."],
+			["boss", "وصلنا مطروح يا ولاد! بلد جديدة، ورزق جديد. نفرش الترابيزات ونبتدي على هدوء."],
+			["waiter", "المية هنا لونها فيروزي، افتكرتها شربات العريس!"],
+			["coal", "الفحم والع. سمّوا الله."]
+		],
+		"question": "نبتدي إزاي؟",
+		"choices": [
+			{
+				"text": "كوباية ترحيب لكل زبون",
+				"note": "بتكلف 500 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "أول كوباية علينا، والتانية عليكم!"],
+				"effect": {"cost": 500, "fame": 6, "patience": 1.12}
+			},
+			{"text": "نبتدي على خفيف", "note": "من غير مصاريف، والبقشيش أعلى شوية", "reply": ["boss", "على خفيف، بس بابتسامة."], "effect": {"tips": 1.12}}
+		],
+		"shop": "الزيتون",
+		"reward": 1600,
+		"goal": {"kind": "sell", "count": 10, "text": "عرّف الناس على كباب: قدّم {orders} منه", "drink": "kebab"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.45,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "kebab", "kebab", "kebab", "shisha"],
+			"people": ["n1", "dj", "n3", "n6", "n4", "hurry", "miser", "dither", "kahr"],
+			"events": [],
+			"combo": 29,
+			"happy": 82
+		}
+	},
+	{
+		"id": "matrouh-02",
+		"place": "matrouh",
+		"title": "ذوّاق جنب شاطئ عجيبة",
+		"time": "day",
+		"talk": [
+			["hurry", "فيه واحد لفّ قهاوي مطروح كلها، وماعجبوش ولا كوباية."],
+			["boss", "يبقى لسه ماجاش هنا."],
+			["hurry", "هو جاي النهارده. والصبّة لازم تكون على الخط بالظبط."],
+			["waiter", "أنا هاخد نفسي من دلوقتي، وأطلّعه بكرة."]
+		],
+		"question": "نقابل الذوّاق إزاي؟",
+		"choices": [
+			{"text": "نصبّ على مهلنا", "note": "الناس تستنى أكتر", "reply": ["boss", "المزاج مايتكروتش."], "effect": {"patience": 1.18}},
+			{"text": "نورّيه الشغل", "note": "البقشيش يزيد 10%", "reply": ["waiter", "اتفرّج يا أستاذ، بس ماترمش."], "effect": {"tips": 1.1}}
+		],
+		"shop": "السمّاك",
+		"reward": 1150,
+		"goal": {"kind": "perfect", "count": 4, "text": "صبّ {drinks} مظبوطين بإيدك"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.93,
+			"patience": 0.282,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "sahlab", "mint", "kebab"],
+			"people": ["regular", "miser", "n1", "n4", "n3", "seller", "hurry", "amthal", "kahr"],
+			"events": [],
+			"combo": 29,
+			"happy": 87
+		}
+	},
+	{
+		"id": "matrouh-03",
+		"place": "matrouh",
+		"title": "النور قطع عند شاطئ عجيبة",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! مطروح كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "اللب السيوي ده بيخلص، والحكاية لسه في أولها."]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 500 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 500}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "الخوص",
+		"reward": 1150,
+		"goal": {"kind": "lost", "count": 1, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 2.56,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "kebab", "shisha"],
+			"people": ["n1", "seller", "dj", "n5", "n4", "regular", "n2", "hurry", "kahr"],
+			"events": [{"kind": "dark", "at": 31}, {"kind": "dark", "at": 54}],
+			"combo": 28,
+			"happy": 84
+		}
+	},
+	{
+		"id": "matrouh-04",
+		"place": "matrouh",
+		"title": "فرح جنب شاطئ عجيبة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["groom", "فرحي الليلة جنب شاطئ عجيبة! والمعازيم كلهم هيعدّوا عليكم!"],
+			["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
+			["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."],
+			["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]
+		],
+		"question": "نهادي العريس بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للمعازيم",
+				"note": "بتكلف 500 ج، والسمعة تعلى",
+				"reply": ["bride", "تسلم إيديكم. ده أحلى من التورتة."],
+				"effect": {"cost": 500, "fame": 5, "patience": 1.05}
+			},
+			{"text": "زغرودة وبس", "note": "البقشيش يزيد 15%", "reply": ["regular", "لولولولي! دي مني أنا."], "effect": {"tips": 1.15}}
+		],
+		"shop": "البازار",
+		"reward": 1500,
+		"goal": {"kind": "tips", "count": 1500, "text": "نقوط الفرح: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 2.8,
+			"patience": 0.282,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "kebab", "shisha"],
+			"people": ["n6", "dither", "seller", "n1", "n2", "n3", "amthal", "miser", "kahr"],
+			"events": [{"kind": "drum", "at": 44}],
+			"combo": 30,
+			"happy": 85
+		}
+	},
+	{
+		"id": "matrouh-05",
+		"place": "matrouh",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند شاطئ عجيبة! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 430 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 430, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "الغوص",
+		"reward": 950,
+		"goal": {"kind": "run", "count": 15, "text": "اخدم {tables} ورا بعض من غير عياط"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 1.82,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "kebab"],
+			"people": ["amthal", "n1", "n4", "seller", "miser", "dj", "dither", "n5", "kahr"],
+			"events": [{"kind": "ball", "at": 21}, {"kind": "cat", "at": 31}, {"kind": "bus", "at": 42}],
+			"combo": 21,
+			"happy": 79
+		}
+	},
+	{
+		"id": "matrouh-06",
+		"place": "matrouh",
+		"title": "المعزة الهربانة",
+		"time": "day",
+		"talk": [
+			["kahr", "حد شاف معزة؟ بيضا، وليها دقن، ونظرتها مش مريحة."],
+			["waiter", "شفتها! كانت بتقرا المنيو."],
+			["boss", "تقرا براحتها، بس ماتطلبش. وماتقربش من الطلبات."],
+			["amthal", "المعزة الجعانة تحلم بسوق الشاي."]
+		],
+		"question": "نعمل إيه في المعزة؟",
+		"choices": [
+			{
+				"text": "نحط لها برسيم بره",
+				"note": "بتكلف 550 ج، والناس تتفرج وتستنى",
+				"reply": ["kahr", "كده هتعتبركم أهلها."],
+				"effect": {"cost": 550, "patience": 1.18}
+			},
+			{"text": "زيكا يحرس الصينية", "note": "زيكا أسرع 12%", "reply": ["waiter", "أنا والمعزة، واحد فينا بس اللي هيروّح."], "effect": {"speed": 0.12}}
+		],
+		"shop": "اللب",
+		"reward": 1250,
+		"goal": {"kind": "joy", "count": 75, "text": "خلّي رضا الناس فوق {n}% رغم المعزة"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 2.43,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "mint", "kebab", "shisha"],
+			"people": ["regular", "n1", "n4", "seller", "hurry", "miser", "n6", "dither", "kahr"],
+			"events": [{"kind": "goat", "at": 26}, {"kind": "goat", "at": 44}, {"kind": "coal", "at": 62}],
+			"combo": 29,
+			"happy": 79
+		}
+	},
+	{
+		"id": "matrouh-07",
+		"place": "matrouh",
+		"title": "خميس مطروح",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في مطروح يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "البدوي",
+		"reward": 1400,
+		"goal": {"kind": "money", "count": 3700, "text": "اجمع {n} ج في سهرة الخميس"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 2.42,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "lebb", "shisha"],
+			"people": ["amthal", "regular", "n3", "dither", "n5", "dj", "n6", "miser", "kahr"],
+			"events": [{"kind": "ball", "at": 45}, {"kind": "coal", "at": 75}],
+			"combo": 39,
+			"happy": 83
+		}
+	},
+	{
+		"id": "matrouh-08",
+		"place": "matrouh",
+		"title": "بدرية في مطروح",
+		"time": "night",
+		"talk": [
+			["guest", "مطروح وحشاني! جاية أغني لأهلها، بس أول حاجة: كوباية مظبوطة."],
+			["waiter", "يا ست الكل، الكوباية بتلبس وجاية."],
+			["regular", "صوتها يخلّي شاطئ عجيبة يهتز!"],
+			["boss", "محدش يخلّيها تستنى. دي لو زعلت، البلد كلها تزعل."]
+		],
+		"question": "نستقبلها إزاي؟",
+		"choices": [
+			{
+				"text": "ورد على الترابيزة",
+				"note": "بتكلف 470 ج، والسمعة تعلى",
+				"reply": ["guest", "ورد بلدي! الله على الذوق."],
+				"effect": {"cost": 470, "fame": 6, "patience": 1.05}
+			},
+			{"text": "نهدّي القهوة", "note": "الناس تستنى أكتر", "reply": ["coal", "هسسس.. الست هتقول آه."], "effect": {"patience": 1.15}}
+		],
+		"shop": "النعناع",
+		"reward": 1050,
+		"goal": {"kind": "vip", "count": 14, "text": "بدرية ماتستناش أكتر من {n} ثانية"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 2.42,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "sahlab", "lebb"],
+			"people": ["hurry", "dither", "dj", "regular", "n2", "n4", "seller", "n6", "kahr"],
+			"events": [{"kind": "goat", "at": 32}, {"kind": "dark", "at": 55}],
+			"vip": {"who": "guest", "after": 3},
+			"combo": 30,
+			"happy": 80
+		}
+	},
+	{
+		"id": "matrouh-09",
+		"place": "matrouh",
+		"title": "مهرجان سيوة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["amthal", "اللي مايحضرش مهرجان سيوة، يبقى ماعاشش في مطروح!"],
+			["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
+			["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."],
+			["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]
+		],
+		"question": "نستعد للزحمة إزاي؟",
+		"choices": [
+			{"text": "نار زيادة", "note": "طلب زيادة على النار في نفس الوقت", "reply": ["coal", "النار جاهزة، والمروحة في إيدي."], "effect": {"stoves": 1}},
+			{
+				"text": "مشروب على الماشي",
+				"note": "بتكلف 700 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "اشرب وانت واقف، وزقّ وانت ماشي!"],
+				"effect": {"cost": 700, "patience": 1.2}
+			}
+		],
+		"shop": "الشماسي",
+		"reward": 1200,
+		"goal": {"kind": "serve", "count": 52, "text": "اخدم {orders}، ومايمشيش أكتر من 3", "lost_max": 3},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 1.81,
+			"patience": 0.282,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "mint", "lebb", "shisha"],
+			"people": ["n6", "n2", "regular", "n5", "dj", "amthal", "dither", "seller", "kahr"],
+			"events": [{"kind": "dark", "at": 25}, {"kind": "cat", "at": 42}, {"kind": "drum", "at": 56}, {"kind": "coal", "at": 77}],
+			"combo": 35,
+			"happy": 83
+		}
+	},
+	{
+		"id": "matrouh-10",
+		"place": "matrouh",
+		"title": "الفحم رطب",
+		"time": "night",
+		"mood": "rain",
+		"talk": [
+			["coal", "يا معلمة، المطرة دخلت المخزن. الفحم كله بيعيّط."],
+			["boss", "وإنت بتقول لي دلوقتي؟ ده الناس على الباب!"],
+			["coal", "أنا هولّعه، بس كل شوية هيطفي. عايز حد يهفّ معايا."],
+			["waiter", "أنا بنفخ في الشوربة وبتبرد. تفتكر ينفع؟"]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "نشتري شكارة ناشفة",
+				"note": "بتكلف 650 ج، وطلب زيادة على النار",
+				"reply": ["seller", "ناشفة زي قلب عم قرني."],
+				"effect": {"cost": 650, "stoves": 1}
+			},
+			{
+				"text": "نصبّر الناس بحكاية",
+				"note": "الناس تستنى أكتر",
+				"reply": ["amthal", "عندي حكاية من أيام ما الفحم كان ألماظ."],
+				"effect": {"patience": 1.2}
+			}
+		],
+		"shop": "روميل",
+		"reward": 1000,
+		"goal": {"kind": "lost", "count": 1, "text": "الفحم رطب. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 90,
+			"tables": 5,
+			"gap": 2.89,
+			"patience": 0.282,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.45,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "lebb", "shisha"],
+			"people": ["hurry", "miser", "n6", "n4", "dj", "regular", "amthal", "seller", "kahr"],
+			"events": [{"kind": "hawi", "at": 24}, {"kind": "goat", "at": 39}, {"kind": "coal", "at": 54}, {"kind": "coal", "at": 69}],
+			"combo": 31,
+			"happy": 78
+		}
+	},
+	{
+		"id": "matrouh-11",
+		"place": "matrouh",
+		"title": "ضيوف شاطئ عجيبة",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند شاطئ عجيبة، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "سيوة",
+		"reward": 1300,
+		"goal": {"kind": "sell", "count": 13, "text": "السياح عايزين لب: قدّم {orders} منه", "drink": "lebb"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 2.77,
+			"patience": 0.282,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "lebb", "lebb", "lebb", "shisha"],
+			"people": ["n4", "n5", "n6", "dither", "n3", "dj", "n2", "seller", "kahr"],
+			"events": [{"kind": "wind", "at": 24}, {"kind": "inspector", "at": 41}, {"kind": "cat", "at": 56}, {"kind": "bus", "at": 70}],
+			"combo": 28,
+			"happy": 74
+		}
+	},
+	{
+		"id": "matrouh-12",
+		"place": "matrouh",
+		"title": "المهندس عادل رجّع النور",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["kahr", "أنا اللي بركّب آخر عمود نور في الخريطة. بعده البحر، وبعد البحر الناس بتنوّر لوحدها."],
+			["seller", "وأنا جاي أبيع آخر كشاف. بعد كده هشتغل إيه؟"],
+			["coal", "بعد كده تقعد معانا، زي كل الناس."],
+			["boss", "سبعة وعشرين محافظة، وكل قهوة فتحناها لسه منوّرة. الليلة ننوّر الأخيرة."]
+		],
+		"question": "ننوّر إزاي؟",
+		"choices": [
+			{
+				"text": "فوانيس من كل محافظة",
+				"note": "الضلمة ماتضايقش حد، والناس تستنى أكتر",
+				"reply": ["seller", "الفوانيس دي أنا اللي بعتها لكم. كلها!"],
+				"effect": {"torch": 1, "patience": 1.14}
+			},
+			{"text": "نستنى العمود ونحتفل", "note": "مكافأة 4200 ج لو كسبت", "reply": ["kahr", "تلاتة.. اتنين.. واحد.. نوّرت!"], "effect": {"bonus": 4200}}
+		],
+		"shop": "عجيبة",
+		"reward": 1350,
+		"goal": {"kind": "serve", "count": 66, "text": "اخدم {orders}، والنور راجع"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 2.4,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "lebb", "shisha"],
+			"people": ["n5", "n1", "hurry", "miser", "n6", "seller", "n4", "regular"],
+			"events": [{"kind": "ball", "at": 30}, {"kind": "dark", "at": 50}, {"kind": "goat", "at": 70}, {"kind": "wind", "at": 91}],
+			"vip": {"who": "kahr", "after": 3},
+			"combo": 39,
+			"happy": 76
+		}
+	}
+]

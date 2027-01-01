@@ -1,0 +1,4 @@
+{
+	"mokas": {"name": "مكسرات", "price": 40, "time": 1.4, "cup": "bowl", "color": "b07a48"},
+	"basbosa": {"name": "بسبوسة", "price": 46, "time": 1.8, "cup": "slice", "color": "d8963a"}
+}

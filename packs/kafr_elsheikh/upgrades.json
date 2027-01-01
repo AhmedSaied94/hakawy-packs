@@ -1,0 +1,21 @@
+{
+	"make_rozlaban": {
+		"name": "رز بلبن",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 50 ج",
+		"shelf": "menu",
+		"adds": "rozlaban",
+		"prices": [6400],
+		"nights": [74],
+		"effect": {"tips": 1.01},
+		"needs": {"case": 2}
+	},
+	"make_moz": {
+		"name": "موز بلبن",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 40 ج",
+		"shelf": "menu",
+		"adds": "moz",
+		"prices": [8200],
+		"nights": [79],
+		"effect": {"tips": 1.01}
+	}
+}

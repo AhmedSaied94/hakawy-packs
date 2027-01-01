@@ -1,0 +1,481 @@
+[
+	{
+		"id": "giza-01",
+		"place": "giza",
+		"title": "أول ليلة في الجيزة",
+		"time": "day",
+		"talk": [
+			["star", "يا مية مسا على الفراعنة!"],
+			["boss", "وصلنا الجيزة يا ولاد! بلد جديدة، ورزق جديد. نفرش الترابيزات ونبتدي على هدوء."],
+			["waiter", "أنا سألت الهرم مبني من إمتى، قالوا لي من قبل ما عم قرني يدفع حساب."],
+			["coal", "الفحم والع. سمّوا الله."]
+		],
+		"question": "نبتدي إزاي؟",
+		"choices": [
+			{
+				"text": "كوباية ترحيب لكل زبون",
+				"note": "بتكلف 155 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "أول كوباية علينا، والتانية عليكم!"],
+				"effect": {"cost": 155, "fame": 6, "patience": 1.12}
+			},
+			{"text": "نبتدي على خفيف", "note": "من غير مصاريف، والبقشيش أعلى شوية", "reply": ["boss", "على خفيف، بس بابتسامة."], "effect": {"tips": 1.12}}
+		],
+		"shop": "الكشري",
+		"reward": 480,
+		"goal": {"kind": "sell", "count": 8, "text": "عرّف الناس على حواوشي: قدّم {orders} منه", "drink": "hawawshi"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.75,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "hawawshi", "hawawshi", "hawawshi"],
+			"people": ["n3", "n4", "amthal", "dj", "seller", "n2", "n6", "miser", "star"],
+			"events": [],
+			"combo": 21,
+			"happy": 77
+		}
+	},
+	{
+		"id": "giza-02",
+		"place": "giza",
+		"title": "خميس الجيزة",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في الجيزة يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "البازار",
+		"reward": 550,
+		"goal": {"kind": "run", "count": 25, "text": "اخدم {tables} ورا بعض في السهرة"},
+		"shift": {
+			"seconds": 120,
+			"tables": 3,
+			"gap": 3.74,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "mint", "hawawshi", "shisha"],
+			"people": ["n5", "seller", "miser", "n1", "amthal", "dither", "n3", "hurry", "star"],
+			"events": [{"kind": "ball", "at": 59}],
+			"combo": 28,
+			"happy": 83
+		}
+	},
+	{
+		"id": "giza-03",
+		"place": "giza",
+		"title": "ذوّاق جنب الأهرامات",
+		"time": "day",
+		"talk": [
+			["hurry", "فيه واحد لفّ قهاوي الجيزة كلها، وماعجبوش ولا كوباية."],
+			["boss", "يبقى لسه ماجاش هنا."],
+			["hurry", "هو جاي النهارده. والصبّة لازم تكون على الخط بالظبط."],
+			["waiter", "أنا هاخد نفسي من دلوقتي، وأطلّعه بكرة."]
+		],
+		"question": "نقابل الذوّاق إزاي؟",
+		"choices": [
+			{"text": "نصبّ على مهلنا", "note": "الناس تستنى أكتر", "reply": ["boss", "المزاج مايتكروتش."], "effect": {"patience": 1.18}},
+			{"text": "نورّيه الشغل", "note": "البقشيش يزيد 10%", "reply": ["waiter", "اتفرّج يا أستاذ، بس ماترمش."], "effect": {"tips": 1.1}}
+		],
+		"shop": "العطور",
+		"reward": 360,
+		"goal": {"kind": "perfect", "count": 3, "text": "صبّ {drinks} مظبوطين بإيدك"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 4.48,
+			"patience": 0.438,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "sahlab", "mint", "hawawshi", "shisha"],
+			"people": ["regular", "dither", "hurry", "n1", "n3", "miser", "dj", "n6", "star"],
+			"events": [],
+			"combo": 21,
+			"happy": 80
+		}
+	},
+	{
+		"id": "giza-04",
+		"place": "giza",
+		"title": "المفتشة في الجيزة",
+		"time": "day",
+		"talk": [
+			["n2", "الحقوا! دكتورة نجلاء بتاعة الصحة في الجيزة، ومعاها الدفتر!"],
+			["boss", "إحنا نضاف. بس زيكا، شيل الجورب ده من على الشباك."],
+			["waiter", "ده مش جورب، ده فلتر القهوة.. كان."],
+			["seha", "أنا سمعت الجملة دي. وكتبتها."]
+		],
+		"question": "نستعد للمفتشة إزاي؟",
+		"choices": [
+			{
+				"text": "ننضّف القهوة كلها",
+				"note": "الوقت يقل 6 ثواني، والناس تستنى أكتر",
+				"reply": ["coal", "أنا لمّعت الفحم كمان."],
+				"effect": {"seconds": -6, "patience": 1.18}
+			},
+			{
+				"text": "زيكا يلبس يونيفورم",
+				"note": "زيكا أسرع 10%، والبقشيش يزيد",
+				"reply": ["waiter", "الياقة بتخنق، بس الهيبة هيبة."],
+				"effect": {"speed": 0.1, "tips": 1.08}
+			}
+		],
+		"shop": "الحلواني",
+		"reward": 410,
+		"goal": {"kind": "lost", "count": 2, "text": "المفتشة بتعدّ: مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.73,
+			"patience": 0.368,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "hawawshi", "shisha"],
+			"people": ["n5", "n4", "n2", "seller", "amthal", "n6", "n3", "regular", "star"],
+			"events": [{"kind": "inspector", "at": 35}, {"kind": "cat", "at": 57}],
+			"combo": 19,
+			"happy": 68
+		}
+	},
+	{
+		"id": "giza-05",
+		"place": "giza",
+		"title": "النور قطع عند الأهرامات",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! الجيزة كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "السياح بيتصوروا مع الجمل، والجمل عايز بقشيش أكتر مني!"]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 160 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 160}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "العصير",
+		"reward": 360,
+		"goal": {"kind": "serve", "count": 26, "text": "اخدم {orders}، والنور رايح جاي"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.91,
+			"patience": 0.438,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "hawawshi", "shisha"],
+			"people": ["dj", "n3", "n4", "amthal", "miser", "regular", "n2", "hurry", "star"],
+			"events": [{"kind": "dark", "at": 29}, {"kind": "dark", "at": 52}],
+			"combo": 21,
+			"happy": 74
+		}
+	},
+	{
+		"id": "giza-06",
+		"place": "giza",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "الجمّال",
+		"reward": 600,
+		"goal": {"kind": "lost", "count": 2, "text": "محدش يقوم في نص الأغنية: مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 3.72,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "hawawshi", "shisha"],
+			"people": ["dither", "n5", "n2", "hurry", "n6", "regular", "n4", "n1", "star"],
+			"events": [{"kind": "dark", "at": 66}],
+			"combo": 30,
+			"happy": 81
+		}
+	},
+	{
+		"id": "giza-07",
+		"place": "giza",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند الأهرامات! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 145 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 145, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "التحف",
+		"reward": 300,
+		"goal": {"kind": "serve", "count": 26, "text": "اخدم {orders} قبل ما الأتوبيس يمشي"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.79,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "feshar", "shisha"],
+			"people": ["dither", "seller", "n4", "n5", "n1", "regular", "dj", "n6", "star"],
+			"events": [{"kind": "ball", "at": 22}, {"kind": "bus", "at": 37}],
+			"combo": 14,
+			"happy": 66
+		}
+	},
+	{
+		"id": "giza-08",
+		"place": "giza",
+		"title": "نجم السيما عند الهرم",
+		"time": "day",
+		"talk": [
+			["star", "سكوت.. هنصوّر! المشهد: البطل بيشرب شاي قدام الهرم."],
+			["waiter", "وأنا دوري إيه؟"],
+			["star", "إنت الصينية."],
+			["boss", "يصوّر براحته، بس كل إعادة بكوباية جديدة، وكل كوباية بحساب."]
+		],
+		"question": "المشهد يتصوّر إزاي؟",
+		"choices": [
+			{"text": "زيكا كومبارس", "note": "البقشيش يزيد 25%", "reply": ["waiter", "أنا مشهور! حد يقول لأمي!"], "effect": {"tips": 1.25}},
+			{
+				"text": "كرسي النجم في الضل",
+				"note": "بتكلف 160 ج، والناس تستنى أكتر",
+				"reply": ["star", "أخيرًا قهوة فاهمة يعني إيه نجم."],
+				"effect": {"cost": 160, "patience": 1.15}
+			}
+		],
+		"shop": "الفطاطري",
+		"reward": 390,
+		"goal": {"kind": "money", "count": 1000, "text": "اجمع {n} ج قبل ما المخرج يقول ستوب"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.71,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "lemon", "feshar", "shisha"],
+			"people": ["regular", "n3", "seller", "n1", "dj", "n2", "n5", "miser"],
+			"events": [{"kind": "bus", "at": 34}, {"kind": "cat", "at": 55}],
+			"vip": {"who": "star", "after": 3, "double": true},
+			"combo": 23,
+			"happy": 72
+		}
+	},
+	{
+		"id": "giza-09",
+		"place": "giza",
+		"title": "فرح جنب الأهرامات",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["groom", "فرحي الليلة جنب الأهرامات! والمعازيم كلهم هيعدّوا عليكم!"],
+			["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
+			["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."],
+			["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]
+		],
+		"question": "نهادي العريس بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للمعازيم",
+				"note": "بتكلف 180 ج، والسمعة تعلى",
+				"reply": ["bride", "تسلم إيديكم. ده أحلى من التورتة."],
+				"effect": {"cost": 180, "fame": 5, "patience": 1.05}
+			},
+			{"text": "زغرودة وبس", "note": "البقشيش يزيد 15%", "reply": ["regular", "لولولولي! دي مني أنا."], "effect": {"tips": 1.15}}
+		],
+		"shop": "المصوّراتي",
+		"reward": 500,
+		"goal": {"kind": "drum", "count": 11, "text": "اضرب {hits} مظبوطة على الطبلة مع الزفة"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 4.27,
+			"patience": 0.478,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "sahlab", "feshar", "shisha"],
+			"people": ["dj", "n4", "miser", "n1", "dither", "n2", "n3", "n5", "star"],
+			"events": [{"kind": "drum", "at": 13}],
+			"combo": 23,
+			"happy": 66
+		}
+	},
+	{
+		"id": "giza-10",
+		"place": "giza",
+		"title": "سوق الجيزة",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 280 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 280}}
+		],
+		"shop": "البردي",
+		"reward": 340,
+		"goal": {"kind": "tips", "count": 145, "text": "التجار جيبهم مليان: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.89,
+			"patience": 0.521,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "feshar", "shisha"],
+			"people": ["n5", "miser", "seller", "hurry", "dither", "n3", "n6", "amthal", "star"],
+			"events": [{"kind": "ball", "at": 46}],
+			"combo": 20,
+			"happy": 69
+		}
+	},
+	{
+		"id": "giza-11",
+		"place": "giza",
+		"title": "تحدي القهوة القديمة",
+		"time": "night",
+		"talk": [
+			["seller", "القهوة القديمة اللي على الناصية بتقول إنكم بطيئين!"],
+			["waiter", "بطيئين؟! أنا رديت قبل ما يخلّصوا الجملة!"],
+			["boss", "الرد بالشغل. ترابيزة ورا ترابيزة، ومن غير غلطة."],
+			["miser", "أنا هقعد نص الوقت هنا ونصه هناك، وأشوف مين أرخص."]
+		],
+		"question": "نكسب التحدي بإيه؟",
+		"choices": [
+			{"text": "بالسرعة", "note": "زيكا أسرع 18%", "reply": ["waiter", "قولوا للقهوة القديمة تستنى الهوا اللي ورايا."], "effect": {"speed": 0.18}},
+			{"text": "بالمزاج", "note": "البقشيش يزيد 25%", "reply": ["boss", "السرعة بتتنسي. المزاج لأ."], "effect": {"tips": 1.25}}
+		],
+		"shop": "الفرن",
+		"reward": 320,
+		"goal": {"kind": "run", "count": 14, "text": "اخدم {tables} ورا بعض من غير ما حد يمشي"},
+		"shift": {
+			"seconds": 62,
+			"tables": 5,
+			"gap": 2.78,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "feshar", "shisha"],
+			"people": ["n4", "n1", "regular", "n6", "n2", "seller", "n3", "miser", "star"],
+			"events": [{"kind": "cat", "at": 29}],
+			"combo": 18,
+			"happy": 69
+		}
+	},
+	{
+		"id": "giza-12",
+		"place": "giza",
+		"title": "سهرة الوداع",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["star", "تمشوا إزاي؟ ده أنا لسه بتعلّم أسامي الكوبايات!"],
+			["boss", "القهوة هتفضل مفتوحة. إحنا بس رايحين نفتح أختها."],
+			["amthal", "اللي يشرب من إيد زيكا، لازم يرجع يشرب تاني."],
+			["waiter", "المثل ده لسه طالع حالًا، بس عجبني."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "على الطبلة",
+				"note": "البقشيش يزيد 35%، بس الناس أقل صبر",
+				"reply": ["dj", "أخيرًا حد طلب الطبلة!"],
+				"effect": {"tips": 1.35, "patience": 0.92}
+			},
+			{"text": "على الرواق", "note": "الناس تستنى أكتر", "reply": ["regular", "رواق.. كلمة حلوة في سني."], "effect": {"patience": 1.16}}
+		],
+		"shop": "الاستراحة",
+		"reward": 550,
+		"goal": {"kind": "joy", "count": 64, "text": "خلّي رضا الناس كلها فوق {n}%"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 3.7,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "feshar"],
+			"people": ["dj", "n6", "n3", "n5", "regular", "dither", "miser", "n1", "star"],
+			"events": [{"kind": "cat", "at": 45}, {"kind": "drum", "at": 79}],
+			"combo": 30,
+			"happy": 73
+		}
+	}
+]

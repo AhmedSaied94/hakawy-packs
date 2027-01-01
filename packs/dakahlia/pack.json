@@ -1,0 +1,6 @@
+{
+	"id": "dakahlia",
+	"version": 1,
+	"title": "الدقهلية",
+	"needs": {"cairo": 1}
+}

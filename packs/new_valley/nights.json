@@ -1,0 +1,475 @@
+[
+	{
+		"id": "new_valley-01",
+		"place": "new_valley",
+		"title": "صباح الخير يا الوادي الجديد",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["nub2", "أنا اللي قلت لهم. يا هلا بيكم في الواحة، الضل والمية!"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 600 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 600, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "البلح",
+		"reward": 1200,
+		"goal": {"kind": "sell", "count": 9, "text": "خلّي الوادي الجديد تدوق تمر هندي: قدّم {orders} منه", "drink": "tamr"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.5,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "tamr", "tamr", "tamr", "shisha"],
+			"people": ["n1", "miser", "n6", "hurry", "regular", "n3", "n2", "amthal", "nub2"],
+			"events": [],
+			"combo": 29,
+			"happy": 82
+		}
+	},
+	{
+		"id": "new_valley-02",
+		"place": "new_valley",
+		"title": "المفتشة في الوادي الجديد",
+		"time": "day",
+		"talk": [
+			["n2", "الحقوا! دكتورة نجلاء بتاعة الصحة في الوادي الجديد، ومعاها الدفتر!"],
+			["boss", "إحنا نضاف. بس زيكا، شيل الجورب ده من على الشباك."],
+			["waiter", "ده مش جورب، ده فلتر القهوة.. كان."],
+			["seha", "أنا سمعت الجملة دي. وكتبتها."]
+		],
+		"question": "نستعد للمفتشة إزاي؟",
+		"choices": [
+			{
+				"text": "ننضّف القهوة كلها",
+				"note": "الوقت يقل 6 ثواني، والناس تستنى أكتر",
+				"reply": ["coal", "أنا لمّعت الفحم كمان."],
+				"effect": {"seconds": -6, "patience": 1.18}
+			},
+			{
+				"text": "زيكا يلبس يونيفورم",
+				"note": "زيكا أسرع 10%، والبقشيش يزيد",
+				"reply": ["waiter", "الياقة بتخنق، بس الهيبة هيبة."],
+				"effect": {"speed": 0.1, "tips": 1.08}
+			}
+		],
+		"shop": "الخوص",
+		"reward": 1050,
+		"goal": {"kind": "perfect", "count": 3, "text": "ورّي المفتشة {drinks} مظبوطين"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.5,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "tamr", "shisha"],
+			"people": ["seller", "n4", "amthal", "dither", "n5", "n2", "miser", "hurry", "nub2"],
+			"events": [{"kind": "inspector", "at": 35}, {"kind": "cat", "at": 55}],
+			"combo": 27,
+			"happy": 86
+		}
+	},
+	{
+		"id": "new_valley-03",
+		"place": "new_valley",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "الزيتون",
+		"reward": 1400,
+		"goal": {"kind": "joy", "count": 78, "text": "خلّي الناس تقول الله: رضا فوق {n}%"},
+		"shift": {
+			"seconds": 120,
+			"tables": 3,
+			"gap": 2.49,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "tamr", "shisha"],
+			"people": ["n4", "n1", "regular", "seller", "amthal", "dither", "n3", "n6", "nub2"],
+			"events": [{"kind": "dark", "at": 55}],
+			"combo": 37,
+			"happy": 87
+		}
+	},
+	{
+		"id": "new_valley-04",
+		"place": "new_valley",
+		"title": "ليلة الامتحانات",
+		"time": "night",
+		"talk": [
+			["n5", "الامتحان بكرة، وأنا فاتح الكتاب لأول مرة. طلع فيه صور!"],
+			["n4", "أنا عايزة قهوة تصحّي، وهدوء، وقلم، ودعوة."],
+			["amthal", "من ذاكر وجد، ومن شرب قهوة سهر."],
+			["boss", "الطلبة دول مالهمش في البقشيش، بس ليهم في الدعاء."]
+		],
+		"question": "نساعد الطلبة بإيه؟",
+		"choices": [
+			{"text": "قهوة على طول", "note": "زيكا أسرع 15%", "reply": ["waiter", "قهوة لترابيزة الكيميا! وليمون لترابيزة التاريخ!"], "effect": {"speed": 0.15}},
+			{
+				"text": "نذاكر معاهم",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "سؤال: عاصمة الوادي الجديد إيه؟ .. أنا اللي بسأل!"],
+				"effect": {"patience": 1.16}
+			}
+		],
+		"shop": "الفخراني",
+		"reward": 950,
+		"goal": {"kind": "serve", "count": 39, "text": "اخدم {orders} لحد ما يخلّصوا المنهج"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 2.61,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "tamr"],
+			"people": ["n4", "n2", "dither", "seller", "n5", "regular", "dj", "amthal", "nub2"],
+			"events": [{"kind": "dark", "at": 31}, {"kind": "cat", "at": 54}],
+			"combo": 28,
+			"happy": 87
+		}
+	},
+	{
+		"id": "new_valley-05",
+		"place": "new_valley",
+		"title": "أكلة وحكاية",
+		"time": "day",
+		"talk": [
+			["regular", "أكلنا البلح والزيتون دلوقتي حالًا، والبطن بتنادي على شاي تقيل."],
+			["waiter", "يا حاجة، كلتي ولا دخلتي معركة؟"],
+			["regular", "الاتنين يا ابني. هات لي شاي، وهات لنفسك واحد."],
+			["boss", "الليلة الناس شبعانة ومزاجها عالي. يعني الدرج يتملي."]
+		],
+		"question": "نقدّم إيه بعد الأكل؟",
+		"choices": [
+			{
+				"text": "صينية هضم على حسابنا",
+				"note": "بتكلف 490 ج، والناس تستنى أكتر",
+				"reply": ["regular", "ربنا يهضّم عليكم أيامكم."],
+				"effect": {"cost": 490, "patience": 1.18}
+			},
+			{"text": "نسمع الحكاية معاهم", "note": "البقشيش يزيد 15%", "reply": ["waiter", "الحكاية طويلة، والبقشيش أطول."], "effect": {"tips": 1.15}}
+		],
+		"shop": "الفرن",
+		"reward": 1250,
+		"goal": {"kind": "money", "count": 3150, "text": "اجمع {n} ج من ضيوف البلح والزيتون"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 2.86,
+			"patience": 0.282,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "sahlab", "tamr", "shisha"],
+			"people": ["miser", "n1", "n4", "n5", "seller", "hurry", "regular", "dj", "nub2"],
+			"events": [{"kind": "cat", "at": 33}, {"kind": "ball", "at": 62}],
+			"combo": 25,
+			"happy": 77
+		}
+	},
+	{
+		"id": "new_valley-06",
+		"place": "new_valley",
+		"title": "الحاوي عند الواحات",
+		"time": "day",
+		"talk": [
+			["hawi", "جلا جلا! الحاوي في الوادي الجديد! اللي يغمض عينه تفوته الدنيا!"],
+			["miser", "أنا فتحت عيني، ولقيت محفظتي في إيده. رجّعها!"],
+			["hawi", "دي لقيتها فاضية يا عم. أنا اللي حطيت فيها قرش."],
+			["boss", "اقعد يا حاوي، وفرّج الناس. بس الكوبايات تطلع زي ما دخلت."]
+		],
+		"question": "نتفق مع الحاوي؟",
+		"choices": [
+			{"text": "يلعب بين الترابيزات", "note": "البقشيش يزيد 25%", "reply": ["hawi", "وراك بيضة يا أستاذ! وراها كتكوت!"], "effect": {"tips": 1.25}},
+			{"text": "يلعب على الباب", "note": "زباين أكتر", "reply": ["waiter", "الناس داخلة تتفرج وناسية هي جاية ليه."], "effect": {"gap": 0.88}}
+		],
+		"shop": "الكليم",
+		"reward": 1000,
+		"goal": {"kind": "tips", "count": 880, "text": "الناس مبسوطة: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 2.98,
+			"patience": 0.282,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "mint", "lemon", "tamr", "shisha"],
+			"people": ["n5", "hurry", "n3", "dither", "seller", "dj", "n4", "amthal", "nub2"],
+			"events": [{"kind": "hawi", "at": 26}, {"kind": "cat", "at": 46}, {"kind": "goat", "at": 65}],
+			"combo": 27,
+			"happy": 75
+		}
+	},
+	{
+		"id": "new_valley-07",
+		"place": "new_valley",
+		"title": "تحدي القهوة القديمة",
+		"time": "night",
+		"talk": [
+			["seller", "القهوة القديمة اللي على الناصية بتقول إنكم بطيئين!"],
+			["waiter", "بطيئين؟! أنا رديت قبل ما يخلّصوا الجملة!"],
+			["boss", "الرد بالشغل. ترابيزة ورا ترابيزة، ومن غير غلطة."],
+			["miser", "أنا هقعد نص الوقت هنا ونصه هناك، وأشوف مين أرخص."]
+		],
+		"question": "نكسب التحدي بإيه؟",
+		"choices": [
+			{"text": "بالسرعة", "note": "زيكا أسرع 18%", "reply": ["waiter", "قولوا للقهوة القديمة تستنى الهوا اللي ورايا."], "effect": {"speed": 0.18}},
+			{"text": "بالمزاج", "note": "البقشيش يزيد 25%", "reply": ["boss", "السرعة بتتنسي. المزاج لأ."], "effect": {"tips": 1.25}}
+		],
+		"shop": "البير",
+		"reward": 750,
+		"goal": {"kind": "money", "count": 1950, "text": "اكسب {n} ج قبل القهوة القديمة"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 1.86,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "mint", "tamr", "shisha"],
+			"people": ["dither", "n4", "regular", "seller", "hurry", "n1", "n5", "amthal", "nub2"],
+			"events": [{"kind": "cat", "at": 22}, {"kind": "ball", "at": 40}],
+			"combo": 18,
+			"happy": 74
+		}
+	},
+	{
+		"id": "new_valley-08",
+		"place": "new_valley",
+		"title": "القافلة وصلت",
+		"time": "day",
+		"mood": "sand",
+		"talk": [
+			["nub2", "القافلة وصلت بعد أربعين يوم مشي. وكلهم نفسهم في حاجة واحدة: يقعدوا."],
+			["waiter", "والجمال كمان هتقعد؟"],
+			["nub2", "الجمل الكبير طالب كرسي بمسند."],
+			["boss", "عطشانين من أربعين يوم! يا ولاد، النهارده مفيش كوباية بتتأخر."]
+		],
+		"question": "نسقي القافلة إزاي؟",
+		"choices": [
+			{
+				"text": "زير مية ساقعة على الباب",
+				"note": "بتكلف 750 ج، والناس تستنى أكتر",
+				"reply": ["nub2", "الله يرحم والديكم. الجمل بيدعي لكم."],
+				"effect": {"cost": 750, "patience": 1.24}
+			},
+			{"text": "الكبير الأول", "note": "زيكا أسرع 16%", "reply": ["waiter", "مين الكبير؟ كلهم دقنهم بيضا.. من التراب."], "effect": {"speed": 0.16}}
+		],
+		"shop": "الجمّال",
+		"reward": 1300,
+		"goal": {"kind": "lost", "count": 1, "text": "قطعوا أربعين يوم: مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 100,
+			"tables": 4,
+			"gap": 1.85,
+			"patience": 0.282,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "tamr"],
+			"people": ["n5", "hurry", "miser", "regular", "amthal", "n1", "n6", "n4", "nub2"],
+			"events": [{"kind": "inspector", "at": 29}, {"kind": "wind", "at": 48}, {"kind": "goat", "at": 72}],
+			"combo": 32,
+			"happy": 80
+		}
+	},
+	{
+		"id": "new_valley-09",
+		"place": "new_valley",
+		"title": "سوق الوادي الجديد",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 700 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 700}}
+		],
+		"shop": "الطين",
+		"reward": 850,
+		"goal": {"kind": "tips", "count": 740, "text": "التجار جيبهم مليان: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 2.59,
+			"patience": 0.308,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "tamr"],
+			"people": ["n6", "amthal", "hurry", "n5", "n3", "regular", "seller", "dj", "nub2"],
+			"events": [{"kind": "ball", "at": 24}, {"kind": "hawi", "at": 43}, {"kind": "coal", "at": 58}],
+			"combo": 23,
+			"happy": 78
+		}
+	},
+	{
+		"id": "new_valley-10",
+		"place": "new_valley",
+		"title": "ماتش الوادي الجديد",
+		"time": "night",
+		"talk": [
+			["n6", "فريق الوادي الجديد لاعب الليلة! حاجزين الترابيزات من الضهر!"],
+			["dither", "أنا مع الوادي الجديد.. ولا مع الضيوف؟ لأ، مع اللي يكسب."],
+			["boss", "الشارع كله هنا. زيكا، شدّ حيلك، النهارده زحمة بجد."],
+			["waiter", "أنا والشبشب جاهزين. لو جه جون، امسكوا الترابيزات!"]
+		],
+		"question": "نجهّز لإيه؟",
+		"choices": [
+			{"text": "كراسي زيادة على الرصيف", "note": "ترابيزة زيادة الليلة", "reply": ["waiter", "كرسي زيادة، يعني رجلين زيادة!"], "effect": {"tables": 1}},
+			{"text": "شاي قبل الصفارة", "note": "الناس تستنى أكتر", "reply": ["coal", "شاي قبل الصفارة، ومحدش يزعل."], "effect": {"patience": 1.15}}
+		],
+		"shop": "الأعشاب",
+		"reward": 650,
+		"goal": {"kind": "run", "count": 16, "text": "اخدم {tables} ورا بعض قبل الجون"},
+		"shift": {
+			"seconds": 62,
+			"tables": 5,
+			"gap": 1.85,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "tamr", "shisha"],
+			"people": ["n4", "amthal", "dj", "seller", "miser", "n1", "n2", "n6", "nub2"],
+			"events": [{"kind": "goat", "at": 16}, {"kind": "coal", "at": 27}, {"kind": "ball", "at": 36}, {"kind": "ball", "at": 44}],
+			"combo": 20,
+			"happy": 74
+		}
+	},
+	{
+		"id": "new_valley-11",
+		"place": "new_valley",
+		"title": "هبّة خماسين",
+		"time": "day",
+		"mood": "sand",
+		"talk": [
+			["hurry", "الجو أصفر! أنا داخلة ومش طالعة غير لما يبقى أزرق."],
+			["n1", "دي خماسين يا بنتي. خمسين يوم، وكل سنة بتيجي وإحنا مش جاهزين."],
+			["boss", "اقفلوا الشيش، وغطّوا السكر. وكل كوباية ليها طبق فوقها."],
+			["waiter", "أنا أكلت تراب يكفي أبني بيه أوضة."]
+		],
+		"question": "نقاوم التراب بإيه؟",
+		"choices": [
+			{
+				"text": "قماش مبلول على الشبابيك",
+				"note": "بتكلف 440 ج، والناس تستنى أكتر",
+				"reply": ["n1", "دي وصفة أمي. الله يرحمها ويرحم القماش."],
+				"effect": {"cost": 440, "patience": 1.2}
+			},
+			{"text": "حاجة ساقعة للكل", "note": "البقشيش يزيد 20%", "reply": ["hurry", "ساقعة! أنا هدفع من غير ما أسأل بكام."], "effect": {"tips": 1.2}}
+		],
+		"shop": "القصر",
+		"reward": 900,
+		"goal": {"kind": "lost", "count": 1, "text": "الناس مش طايقة نفسها. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 2.58,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "tamr", "shisha"],
+			"people": ["n5", "n3", "amthal", "dither", "hurry", "n6", "dj", "n4", "nub2"],
+			"events": [{"kind": "goat", "at": 22}, {"kind": "hawi", "at": 37}, {"kind": "wind", "at": 49}, {"kind": "wind", "at": 62}],
+			"combo": 29,
+			"happy": 78
+		}
+	},
+	{
+		"id": "new_valley-12",
+		"place": "new_valley",
+		"title": "ليلة الوادي الجديد الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في الوادي الجديد. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 1400 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 1400, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 1900 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 1900}}
+		],
+		"shop": "الواحة",
+		"reward": 1300,
+		"goal": {"kind": "serve", "count": 63, "text": "اخدم {orders} في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 1.84,
+			"patience": 0.282,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "tamr", "shisha"],
+			"people": ["regular", "miser", "n3", "n5", "hurry", "n1", "dither", "n4", "nub2"],
+			"events": [{"kind": "goat", "at": 26}, {"kind": "dark", "at": 42}, {"kind": "ball", "at": 59}, {"kind": "drum", "at": 76}],
+			"combo": 31,
+			"happy": 78
+		}
+	}
+]

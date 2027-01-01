@@ -1,0 +1,98 @@
+{
+	"minya-01": {
+		"combo": 27,
+		"count": 39,
+		"happy": 81,
+		"income": 3359,
+		"patience": 0.337,
+		"reward": 819
+	},
+	"minya-02": {
+		"combo": 27,
+		"count": 15,
+		"happy": 83,
+		"income": 3591,
+		"patience": 0.368,
+		"reward": 919
+	},
+	"minya-03": {
+		"combo": 19,
+		"count": 1450,
+		"happy": 82,
+		"income": 2595,
+		"patience": 0.368,
+		"reward": 615
+	},
+	"minya-04": {
+		"combo": 26,
+		"count": 9,
+		"happy": 77,
+		"income": 4377,
+		"patience": 0.308,
+		"reward": 1081
+	},
+	"minya-05": {
+		"combo": 17,
+		"count": 3,
+		"happy": 67,
+		"income": 2448,
+		"patience": 0.317,
+		"reward": 633
+	},
+	"minya-06": {
+		"combo": 19,
+		"count": 14,
+		"happy": 80,
+		"income": 2746,
+		"patience": 0.438,
+		"reward": 645
+	},
+	"minya-07": {
+		"combo": 23,
+		"count": 11,
+		"happy": 70,
+		"income": 4717,
+		"patience": 0.337,
+		"reward": 1118
+	},
+	"minya-08": {
+		"combo": 19,
+		"count": 3,
+		"happy": 67,
+		"income": 4033,
+		"patience": 0.347,
+		"reward": 878
+	},
+	"minya-09": {
+		"combo": 22,
+		"count": 52,
+		"happy": 68,
+		"income": 4504,
+		"patience": 0.337,
+		"reward": 1017
+	},
+	"minya-10": {
+		"combo": 19,
+		"count": 5,
+		"happy": 69,
+		"income": 3419,
+		"patience": 0.337,
+		"reward": 730
+	},
+	"minya-11": {
+		"combo": 22,
+		"count": 68,
+		"happy": 72,
+		"income": 3880,
+		"patience": 0.337,
+		"reward": 834
+	},
+	"minya-12": {
+		"combo": 22,
+		"count": 16,
+		"happy": 64,
+		"income": 3926,
+		"patience": 0.337,
+		"reward": 896
+	}
+}

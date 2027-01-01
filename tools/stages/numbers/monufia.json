@@ -1,0 +1,98 @@
+{
+	"monufia-01": {
+		"combo": 24,
+		"count": 7,
+		"happy": 82,
+		"income": 1933,
+		"patience": 0.478,
+		"reward": 534
+	},
+	"monufia-02": {
+		"combo": 24,
+		"count": 3,
+		"happy": 83,
+		"income": 1657,
+		"patience": 0.438,
+		"reward": 404
+	},
+	"monufia-03": {
+		"combo": 24,
+		"count": 260,
+		"happy": 79,
+		"income": 2127,
+		"patience": 0.438,
+		"reward": 541
+	},
+	"monufia-04": {
+		"combo": 30,
+		"count": 50,
+		"happy": 76,
+		"income": 2622,
+		"patience": 0.401,
+		"reward": 630
+	},
+	"monufia-05": {
+		"combo": 17,
+		"count": 10,
+		"happy": 74,
+		"income": 1157,
+		"patience": 0.438,
+		"reward": 307
+	},
+	"monufia-06": {
+		"combo": 19,
+		"count": 63,
+		"happy": 70,
+		"income": 1771,
+		"patience": 0.401,
+		"reward": 442
+	},
+	"monufia-07": {
+		"combo": 32,
+		"count": 2,
+		"happy": 75,
+		"income": 2558,
+		"patience": 0.438,
+		"reward": 587
+	},
+	"monufia-08": {
+		"combo": 23,
+		"count": 1000,
+		"happy": 75,
+		"income": 1820,
+		"patience": 0.438,
+		"reward": 373
+	},
+	"monufia-09": {
+		"combo": 15,
+		"count": 27,
+		"happy": 69,
+		"income": 1419,
+		"patience": 0.438,
+		"reward": 331
+	},
+	"monufia-10": {
+		"combo": 22,
+		"count": 13,
+		"happy": 73,
+		"income": 2817,
+		"patience": 0.438,
+		"reward": 577
+	},
+	"monufia-11": {
+		"combo": 16,
+		"count": 2,
+		"happy": 69,
+		"income": 1566,
+		"patience": 0.401,
+		"reward": 374
+	},
+	"monufia-12": {
+		"combo": 25,
+		"count": 1550,
+		"happy": 71,
+		"income": 2795,
+		"patience": 0.438,
+		"reward": 569
+	}
+}

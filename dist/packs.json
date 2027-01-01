@@ -1,0 +1,316 @@
+{
+	"packs": [
+		{
+			"content": "793243605417fe162807f0b1c06251b26c2c036d37f51ada00a9326539a354b8",
+			"engine": 1,
+			"id": "alex",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "89cc399ed2a926ff3748db7932ec210a0d316f8684eb026550262eab2fe929c9",
+			"size": 646500,
+			"title": "إسكندرية",
+			"version": 1
+		},
+		{
+			"content": "b5225d38c69f73968a9aa4a5145c10b2e7641d4d377921d26872aa91febc15e6",
+			"engine": 1,
+			"id": "giza",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "15b462487af2d84f4e35ba4a0c02865be7ae68c3030420314f5652150a97a5bf",
+			"size": 618502,
+			"title": "الجيزة",
+			"version": 1
+		},
+		{
+			"content": "9bb8fa29d6524898fc6b1ff170f29277bd5b7320c265efefebab23e721f6ef6f",
+			"engine": 1,
+			"id": "qalyubia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "eb47f6854d8f7d1659fe432a14df734cb77a3adab49b3d7addc0102ad6762a43",
+			"size": 624796,
+			"title": "القليوبية",
+			"version": 1
+		},
+		{
+			"content": "514692187b4ae44c184fc04a7967d100e59daffd4408db8352432148f622b839",
+			"engine": 1,
+			"id": "monufia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "234de988cfb91c0186cd45e7614a1406e7590e7ce36cd1530c4d3e339c8516d3",
+			"size": 714103,
+			"title": "المنوفية",
+			"version": 1
+		},
+		{
+			"content": "9380e0cb7f44aedac2d764eaf06e6bf9b451608bdb9ef0c0a52616547b4c3778",
+			"engine": 1,
+			"id": "gharbia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "464044325ac9d27b5e2977beceac2704e477c8dfbeadd93fe2fd6d0078944451",
+			"size": 635969,
+			"title": "الغربية",
+			"version": 1
+		},
+		{
+			"content": "5bec33c3fa0424f909705d9bf776a2720a44a71b3ef82afa8cc7ef0409160935",
+			"engine": 1,
+			"id": "kafr_elsheikh",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "1e700f182f9886d2ad256f37595b640ebc9709ec1596c3b0476a3c225353e434",
+			"size": 614579,
+			"title": "كفر الشيخ",
+			"version": 1
+		},
+		{
+			"content": "0a9dcf8006dfec2141aa230c7fa59683719d8a474f3a7a9ff5121977b4a110aa",
+			"engine": 1,
+			"id": "dakahlia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "60ed85df82d68082cddd101928325f309cc2a08c8d0633385b3bb97cc18ef264",
+			"size": 668493,
+			"title": "الدقهلية",
+			"version": 1
+		},
+		{
+			"content": "b93579511efd0d3a1237bbc9233a8145332544daf3081e772dbe96bab1118d4c",
+			"engine": 1,
+			"id": "sharqia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "e0e7c844d90c004e5a7a21e1d921ef49eb7c61d970cab77217a617186a5e6703",
+			"size": 736240,
+			"title": "الشرقية",
+			"version": 1
+		},
+		{
+			"content": "b70f6c789996812c27268a3dccc4d1acee9ad31ff76056001927d1ddc52b6cda",
+			"engine": 1,
+			"id": "beheira",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "1fcf72ae202b3a8ca27bbafc07bf361f612da68ed4f111ca4f23b976aaada41b",
+			"size": 632256,
+			"title": "البحيرة",
+			"version": 1
+		},
+		{
+			"content": "a34ab01c97e8beca334fc39a2523ac05efd73497337f1600ce8e084cd6a71214",
+			"engine": 1,
+			"id": "damietta",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "484b694775771c9d804cb954e5f15e515de4d6f8aeba09ef7224e1a696c120a4",
+			"size": 573829,
+			"title": "دمياط",
+			"version": 1
+		},
+		{
+			"content": "c91e66d324fedec53fa1a40aa5af40160c3fda6ae09da226ad182aac3a4c044f",
+			"engine": 1,
+			"id": "port_said",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "0d6f30e7e0ec94392dd2303de7e7f9eee6a199ff94303c496d09b46837c8de39",
+			"size": 616756,
+			"title": "بورسعيد",
+			"version": 1
+		},
+		{
+			"content": "f06de4a82779e49fa7fd5ef21c10a4694683d113271000bf8c2ca759393e4bdc",
+			"engine": 1,
+			"id": "ismailia",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "15466957cf5c76a4db892bbebf1d89fc01c1b61e5b810acfba356f656a7b557d",
+			"size": 597227,
+			"title": "الإسماعيلية",
+			"version": 1
+		},
+		{
+			"content": "fd4d35f3d185c3e2ccfcd3905118c771b21752531e6f02411fd2a1781ffeeb06",
+			"engine": 1,
+			"id": "suez",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "7fc42afefe3180131b1cd68e5d374e9458d21b2b8a20fcdee3a3fbd42502254c",
+			"size": 615396,
+			"title": "السويس",
+			"version": 1
+		},
+		{
+			"content": "cbe36004f69ca6a9a3f588b482332cd386b0df9f8320aa5c097e07bf6c5bd0cb",
+			"engine": 1,
+			"id": "north_sinai",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "0e114f5bbe0e00300a7bb5fad9191c11b6e889685c84aca15e507841685a9554",
+			"size": 682599,
+			"title": "شمال سيناء",
+			"version": 1
+		},
+		{
+			"content": "12d6f363e4cdecbb301f59abf8b18d8abe5841d9b8fb01932a6a1fb461135a24",
+			"engine": 1,
+			"id": "south_sinai",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "d5b802abeb466dd6c1e79f7a35adc7e34cb9dba41666703506f684e1c6381053",
+			"size": 591151,
+			"title": "جنوب سيناء",
+			"version": 1
+		},
+		{
+			"content": "f5e645a77fb78ed02917f05a2ccfa7296864807d3d1cb45f7d729ea49b1aad90",
+			"engine": 1,
+			"id": "fayoum",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "64ecdd207d57bef6e1d247c532b2261dfb12ab80509447af88c2b6e4d109dfa3",
+			"size": 788887,
+			"title": "الفيوم",
+			"version": 1
+		},
+		{
+			"content": "cb5015e954949205737d353d13db594126ad458495c7921da49cc4467a204d6a",
+			"engine": 1,
+			"id": "beni_suef",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "80819cd43007b18e5db200d834a95a3ec8f11a79ea7ce5c674af5c1058c526be",
+			"size": 600331,
+			"title": "بني سويف",
+			"version": 1
+		},
+		{
+			"content": "c422abbd6169822141dcd2b787f27f8d3af0f033604ca2c5cc0865587608890e",
+			"engine": 1,
+			"id": "minya",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "94071a57209e3725e3f97d6d63226bccb64922e0fef703bb894196426d2b859f",
+			"size": 605184,
+			"title": "المنيا",
+			"version": 1
+		},
+		{
+			"content": "e7093f4a7efaf39378500d6c8253f69fa52086cfceacd1a949a4d459b63b0e1f",
+			"engine": 1,
+			"id": "assiut",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "17eed9899650791582c77220bb7e1b2c502c8184b0edaa070789c56fb2ae6432",
+			"size": 661363,
+			"title": "أسيوط",
+			"version": 1
+		},
+		{
+			"content": "e3f38cea01a89db851e567f93ab4da37bf7be902a963a738bd2d1568879c7b3e",
+			"engine": 1,
+			"id": "sohag",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "85ef09e1d73c2595eda983183aefa6c288140adeb54d067268fa6cd1fb53046b",
+			"size": 648673,
+			"title": "سوهاج",
+			"version": 1
+		},
+		{
+			"content": "0ad4cec2dec30b40f10f072c6c4b88888df86154f39a79565d73b2b896d02d26",
+			"engine": 1,
+			"id": "qena",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "b79307877992b46ee56effb3dbb94bee9482cdd6488539e8bb4035878aa13d2d",
+			"size": 640508,
+			"title": "قنا",
+			"version": 1
+		},
+		{
+			"content": "1acb1ea147c0f1dd00b7ef94b9d971ed2ab32c95c2e1886643f659643d441d32",
+			"engine": 1,
+			"id": "luxor",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "162925a3cb25a9760ed135ad1ffc05273002e1c386437f54a0d5298b82355071",
+			"size": 617917,
+			"title": "الأقصر",
+			"version": 1
+		},
+		{
+			"content": "dc77a23065a7b464bede1484d2e0a4921032bf621ff7eacd7b9f253f4a81bd8f",
+			"engine": 1,
+			"id": "aswan",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "b0a4704cd04663d3d50a3d12a6fadeb9eab4f3aafaab4a7e1a257b2e57871f11",
+			"size": 649380,
+			"title": "أسوان",
+			"version": 1
+		},
+		{
+			"content": "4188119b2c7c0870afd3fe2740cd1b85d89ce1d428d56213ffff3edb64249949",
+			"engine": 1,
+			"id": "red_sea",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "fea3f5e62fb079f6c8c8618145f3d3a7741eb588fd63d87c9446b7715c858831",
+			"size": 587090,
+			"title": "البحر الأحمر",
+			"version": 1
+		},
+		{
+			"content": "2721509ed5715fd6a4a83a384f8a2faab0aa6cb14320117b45ae2e2bf381647d",
+			"engine": 1,
+			"id": "new_valley",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "b9ee8f41c7bfadb93828ef7e151b4db6fd4386b6b6ecd656aec3383ef1282db8",
+			"size": 647289,
+			"title": "الوادي الجديد",
+			"version": 1
+		},
+		{
+			"content": "6e8441110338103610c4b3042fd20f2d8aae9f884ad06ad86a92b39cbc00ad99",
+			"engine": 1,
+			"id": "matrouh",
+			"needs": {
+				"cairo": 1
+			},
+			"sha256": "da54bf177ed0660a72226d5f552a5d1d23ddbee81bb88bf0fcaf1e197fba75e5",
+			"size": 589289,
+			"title": "مطروح",
+			"version": 1
+		}
+	]
+}

@@ -1,0 +1,466 @@
+[
+	{
+		"id": "fayoum-01",
+		"place": "fayoum",
+		"title": "صباح الخير يا الفيوم",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["gas", "أنا اللي قلت لهم. أهلًا بأهل السواقي!"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 550 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 550, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الفخراني",
+		"reward": 1150,
+		"goal": {"kind": "sell", "count": 8, "text": "خلّي الفيوم تدوق نص فرخة: قدّم {orders} منه", "drink": "farkha"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.99,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "farkha", "farkha", "farkha", "shisha"],
+			"people": ["n5", "regular", "n6", "dj", "amthal", "n4", "n3", "n2", "gas"],
+			"events": [],
+			"combo": 26,
+			"happy": 77
+		}
+	},
+	{
+		"id": "fayoum-02",
+		"place": "fayoum",
+		"title": "النور قطع عند سواقي الهدير",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! الفيوم كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "اشتريت بطة، مشيت ورايا، بقت زبونة."]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 290 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 290}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "الخوص",
+		"reward": 650,
+		"goal": {"kind": "lost", "count": 3, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 3.13,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "farkha"],
+			"people": ["amthal", "n3", "n5", "hurry", "seller", "n4", "n1", "dj", "gas"],
+			"events": [{"kind": "dark", "at": 29}, {"kind": "dark", "at": 54}],
+			"combo": 17,
+			"happy": 65
+		}
+	},
+	{
+		"id": "fayoum-03",
+		"place": "fayoum",
+		"title": "بدرية في الفيوم",
+		"time": "night",
+		"talk": [
+			["guest", "الفيوم وحشاني! جاية أغني لأهلها، بس أول حاجة: كوباية مظبوطة."],
+			["waiter", "يا ست الكل، الكوباية بتلبس وجاية."],
+			["regular", "صوتها يخلّي سواقي الهدير يهتز!"],
+			["boss", "محدش يخلّيها تستنى. دي لو زعلت، البلد كلها تزعل."]
+		],
+		"question": "نستقبلها إزاي؟",
+		"choices": [
+			{
+				"text": "ورد على الترابيزة",
+				"note": "بتكلف 310 ج، والسمعة تعلى",
+				"reply": ["guest", "ورد بلدي! الله على الذوق."],
+				"effect": {"cost": 310, "fame": 6, "patience": 1.05}
+			},
+			{"text": "نهدّي القهوة", "note": "الناس تستنى أكتر", "reply": ["coal", "هسسس.. الست هتقول آه."], "effect": {"patience": 1.15}}
+		],
+		"shop": "الفكهاني",
+		"reward": 800,
+		"goal": {"kind": "vip", "count": 14, "text": "بدرية ماتستناش أكتر من {n} ثانية"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.98,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "farkha", "shisha"],
+			"people": ["n6", "regular", "n5", "dj", "miser", "dither", "n4", "n3", "gas"],
+			"events": [{"kind": "dark", "at": 42}],
+			"vip": {"who": "guest", "after": 3},
+			"combo": 25,
+			"happy": 70
+		}
+	},
+	{
+		"id": "fayoum-04",
+		"place": "fayoum",
+		"title": "ذوّاق جنب سواقي الهدير",
+		"time": "day",
+		"talk": [
+			["hurry", "فيه واحد لفّ قهاوي الفيوم كلها، وماعجبوش ولا كوباية."],
+			["boss", "يبقى لسه ماجاش هنا."],
+			["hurry", "هو جاي النهارده. والصبّة لازم تكون على الخط بالظبط."],
+			["waiter", "أنا هاخد نفسي من دلوقتي، وأطلّعه بكرة."]
+		],
+		"question": "نقابل الذوّاق إزاي؟",
+		"choices": [
+			{"text": "نصبّ على مهلنا", "note": "الناس تستنى أكتر", "reply": ["boss", "المزاج مايتكروتش."], "effect": {"patience": 1.18}},
+			{"text": "نورّيه الشغل", "note": "البقشيش يزيد 10%", "reply": ["waiter", "اتفرّج يا أستاذ، بس ماترمش."], "effect": {"tips": 1.1}}
+		],
+		"shop": "البط",
+		"reward": 700,
+		"goal": {"kind": "perfect", "count": 3, "text": "صبّ {drinks} مظبوطين بإيدك"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.57,
+			"patience": 0.282,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "farkha", "shisha"],
+			"people": ["n4", "seller", "amthal", "regular", "n2", "n5", "n6", "miser", "gas"],
+			"events": [],
+			"combo": 24,
+			"happy": 73
+		}
+	},
+	{
+		"id": "fayoum-05",
+		"place": "fayoum",
+		"title": "ليلة الامتحانات",
+		"time": "night",
+		"talk": [
+			["n5", "الامتحان بكرة، وأنا فاتح الكتاب لأول مرة. طلع فيه صور!"],
+			["n4", "أنا عايزة قهوة تصحّي، وهدوء، وقلم، ودعوة."],
+			["amthal", "من ذاكر وجد، ومن شرب قهوة سهر."],
+			["boss", "الطلبة دول مالهمش في البقشيش، بس ليهم في الدعاء."]
+		],
+		"question": "نساعد الطلبة بإيه؟",
+		"choices": [
+			{"text": "قهوة على طول", "note": "زيكا أسرع 15%", "reply": ["waiter", "قهوة لترابيزة الكيميا! وليمون لترابيزة التاريخ!"], "effect": {"speed": 0.15}},
+			{"text": "نذاكر معاهم", "note": "الناس تستنى أكتر", "reply": ["n3", "سؤال: عاصمة الفيوم إيه؟ .. أنا اللي بسأل!"], "effect": {"patience": 1.16}}
+		],
+		"shop": "العطار",
+		"reward": 700,
+		"goal": {"kind": "run", "count": 18, "text": "اخدم {tables} ورا بعض من غير ما حد يسرح"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.12,
+			"patience": 0.368,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "farkha"],
+			"people": ["n4", "regular", "seller", "n6", "n2", "n5", "dither", "hurry", "gas"],
+			"events": [{"kind": "dark", "at": 24}, {"kind": "cat", "at": 41}, {"kind": "coal", "at": 59}],
+			"combo": 25,
+			"happy": 77
+		}
+	},
+	{
+		"id": "fayoum-06",
+		"place": "fayoum",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند سواقي الهدير! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 290 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 290, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "السواقي",
+		"reward": 600,
+		"goal": {"kind": "serve", "count": 30, "text": "اخدم {orders} قبل ما الأتوبيس يمشي"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.23,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "farkha", "shisha"],
+			"people": ["n1", "dj", "n4", "dither", "n2", "amthal", "n5", "seller", "gas"],
+			"events": [{"kind": "hawi", "at": 21}, {"kind": "ball", "at": 32}, {"kind": "bus", "at": 43}],
+			"combo": 19,
+			"happy": 69
+		}
+	},
+	{
+		"id": "fayoum-07",
+		"place": "fayoum",
+		"title": "سيمفونية الأنابيب",
+		"time": "day",
+		"talk": [
+			["gas", "تن تن تن! أنابيييب! النهارده الأنابيب بتتخبط على نغمة الساقية."],
+			["dj", "دي مقام رست! سجّلوها حالًا!"],
+			["coal", "أنبوبة؟ أنا والفحم زعلانين. ده إحنا عشرة عمر."],
+			["boss", "محدش هيبدّل حد. الأنبوبة للأكل، والفحم للمزاج."]
+		],
+		"question": "ناخد أنبوبة؟",
+		"choices": [
+			{
+				"text": "ناخد واحدة للنار",
+				"note": "بتكلف 440 ج، وطلب زيادة على النار",
+				"reply": ["gas", "دي بتغلي قبل ما تولّعها!"],
+				"effect": {"cost": 440, "stoves": 1}
+			},
+			{"text": "نخلّيه يعزف", "note": "الناس تستنى أكتر", "reply": ["gas", "الحركة الأولى: تن. الحركة التانية: تن تن."], "effect": {"patience": 1.17}}
+		],
+		"shop": "الصياد",
+		"reward": 700,
+		"goal": {"kind": "money", "count": 1850, "text": "اجمع {n} ج قبل ما السيمفونية تخلص"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.11,
+			"patience": 0.368,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "farkha", "shisha"],
+			"people": ["dj", "miser", "amthal", "n1", "hurry", "n5", "n2", "n4", "gas"],
+			"events": [{"kind": "coal", "at": 27}, {"kind": "ball", "at": 41}, {"kind": "goat", "at": 60}],
+			"combo": 25,
+			"happy": 74
+		}
+	},
+	{
+		"id": "fayoum-08",
+		"place": "fayoum",
+		"title": "مولد سيدي الروبي",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["amthal", "اللي مايحضرش مولد سيدي الروبي، يبقى ماعاشش في الفيوم!"],
+			["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
+			["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."],
+			["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]
+		],
+		"question": "نستعد للزحمة إزاي؟",
+		"choices": [
+			{"text": "نار زيادة", "note": "طلب زيادة على النار في نفس الوقت", "reply": ["coal", "النار جاهزة، والمروحة في إيدي."], "effect": {"stoves": 1}},
+			{
+				"text": "مشروب على الماشي",
+				"note": "بتكلف 650 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "اشرب وانت واقف، وزقّ وانت ماشي!"],
+				"effect": {"cost": 650, "patience": 1.2}
+			}
+		],
+		"shop": "الرقاق",
+		"reward": 1150,
+		"goal": {"kind": "sell", "count": 12, "text": "الكل بيسأل على نص فرخة: قدّم {orders} منه", "drink": "farkha"},
+		"shift": {
+			"seconds": 100,
+			"tables": 4,
+			"gap": 2.22,
+			"patience": 0.337,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "farkha", "farkha", "farkha"],
+			"people": ["seller", "dj", "n5", "n1", "miser", "n6", "n3", "n2", "gas"],
+			"events": [{"kind": "cat", "at": 30}, {"kind": "hawi", "at": 49}, {"kind": "drum", "at": 71}],
+			"combo": 28,
+			"happy": 75
+		}
+	},
+	{
+		"id": "fayoum-09",
+		"place": "fayoum",
+		"title": "ماتش الفيوم",
+		"time": "night",
+		"talk": [
+			["n6", "فريق الفيوم لاعب الليلة! حاجزين الترابيزات من الضهر!"],
+			["dither", "أنا مع الفيوم.. ولا مع الضيوف؟ لأ، مع اللي يكسب."],
+			["boss", "الشارع كله هنا. زيكا، شدّ حيلك، النهارده زحمة بجد."],
+			["waiter", "أنا والشبشب جاهزين. لو جه جون، امسكوا الترابيزات!"]
+		],
+		"question": "نجهّز لإيه؟",
+		"choices": [
+			{"text": "كراسي زيادة على الرصيف", "note": "ترابيزة زيادة الليلة", "reply": ["waiter", "كرسي زيادة، يعني رجلين زيادة!"], "effect": {"tables": 1}},
+			{"text": "شاي قبل الصفارة", "note": "الناس تستنى أكتر", "reply": ["coal", "شاي قبل الصفارة، ومحدش يزعل."], "effect": {"patience": 1.15}}
+		],
+		"shop": "النسّاج",
+		"reward": 550,
+		"goal": {"kind": "serve", "count": 28, "text": "اخدم {orders} قبل صفارة النهاية"},
+		"shift": {
+			"seconds": 62,
+			"tables": 5,
+			"gap": 2.22,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "farkha", "shisha"],
+			"people": ["n1", "n3", "dither", "n5", "amthal", "miser", "n6", "n2", "gas"],
+			"events": [{"kind": "ball", "at": 17}, {"kind": "cat", "at": 26}, {"kind": "ball", "at": 36}, {"kind": "coal", "at": 44}],
+			"combo": 18,
+			"happy": 67
+		}
+	},
+	{
+		"id": "fayoum-10",
+		"place": "fayoum",
+		"title": "الحاوي عند سواقي الهدير",
+		"time": "day",
+		"talk": [
+			["hawi", "جلا جلا! الحاوي في الفيوم! اللي يغمض عينه تفوته الدنيا!"],
+			["miser", "أنا فتحت عيني، ولقيت محفظتي في إيده. رجّعها!"],
+			["hawi", "دي لقيتها فاضية يا عم. أنا اللي حطيت فيها قرش."],
+			["boss", "اقعد يا حاوي، وفرّج الناس. بس الكوبايات تطلع زي ما دخلت."]
+		],
+		"question": "نتفق مع الحاوي؟",
+		"choices": [
+			{"text": "يلعب بين الترابيزات", "note": "البقشيش يزيد 25%", "reply": ["hawi", "وراك بيضة يا أستاذ! وراها كتكوت!"], "effect": {"tips": 1.25}},
+			{"text": "يلعب على الباب", "note": "زباين أكتر", "reply": ["waiter", "الناس داخلة تتفرج وناسية هي جاية ليه."], "effect": {"gap": 0.88}}
+		],
+		"shop": "الشلالات",
+		"reward": 850,
+		"goal": {"kind": "tips", "count": 600, "text": "الناس مبسوطة: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 3.54,
+			"patience": 0.401,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "mint", "lemon", "farkha", "shisha"],
+			"people": ["amthal", "n5", "n6", "miser", "dj", "dither", "n4", "hurry", "gas"],
+			"events": [{"kind": "wind", "at": 22}, {"kind": "hawi", "at": 39}, {"kind": "cat", "at": 57}, {"kind": "coal", "at": 73}],
+			"combo": 24,
+			"happy": 74
+		}
+	},
+	{
+		"id": "fayoum-11",
+		"place": "fayoum",
+		"title": "خميس الفيوم",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في الفيوم يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "المزرعة",
+		"reward": 1100,
+		"goal": {"kind": "run", "count": 28, "text": "اخدم {tables} ورا بعض في السهرة"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 2.94,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "farkha", "shisha"],
+			"people": ["n4", "amthal", "seller", "regular", "n1", "dither", "dj", "miser", "gas"],
+			"events": [{"kind": "goat", "at": 34}, {"kind": "cat", "at": 61}, {"kind": "ball", "at": 88}],
+			"combo": 31,
+			"happy": 71
+		}
+	},
+	{
+		"id": "fayoum-12",
+		"place": "fayoum",
+		"title": "ليلة الفيوم الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في الفيوم. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 1050 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 1050, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 1400 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 1400}}
+		],
+		"shop": "البحيرة",
+		"reward": 1000,
+		"goal": {"kind": "money", "count": 2750, "text": "اجمع {n} ج في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.21,
+			"patience": 0.368,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "mint", "sahlab", "farkha"],
+			"people": ["dither", "n4", "n1", "amthal", "n5", "dj", "n6", "seller", "gas"],
+			"events": [{"kind": "goat", "at": 26}, {"kind": "dark", "at": 40}, {"kind": "drum", "at": 57}, {"kind": "ball", "at": 76}],
+			"combo": 30,
+			"happy": 73
+		}
+	}
+]

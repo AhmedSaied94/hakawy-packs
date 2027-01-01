@@ -1,0 +1,470 @@
+[
+	{
+		"id": "monufia-01",
+		"place": "monufia",
+		"title": "صباح الخير يا المنوفية",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["karo", "أنا اللي قلت لهم. نورتوا شبين يا رجالة!"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 260 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 260, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الحمام",
+		"reward": 550,
+		"goal": {"kind": "sell", "count": 7, "text": "خلّي المنوفية تدوق جوافة بلبن: قدّم {orders} منها", "drink": "gawafa"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.64,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "gawafa", "gawafa", "gawafa", "shisha"],
+			"people": ["dj", "hurry", "n5", "amthal", "n4", "regular", "n2", "miser", "karo"],
+			"events": [],
+			"combo": 24,
+			"happy": 82
+		}
+	},
+	{
+		"id": "monufia-02",
+		"place": "monufia",
+		"title": "ذوّاق جنب أبراج الحمام",
+		"time": "day",
+		"talk": [
+			["hurry", "فيه واحد لفّ قهاوي المنوفية كلها، وماعجبوش ولا كوباية."],
+			["boss", "يبقى لسه ماجاش هنا."],
+			["hurry", "هو جاي النهارده. والصبّة لازم تكون على الخط بالظبط."],
+			["waiter", "أنا هاخد نفسي من دلوقتي، وأطلّعه بكرة."]
+		],
+		"question": "نقابل الذوّاق إزاي؟",
+		"choices": [
+			{"text": "نصبّ على مهلنا", "note": "الناس تستنى أكتر", "reply": ["boss", "المزاج مايتكروتش."], "effect": {"patience": 1.18}},
+			{"text": "نورّيه الشغل", "note": "البقشيش يزيد 10%", "reply": ["waiter", "اتفرّج يا أستاذ، بس ماترمش."], "effect": {"tips": 1.1}}
+		],
+		"shop": "الفول",
+		"reward": 400,
+		"goal": {"kind": "perfect", "count": 3, "text": "صبّ {drinks} مظبوطين بإيدك"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 4.36,
+			"patience": 0.438,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "mint", "lemon", "gawafa", "shisha"],
+			"people": ["n2", "n6", "hurry", "seller", "n1", "dither", "regular", "dj", "karo"],
+			"events": [],
+			"combo": 24,
+			"happy": 83
+		}
+	},
+	{
+		"id": "monufia-03",
+		"place": "monufia",
+		"title": "فرح جنب أبراج الحمام",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["groom", "فرحي الليلة جنب أبراج الحمام! والمعازيم كلهم هيعدّوا عليكم!"],
+			["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
+			["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."],
+			["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]
+		],
+		"question": "نهادي العريس بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للمعازيم",
+				"note": "بتكلف 175 ج، والسمعة تعلى",
+				"reply": ["bride", "تسلم إيديكم. ده أحلى من التورتة."],
+				"effect": {"cost": 175, "fame": 5, "patience": 1.05}
+			},
+			{"text": "زغرودة وبس", "note": "البقشيش يزيد 15%", "reply": ["regular", "لولولولي! دي مني أنا."], "effect": {"tips": 1.15}}
+		],
+		"shop": "الفرن",
+		"reward": 550,
+		"goal": {"kind": "tips", "count": 260, "text": "نقوط الفرح: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 4.17,
+			"patience": 0.438,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "gawafa", "shisha"],
+			"people": ["n4", "dj", "miser", "n6", "n2", "dither", "hurry", "seller", "karo"],
+			"events": [{"kind": "drum", "at": 48}],
+			"combo": 24,
+			"happy": 79
+		}
+	},
+	{
+		"id": "monufia-04",
+		"place": "monufia",
+		"title": "خميس المنوفية",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في المنوفية يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "العطار",
+		"reward": 650,
+		"goal": {"kind": "serve", "count": 50, "text": "اخدم {orders} في سهرة الخميس"},
+		"shift": {
+			"seconds": 120,
+			"tables": 3,
+			"gap": 3.62,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "sahlab", "gawafa", "shisha"],
+			"people": ["n4", "hurry", "n5", "regular", "dj", "miser", "n6", "dither", "karo"],
+			"events": [{"kind": "ball", "at": 61}],
+			"combo": 30,
+			"happy": 76
+		}
+	},
+	{
+		"id": "monufia-05",
+		"place": "monufia",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند أبراج الحمام! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 135 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 135, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "البقال",
+		"reward": 310,
+		"goal": {"kind": "run", "count": 10, "text": "اخدم {tables} ورا بعض من غير عياط"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.71,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "mint", "gawafa"],
+			"people": ["hurry", "miser", "n6", "regular", "n1", "n3", "n2", "n4", "karo"],
+			"events": [{"kind": "ball", "at": 25}, {"kind": "bus", "at": 40}],
+			"combo": 17,
+			"happy": 74
+		}
+	},
+	{
+		"id": "monufia-06",
+		"place": "monufia",
+		"title": "المعزة الهربانة",
+		"time": "day",
+		"talk": [
+			["karo", "حد شاف معزة؟ بيضا، وليها دقن، ونظرتها مش مريحة."],
+			["waiter", "شفتها! كانت بتقرا المنيو."],
+			["boss", "تقرا براحتها، بس ماتطلبش. وماتقربش من الطلبات."],
+			["amthal", "المعزة الجعانة تحلم بسوق الشاي."]
+		],
+		"question": "نعمل إيه في المعزة؟",
+		"choices": [
+			{
+				"text": "نحط لها برسيم بره",
+				"note": "بتكلف 175 ج، والناس تتفرج وتستنى",
+				"reply": ["karo", "كده هتعتبركم أهلها."],
+				"effect": {"cost": 175, "patience": 1.18}
+			},
+			{"text": "زيكا يحرس الصينية", "note": "زيكا أسرع 12%", "reply": ["waiter", "أنا والمعزة، واحد فينا بس اللي هيروّح."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الغلال",
+		"reward": 440,
+		"goal": {"kind": "joy", "count": 63, "text": "خلّي رضا الناس فوق {n}% رغم المعزة"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.62,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "gawafa", "shisha"],
+			"people": ["dj", "miser", "hurry", "n6", "amthal", "n1", "regular", "seller", "karo"],
+			"events": [{"kind": "goat", "at": 35}, {"kind": "goat", "at": 60}],
+			"combo": 19,
+			"happy": 70
+		}
+	},
+	{
+		"id": "monufia-07",
+		"place": "monufia",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "الحلاق",
+		"reward": 600,
+		"goal": {"kind": "lost", "count": 2, "text": "محدش يقوم في نص الأغنية: مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 3.61,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "lemon", "gawafa", "shisha"],
+			"people": ["miser", "amthal", "regular", "n4", "dj", "n6", "n5", "hurry", "karo"],
+			"events": [{"kind": "dark", "at": 59}],
+			"combo": 32,
+			"happy": 75
+		}
+	},
+	{
+		"id": "monufia-08",
+		"place": "monufia",
+		"title": "سوق المنوفية",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 300 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 300}}
+		],
+		"shop": "السروجي",
+		"reward": 370,
+		"goal": {"kind": "money", "count": 1000, "text": "اجمع {n} ج من السوق"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.79,
+			"patience": 0.438,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "gawafa", "shisha"],
+			"people": ["dj", "n5", "n2", "n3", "amthal", "seller", "dither", "n6", "karo"],
+			"events": [{"kind": "ball", "at": 46}],
+			"combo": 23,
+			"happy": 75
+		}
+	},
+	{
+		"id": "monufia-09",
+		"place": "monufia",
+		"title": "سباق الكارو والحمام",
+		"time": "day",
+		"talk": [
+			["karo", "أنا والحمار راهنّا على حمامة: مين يوصل القهوة الأول."],
+			["waiter", "ومين كسب؟"],
+			["karo", "الحمامة. بس الحمار بيقول إنها غشّت."],
+			["boss", "البلد كلها جاية تتفرج على الإعادة. جهّزوا الصواني!"]
+		],
+		"question": "نشجّع مين؟",
+		"choices": [
+			{"text": "الحمار", "note": "زيكا أسرع 18%", "reply": ["karo", "سمعت يا مبروك؟ عندك جمهور!"], "effect": {"speed": 0.18}},
+			{"text": "الحمامة", "note": "زباين أكتر", "reply": ["n4", "طارت! وكل اللي بيبص عليها داخل القهوة."], "effect": {"gap": 0.88}}
+		],
+		"shop": "النجار",
+		"reward": 330,
+		"goal": {"kind": "serve", "count": 27, "text": "اخدم {orders} قبل ما الحمامة توصل"},
+		"shift": {
+			"seconds": 62,
+			"tables": 5,
+			"gap": 2.7,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "gawafa", "shisha"],
+			"people": ["hurry", "n5", "amthal", "regular", "n4", "n2", "n3", "dj", "karo"],
+			"events": [{"kind": "cat", "at": 22}, {"kind": "ball", "at": 39}],
+			"combo": 15,
+			"happy": 69
+		}
+	},
+	{
+		"id": "monufia-10",
+		"place": "monufia",
+		"title": "ضيوف أبراج الحمام",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند أبراج الحمام، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "المكوجي",
+		"reward": 600,
+		"goal": {"kind": "sell", "count": 13, "text": "السياح عايزين جوافة بلبن: قدّم {orders} منها", "drink": "gawafa"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 4.14,
+			"patience": 0.438,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "lemon", "gawafa", "gawafa", "gawafa", "shisha"],
+			"people": ["n1", "n4", "hurry", "n6", "miser", "n5", "dj", "dither", "karo"],
+			"events": [{"kind": "cat", "at": 36}, {"kind": "bus", "at": 60}],
+			"combo": 22,
+			"happy": 73
+		}
+	},
+	{
+		"id": "monufia-11",
+		"place": "monufia",
+		"title": "النور قطع عند أبراج الحمام",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! المنوفية كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "الحمام بيطير لوحده ويرجع لوحده. ياريت السلف كده!"]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 185 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 185}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "الدوّار",
+		"reward": 370,
+		"goal": {"kind": "lost", "count": 2, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.77,
+			"patience": 0.401,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "gawafa", "shisha"],
+			"people": ["seller", "n4", "n1", "dj", "miser", "regular", "n3", "hurry", "karo"],
+			"events": [{"kind": "dark", "at": 33}, {"kind": "dark", "at": 53}],
+			"combo": 16,
+			"happy": 69
+		}
+	},
+	{
+		"id": "monufia-12",
+		"place": "monufia",
+		"title": "ليلة المنوفية الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في المنوفية. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 550 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 550, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 750 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 750}}
+		],
+		"shop": "البرج",
+		"reward": 550,
+		"goal": {"kind": "money", "count": 1550, "text": "اجمع {n} ج في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.69,
+			"patience": 0.438,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "mint", "sahlab", "gawafa"],
+			"people": ["miser", "n1", "n3", "n5", "dj", "hurry", "regular", "n4", "karo"],
+			"events": [{"kind": "dark", "at": 35}, {"kind": "drum", "at": 66}],
+			"combo": 25,
+			"happy": 71
+		}
+	}
+]

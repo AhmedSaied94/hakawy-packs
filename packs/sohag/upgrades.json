@@ -1,0 +1,21 @@
+{
+	"make_sogok": {
+		"name": "سجق",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 84 ج",
+		"shelf": "menu",
+		"adds": "sogok",
+		"prices": [11500],
+		"nights": [242],
+		"effect": {"tips": 1.01},
+		"needs": {"grill": 3}
+	},
+	"rug": {
+		"name": "سجادة أخميم",
+		"note": "القعدة تدفى، والزبون يطلب تاني",
+		"shelf": "decor",
+		"look": "rug",
+		"prices": [14500],
+		"nights": [247],
+		"effect": {"rounds": 0.05}
+	}
+}

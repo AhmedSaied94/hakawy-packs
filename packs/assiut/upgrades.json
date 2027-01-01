@@ -1,0 +1,20 @@
+{
+	"make_roman": {
+		"name": "عصير رمان",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 64 ج",
+		"shelf": "menu",
+		"adds": "roman",
+		"prices": [12500],
+		"nights": [230],
+		"effect": {"tips": 1.01}
+	},
+	"make_hotch": {
+		"name": "هوت شوكليت",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 70 ج",
+		"shelf": "menu",
+		"adds": "hotch",
+		"prices": [13000],
+		"nights": [235],
+		"effect": {"tips": 1.01}
+	}
+}

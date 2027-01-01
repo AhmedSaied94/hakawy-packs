@@ -1,0 +1,98 @@
+{
+	"qena-01": {
+		"combo": 28,
+		"count": 21,
+		"happy": 85,
+		"income": 3706,
+		"patience": 0.368,
+		"reward": 891
+	},
+	"qena-02": {
+		"combo": 26,
+		"count": 680,
+		"happy": 76,
+		"income": 3881,
+		"patience": 0.308,
+		"reward": 974
+	},
+	"qena-03": {
+		"combo": 26,
+		"count": 3,
+		"happy": 74,
+		"income": 3255,
+		"patience": 0.282,
+		"reward": 735
+	},
+	"qena-04": {
+		"combo": 17,
+		"count": 2,
+		"happy": 69,
+		"income": 2624,
+		"patience": 0.282,
+		"reward": 657
+	},
+	"qena-05": {
+		"combo": 27,
+		"count": 600,
+		"happy": 76,
+		"income": 3573,
+		"patience": 0.337,
+		"reward": 859
+	},
+	"qena-06": {
+		"combo": 36,
+		"count": 75,
+		"happy": 81,
+		"income": 5285,
+		"patience": 0.368,
+		"reward": 1193
+	},
+	"qena-07": {
+		"combo": 21,
+		"count": 45,
+		"happy": 70,
+		"income": 2937,
+		"patience": 0.308,
+		"reward": 652
+	},
+	"qena-08": {
+		"combo": 17,
+		"count": 1500,
+		"happy": 71,
+		"income": 2655,
+		"patience": 0.337,
+		"reward": 567
+	},
+	"qena-09": {
+		"combo": 29,
+		"count": 15,
+		"happy": 73,
+		"income": 4870,
+		"patience": 0.308,
+		"reward": 1158
+	},
+	"qena-10": {
+		"combo": 23,
+		"count": 2650,
+		"happy": 70,
+		"income": 4506,
+		"patience": 0.308,
+		"reward": 992
+	},
+	"qena-11": {
+		"combo": 21,
+		"count": 2,
+		"happy": 70,
+		"income": 3768,
+		"patience": 0.282,
+		"reward": 788
+	},
+	"qena-12": {
+		"combo": 25,
+		"count": 56,
+		"happy": 73,
+		"income": 4767,
+		"patience": 0.337,
+		"reward": 1078
+	}
+}

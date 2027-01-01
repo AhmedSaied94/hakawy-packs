@@ -1,0 +1,20 @@
+{
+	"make_gawafa": {
+		"name": "جوافة بلبن",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 36 ج",
+		"shelf": "menu",
+		"adds": "gawafa",
+		"prices": [4500],
+		"nights": [50],
+		"effect": {"tips": 1.01}
+	},
+	"plants": {
+		"name": "زرع بلدي",
+		"note": "ريحة الريحان، والزبون يستنى أكتر",
+		"shelf": "decor",
+		"look": "plants",
+		"prices": [6400],
+		"nights": [55],
+		"effect": {"patience": 1.03}
+	}
+}

@@ -1,0 +1,98 @@
+{
+	"beni_suef-01": {
+		"combo": 26,
+		"count": 10,
+		"happy": 80,
+		"income": 3463,
+		"patience": 0.337,
+		"reward": 904
+	},
+	"beni_suef-02": {
+		"combo": 35,
+		"count": 1,
+		"happy": 87,
+		"income": 4018,
+		"patience": 0.371,
+		"reward": 993
+	},
+	"beni_suef-03": {
+		"combo": 27,
+		"count": 2350,
+		"happy": 77,
+		"income": 3662,
+		"patience": 0.282,
+		"reward": 926
+	},
+	"beni_suef-04": {
+		"combo": 23,
+		"count": 33,
+		"happy": 73,
+		"income": 2257,
+		"patience": 0.282,
+		"reward": 568
+	},
+	"beni_suef-05": {
+		"combo": 28,
+		"count": 10,
+		"happy": 76,
+		"income": 3044,
+		"patience": 0.337,
+		"reward": 794
+	},
+	"beni_suef-06": {
+		"combo": 29,
+		"count": 51,
+		"happy": 73,
+		"income": 4422,
+		"patience": 0.337,
+		"reward": 870
+	},
+	"beni_suef-07": {
+		"combo": 16,
+		"count": 14,
+		"happy": 69,
+		"income": 2507,
+		"patience": 0.337,
+		"reward": 546
+	},
+	"beni_suef-08": {
+		"combo": 24,
+		"count": 400,
+		"happy": 75,
+		"income": 3235,
+		"patience": 0.401,
+		"reward": 650
+	},
+	"beni_suef-09": {
+		"combo": 22,
+		"count": 65,
+		"happy": 69,
+		"income": 3885,
+		"patience": 0.337,
+		"reward": 877
+	},
+	"beni_suef-10": {
+		"combo": 14,
+		"count": 3,
+		"happy": 60,
+		"income": 3301,
+		"patience": 0.282,
+		"reward": 705
+	},
+	"beni_suef-11": {
+		"combo": 24,
+		"count": 5,
+		"happy": 73,
+		"income": 3086,
+		"patience": 0.337,
+		"reward": 683
+	},
+	"beni_suef-12": {
+		"combo": 18,
+		"count": 60,
+		"happy": 67,
+		"income": 4974,
+		"patience": 0.337,
+		"reward": 995
+	}
+}

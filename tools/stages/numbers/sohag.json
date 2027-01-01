@@ -1,0 +1,98 @@
+{
+	"sohag-01": {
+		"combo": 26,
+		"count": 9,
+		"happy": 78,
+		"income": 4296,
+		"patience": 0.308,
+		"reward": 1040
+	},
+	"sohag-02": {
+		"combo": 35,
+		"count": 20,
+		"happy": 78,
+		"income": 5014,
+		"patience": 0.308,
+		"reward": 1188
+	},
+	"sohag-03": {
+		"combo": 18,
+		"count": 30,
+		"happy": 77,
+		"income": 2437,
+		"patience": 0.282,
+		"reward": 622
+	},
+	"sohag-04": {
+		"combo": 26,
+		"count": 13,
+		"happy": 80,
+		"income": 3590,
+		"patience": 0.282,
+		"reward": 893
+	},
+	"sohag-05": {
+		"combo": 15,
+		"count": 1150,
+		"happy": 68,
+		"income": 2120,
+		"patience": 0.308,
+		"reward": 524
+	},
+	"sohag-06": {
+		"combo": 26,
+		"count": 10,
+		"happy": 75,
+		"income": 4670,
+		"patience": 0.308,
+		"reward": 997
+	},
+	"sohag-07": {
+		"combo": 20,
+		"count": 3,
+		"happy": 64,
+		"income": 2263,
+		"patience": 0.282,
+		"reward": 592
+	},
+	"sohag-08": {
+		"combo": 20,
+		"count": 63,
+		"happy": 67,
+		"income": 3897,
+		"patience": 0.282,
+		"reward": 865
+	},
+	"sohag-09": {
+		"combo": 29,
+		"count": 11,
+		"happy": 74,
+		"income": 4220,
+		"patience": 0.337,
+		"reward": 953
+	},
+	"sohag-10": {
+		"combo": 19,
+		"count": 44,
+		"happy": 68,
+		"income": 3767,
+		"patience": 0.282,
+		"reward": 808
+	},
+	"sohag-11": {
+		"combo": 25,
+		"count": 2100,
+		"happy": 76,
+		"income": 4238,
+		"patience": 0.368,
+		"reward": 759
+	},
+	"sohag-12": {
+		"combo": 23,
+		"count": 720,
+		"happy": 68,
+		"income": 5505,
+		"patience": 0.308,
+		"reward": 1074
+	}
+}

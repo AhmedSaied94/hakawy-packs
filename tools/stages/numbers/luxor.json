@@ -1,0 +1,98 @@
+{
+	"luxor-01": {
+		"combo": 27,
+		"count": 2450,
+		"happy": 78,
+		"income": 3877,
+		"patience": 0.308,
+		"reward": 1012
+	},
+	"luxor-02": {
+		"combo": 26,
+		"count": 560,
+		"happy": 78,
+		"income": 3660,
+		"patience": 0.308,
+		"reward": 802
+	},
+	"luxor-03": {
+		"combo": 27,
+		"count": 11,
+		"happy": 78,
+		"income": 5492,
+		"patience": 0.282,
+		"reward": 1301
+	},
+	"luxor-04": {
+		"combo": 27,
+		"count": 13,
+		"happy": 81,
+		"income": 3963,
+		"patience": 0.282,
+		"reward": 942
+	},
+	"luxor-05": {
+		"combo": 33,
+		"count": 3350,
+		"happy": 74,
+		"income": 5299,
+		"patience": 0.282,
+		"reward": 1274
+	},
+	"luxor-06": {
+		"combo": 30,
+		"count": 11,
+		"happy": 77,
+		"income": 5081,
+		"patience": 0.308,
+		"reward": 1127
+	},
+	"luxor-07": {
+		"combo": 19,
+		"count": 13,
+		"happy": 75,
+		"income": 2883,
+		"patience": 0.282,
+		"reward": 667
+	},
+	"luxor-08": {
+		"combo": 31,
+		"count": 6,
+		"happy": 74,
+		"income": 5830,
+		"patience": 0.308,
+		"reward": 1261
+	},
+	"luxor-09": {
+		"combo": 25,
+		"count": 22,
+		"happy": 76,
+		"income": 3714,
+		"patience": 0.308,
+		"reward": 809
+	},
+	"luxor-10": {
+		"combo": 29,
+		"count": 69,
+		"happy": 73,
+		"income": 4374,
+		"patience": 0.282,
+		"reward": 942
+	},
+	"luxor-11": {
+		"combo": 17,
+		"count": 2,
+		"happy": 66,
+		"income": 3271,
+		"patience": 0.282,
+		"reward": 739
+	},
+	"luxor-12": {
+		"combo": 23,
+		"count": 54,
+		"happy": 73,
+		"income": 5828,
+		"patience": 0.308,
+		"reward": 1103
+	}
+}

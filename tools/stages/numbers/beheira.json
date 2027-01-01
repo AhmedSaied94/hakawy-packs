@@ -1,0 +1,98 @@
+{
+	"beheira-01": {
+		"combo": 27,
+		"count": 21,
+		"happy": 85,
+		"income": 2432,
+		"patience": 0.438,
+		"reward": 601
+	},
+	"beheira-02": {
+		"combo": 18,
+		"count": 1000,
+		"happy": 81,
+		"income": 1734,
+		"patience": 0.478,
+		"reward": 428
+	},
+	"beheira-03": {
+		"combo": 25,
+		"count": 3,
+		"happy": 80,
+		"income": 2092,
+		"patience": 0.401,
+		"reward": 517
+	},
+	"beheira-04": {
+		"combo": 24,
+		"count": 14,
+		"happy": 73,
+		"income": 2306,
+		"patience": 0.337,
+		"reward": 599
+	},
+	"beheira-05": {
+		"combo": 25,
+		"count": 1700,
+		"happy": 79,
+		"income": 2720,
+		"patience": 0.438,
+		"reward": 689
+	},
+	"beheira-06": {
+		"combo": 16,
+		"count": 10,
+		"happy": 71,
+		"income": 1619,
+		"patience": 0.438,
+		"reward": 372
+	},
+	"beheira-07": {
+		"combo": 21,
+		"count": 38,
+		"happy": 69,
+		"income": 2266,
+		"patience": 0.368,
+		"reward": 532
+	},
+	"beheira-08": {
+		"combo": 18,
+		"count": 10,
+		"happy": 70,
+		"income": 2612,
+		"patience": 0.401,
+		"reward": 569
+	},
+	"beheira-09": {
+		"combo": 25,
+		"count": 380,
+		"happy": 75,
+		"income": 3170,
+		"patience": 0.438,
+		"reward": 716
+	},
+	"beheira-10": {
+		"combo": 26,
+		"count": 4,
+		"happy": 78,
+		"income": 2714,
+		"patience": 0.478,
+		"reward": 602
+	},
+	"beheira-11": {
+		"combo": 26,
+		"count": 12,
+		"happy": 73,
+		"income": 2978,
+		"patience": 0.478,
+		"reward": 677
+	},
+	"beheira-12": {
+		"combo": 27,
+		"count": 46,
+		"happy": 72,
+		"income": 2951,
+		"patience": 0.478,
+		"reward": 681
+	}
+}

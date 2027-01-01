@@ -1,0 +1,6 @@
+{
+	"id": "ismailia",
+	"version": 1,
+	"title": "الإسماعيلية",
+	"needs": {"cairo": 1}
+}

@@ -1,0 +1,476 @@
+[
+	{
+		"id": "kafr_elsheikh-01",
+		"place": "kafr_elsheikh",
+		"title": "كفر الشيخ بترحّب بينا",
+		"time": "day",
+		"talk": [
+			["waiter", "يا معلمة، الشنط نزلت، والصواني نزلت، وأنا لسه ما نزلتش!"],
+			["roba", "شبكتنا مليانة، اتفضلوا!"],
+			["boss", "شايف يا زيكا؟ الناس دي مستنيانا من بدري. ماتكسفناش."],
+			["regular", "أنا جيت معاكم مخصوص. مين هيشرب شاي من غيري؟"]
+		],
+		"question": "نفرش فين؟",
+		"choices": [
+			{"text": "ترابيزة زيادة على الرصيف", "note": "مكان لزباين أكتر", "reply": ["waiter", "الرصيف كله بتاعنا النهارده!"], "effect": {"tables": 1}},
+			{"text": "قعدة مريحة", "note": "الناس تستنى أكتر", "reply": ["coal", "الراحة أول حاجة. الفلوس بتيجي وراها."], "effect": {"patience": 1.15}}
+		],
+		"shop": "السمّاك",
+		"reward": 550,
+		"goal": {"kind": "serve", "count": 36, "text": "اخدم {orders} في أول ليلة"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 4.24,
+			"patience": 0.478,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "mint", "sahlab", "rozlaban", "shisha"],
+			"people": ["hurry", "dither", "n6", "n5", "n3", "seller", "n2", "n4", "roba"],
+			"events": [],
+			"combo": 27,
+			"happy": 86
+		}
+	},
+	{
+		"id": "kafr_elsheikh-02",
+		"place": "kafr_elsheikh",
+		"title": "النور قطع عند بحيرة البرلس",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! كفر الشيخ كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "سألت السمكة طازة؟ غمزت لي."]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 180 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 180}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "الفسخاني",
+		"reward": 420,
+		"goal": {"kind": "lost", "count": 2, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 3.7,
+			"patience": 0.31,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "mint", "rozlaban", "shisha"],
+			"people": ["dither", "n3", "miser", "n5", "n2", "seller", "n4", "amthal", "roba"],
+			"events": [{"kind": "dark", "at": 31}, {"kind": "dark", "at": 54}],
+			"combo": 20,
+			"happy": 70
+		}
+	},
+	{
+		"id": "kafr_elsheikh-03",
+		"place": "kafr_elsheikh",
+		"title": "ضيوف بحيرة البرلس",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند بحيرة البرلس، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "الفرن",
+		"reward": 750,
+		"goal": {"kind": "sell", "count": 11, "text": "السياح عايزين رز بلبن: قدّم {orders} منه", "drink": "rozlaban"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 4.05,
+			"patience": 0.337,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "sahlab", "mint", "rozlaban", "rozlaban", "rozlaban", "shisha"],
+			"people": ["amthal", "n5", "n3", "n4", "n6", "n2", "dither", "regular", "roba"],
+			"events": [{"kind": "cat", "at": 34}, {"kind": "bus", "at": 59}],
+			"combo": 25,
+			"happy": 74
+		}
+	},
+	{
+		"id": "kafr_elsheikh-04",
+		"place": "kafr_elsheikh",
+		"title": "الفحم رطب",
+		"time": "night",
+		"mood": "rain",
+		"talk": [
+			["coal", "يا معلمة، المطرة دخلت المخزن. الفحم كله بيعيّط."],
+			["boss", "وإنت بتقول لي دلوقتي؟ ده الناس على الباب!"],
+			["coal", "أنا هولّعه، بس كل شوية هيطفي. عايز حد يهفّ معايا."],
+			["waiter", "أنا بنفخ في الشوربة وبتبرد. تفتكر ينفع؟"]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "نشتري شكارة ناشفة",
+				"note": "بتكلف 240 ج، وطلب زيادة على النار",
+				"reply": ["seller", "ناشفة زي قلب عم قرني."],
+				"effect": {"cost": 240, "stoves": 1}
+			},
+			{
+				"text": "نصبّر الناس بحكاية",
+				"note": "الناس تستنى أكتر",
+				"reply": ["amthal", "عندي حكاية من أيام ما الفحم كان ألماظ."],
+				"effect": {"patience": 1.2}
+			}
+		],
+		"shop": "العصير",
+		"reward": 420,
+		"goal": {"kind": "lost", "count": 2, "text": "الفحم رطب. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 4.22,
+			"patience": 0.337,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.45,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "rozlaban", "shisha"],
+			"people": ["dj", "hurry", "seller", "miser", "n6", "n2", "amthal", "n3", "roba"],
+			"events": [{"kind": "coal", "at": 35}, {"kind": "coal", "at": 59}],
+			"combo": 21,
+			"happy": 74
+		}
+	},
+	{
+		"id": "kafr_elsheikh-05",
+		"place": "kafr_elsheikh",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "البقال",
+		"reward": 750,
+		"goal": {"kind": "joy", "count": 60, "text": "خلّي الناس تقول الله: رضا فوق {n}%"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 3.51,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "rozlaban"],
+			"people": ["n4", "n5", "n1", "regular", "amthal", "dj", "n3", "hurry", "roba"],
+			"events": [{"kind": "ball", "at": 39}, {"kind": "dark", "at": 80}],
+			"combo": 32,
+			"happy": 80
+		}
+	},
+	{
+		"id": "kafr_elsheikh-06",
+		"place": "kafr_elsheikh",
+		"title": "كنز الروبابيكيا",
+		"time": "day",
+		"talk": [
+			["roba", "روبابيكيااا! لقيت النهارده فانوس نحاس.. ولما مسحته، حد كح جواه!"],
+			["miser", "لو طلع جني، أنا اللي هطلب. وببلاش."],
+			["waiter", "أنا همسحه تاني.. طلع صرصار. بس صرصار محترم."],
+			["boss", "سيبوا الفانوس وخلّوا بالكم من الزباين. دول الكنز."]
+		],
+		"question": "نعمل إيه بالفانوس؟",
+		"choices": [
+			{
+				"text": "نعلّقه فوق الترابيزات",
+				"note": "الضلمة ماتضايقش حد، والناس تستنى أكتر",
+				"reply": ["roba", "شكله حلو عندكم. ياريتني ما بعته."],
+				"effect": {"torch": 1, "patience": 1.1}
+			},
+			{"text": "نبيعه لعم قرني", "note": "مكافأة 480 ج لو كسبت", "reply": ["miser", "ستين جنيه؟ بس لو الجني داخل في السعر."], "effect": {"bonus": 480}}
+		],
+		"shop": "الشباك",
+		"reward": 500,
+		"goal": {"kind": "money", "count": 1300, "text": "اجمع {n} ج، والكنز يبقى كنزين"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 4.21,
+			"patience": 0.401,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "rozlaban", "shisha"],
+			"people": ["n4", "n2", "n5", "miser", "hurry", "amthal", "dj", "seller", "roba"],
+			"events": [{"kind": "cat", "at": 28}, {"kind": "ball", "at": 49}, {"kind": "inspector", "at": 65}],
+			"combo": 20,
+			"happy": 72
+		}
+	},
+	{
+		"id": "kafr_elsheikh-07",
+		"place": "kafr_elsheikh",
+		"title": "المعزة الهربانة",
+		"time": "day",
+		"talk": [
+			["roba", "حد شاف معزة؟ بيضا، وليها دقن، ونظرتها مش مريحة."],
+			["waiter", "شفتها! كانت بتقرا المنيو."],
+			["boss", "تقرا براحتها، بس ماتطلبش. وماتقربش من الطلبات."],
+			["amthal", "المعزة الجعانة تحلم بسوق الشاي."]
+		],
+		"question": "نعمل إيه في المعزة؟",
+		"choices": [
+			{
+				"text": "نحط لها برسيم بره",
+				"note": "بتكلف 230 ج، والناس تتفرج وتستنى",
+				"reply": ["roba", "كده هتعتبركم أهلها."],
+				"effect": {"cost": 230, "patience": 1.18}
+			},
+			{"text": "زيكا يحرس الصينية", "note": "زيكا أسرع 12%", "reply": ["waiter", "أنا والمعزة، واحد فينا بس اللي هيروّح."], "effect": {"speed": 0.12}}
+		],
+		"shop": "المراكبي",
+		"reward": 550,
+		"goal": {"kind": "joy", "count": 64, "text": "خلّي رضا الناس فوق {n}% رغم المعزة"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.5,
+			"patience": 0.368,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "sahlab", "moz", "shisha"],
+			"people": ["seller", "dj", "n5", "regular", "n1", "n3", "n6", "n4", "roba"],
+			"events": [{"kind": "goat", "at": 26}, {"kind": "goat", "at": 47}, {"kind": "ball", "at": 61}],
+			"combo": 25,
+			"happy": 73
+		}
+	},
+	{
+		"id": "kafr_elsheikh-08",
+		"place": "kafr_elsheikh",
+		"title": "خميس كفر الشيخ",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في كفر الشيخ يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "الرز",
+		"reward": 600,
+		"goal": {"kind": "run", "count": 19, "text": "اخدم {tables} ورا بعض في السهرة"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 3.5,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "lemon", "moz", "shisha"],
+			"people": ["n3", "n4", "dj", "miser", "amthal", "n2", "hurry", "n1", "roba"],
+			"events": [{"kind": "cat", "at": 47}, {"kind": "ball", "at": 77}],
+			"combo": 27,
+			"happy": 73
+		}
+	},
+	{
+		"id": "kafr_elsheikh-09",
+		"place": "kafr_elsheikh",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند بحيرة البرلس! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 175 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 175, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "القوارب",
+		"reward": 370,
+		"goal": {"kind": "serve", "count": 27, "text": "اخدم {orders} قبل ما الأتوبيس يمشي"},
+		"shift": {
+			"seconds": 62,
+			"tables": 5,
+			"gap": 2.62,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "moz", "shisha"],
+			"people": ["dj", "regular", "n6", "seller", "hurry", "amthal", "n3", "n1", "roba"],
+			"events": [{"kind": "ball", "at": 21}, {"kind": "inspector", "at": 32}, {"kind": "bus", "at": 41}],
+			"combo": 17,
+			"happy": 70
+		}
+	},
+	{
+		"id": "kafr_elsheikh-10",
+		"place": "kafr_elsheikh",
+		"title": "مولد سيدي إبراهيم الدسوقي",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["amthal", "اللي مايحضرش مولد سيدي إبراهيم الدسوقي، يبقى ماعاشش في كفر الشيخ!"],
+			["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
+			["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."],
+			["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]
+		],
+		"question": "نستعد للزحمة إزاي؟",
+		"choices": [
+			{"text": "نار زيادة", "note": "طلب زيادة على النار في نفس الوقت", "reply": ["coal", "النار جاهزة، والمروحة في إيدي."], "effect": {"stoves": 1}},
+			{
+				"text": "مشروب على الماشي",
+				"note": "بتكلف 400 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "اشرب وانت واقف، وزقّ وانت ماشي!"],
+				"effect": {"cost": 400, "patience": 1.2}
+			}
+		],
+		"shop": "التلج",
+		"reward": 700,
+		"goal": {"kind": "sell", "count": 12, "text": "الكل بيسأل على موز بلبن: قدّم {orders} منه", "drink": "moz"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.62,
+			"patience": 0.401,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "moz", "moz", "moz", "shisha"],
+			"people": ["hurry", "regular", "miser", "n1", "n3", "amthal", "n4", "n6", "roba"],
+			"events": [{"kind": "goat", "at": 31}, {"kind": "cat", "at": 49}, {"kind": "drum", "at": 70}],
+			"combo": 23,
+			"happy": 74
+		}
+	},
+	{
+		"id": "kafr_elsheikh-11",
+		"place": "kafr_elsheikh",
+		"title": "سوق كفر الشيخ",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 400 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 400}}
+		],
+		"shop": "المشواة",
+		"reward": 450,
+		"goal": {"kind": "tips", "count": 220, "text": "التجار جيبهم مليان: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.66,
+			"patience": 0.401,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "moz"],
+			"people": ["n5", "n3", "dj", "amthal", "seller", "n1", "n4", "regular", "roba"],
+			"events": [{"kind": "cat", "at": 30}, {"kind": "ball", "at": 56}],
+			"combo": 22,
+			"happy": 70
+		}
+	},
+	{
+		"id": "kafr_elsheikh-12",
+		"place": "kafr_elsheikh",
+		"title": "كفر الشيخ كلها على القهوة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["hurry", "أنا أجّلت مشواري عشان الليلة دي. وأنا عمري ما أجّلت مشوار!"],
+			["n4", "صوّرونا كلنا جنب بحيرة البرلس، قبل ما تمشوا."],
+			["boss", "الصورة دي هتتعلّق على حيطة القهوة. ابتسم يا زيكا."],
+			["waiter", "أنا مبتسم من ساعة ما وصلنا، بس الصينية مغطّياني."]
+		],
+		"question": "آخر طلب على مين؟",
+		"choices": [
+			{"text": "على حسابنا", "note": "بتكلف 600 ج، والبقشيش يزيد 40%", "reply": ["boss", "وراهم حاجة يفتكروها."], "effect": {"cost": 600, "tips": 1.4}},
+			{"text": "على حساب عم قرني", "note": "ترابيزة زيادة من كتر الضحك", "reply": ["miser", "إيه؟! لأ.. طيب، بس نص كوباية."], "effect": {"tables": 1}}
+		],
+		"shop": "الفنار",
+		"reward": 600,
+		"goal": {"kind": "run", "count": 15, "text": "اخدم {tables} ورا بعض في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.61,
+			"patience": 0.368,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "moz", "shisha"],
+			"people": ["regular", "n1", "dj", "n4", "dither", "n3", "miser", "seller", "roba"],
+			"events": [{"kind": "ball", "at": 27}, {"kind": "cat", "at": 49}, {"kind": "drum", "at": 73}],
+			"combo": 17,
+			"happy": 60
+		}
+	}
+]

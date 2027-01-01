@@ -1,0 +1,30 @@
+{
+	"make_mokas": {
+		"name": "مكسرات",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 40 ج",
+		"shelf": "menu",
+		"adds": "mokas",
+		"prices": [4200],
+		"nights": [62],
+		"effect": {"tips": 1.01}
+	},
+	"make_basbosa": {
+		"name": "بسبوسة",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
+		"shelf": "menu",
+		"adds": "basbosa",
+		"prices": [4600],
+		"nights": [67],
+		"effect": {"tips": 1.01},
+		"needs": {"case": 2}
+	},
+	"lights": {
+		"name": "زينة المولد",
+		"note": "الناس تتبسط وتزوّد البقشيش",
+		"shelf": "decor",
+		"look": "lights",
+		"prices": [5800],
+		"nights": [67],
+		"effect": {"tips": 1.05}
+	}
+}

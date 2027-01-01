@@ -1,0 +1,497 @@
+[
+	{
+		"id": "alex-01",
+		"place": "alex",
+		"title": "أهلًا يا إسكندرية",
+		"time": "day",
+		"talk": [
+			["boss", "شامّين الريحة؟ ده البحر يا ولاد. القهوة الجديدة على الكورنيش، ومن غير سقف غير السما."],
+			["waiter", "يا معلمة أنا أول مرة أشيل صينية والهوا بيشدّها مني!"],
+			["n3", "أيوووه! نوّرتوا إسكندرية يا جدعان. أنا الريس رجب، وأي سمكة في البحر ده تعرفني."],
+			["boss", "يبقى أول كوباية ليك يا ريس. افتحوا على البحر!"]
+		],
+		"question": "نعمل إيه أول يوم؟",
+		"choices": [
+			{
+				"text": "نعزم الصيادين",
+				"note": "الناس تستنى أكتر، وتكلّفك 30 ج",
+				"reply": ["n3", "عازمينا؟ طب اللي في المركب التانية يسمع ولا نقولّه؟ خلاص سمع."],
+				"effect": {"patience": 1.15, "cost": 30}
+			},
+			{"text": "نشتغل على طول", "note": "المكسب كامل", "reply": ["waiter", "على طول كده؟ أنا لسه مابلّيتش رجلي في البحر!"], "effect": {}}
+		],
+		"shop": "الفريسكا",
+		"reward": 260,
+		"goal": {"kind": "serve", "count": 24, "text": "اخدم {orders}، ومايمشيش غير واحد بالكتير", "lost_max": 1},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.8,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"combo": 17,
+			"happy": 80,
+			"menu": ["tea", "coffee", "lemon", "shisha"],
+			"people": ["n1", "n2", "n3", "n4", "n5", "n6", "miser", "regular", "fol"],
+			"events": [{"kind": "cat", "at": 40}]
+		}
+	},
+	{
+		"id": "alex-02",
+		"place": "alex",
+		"title": "رزق البحر",
+		"time": "day",
+		"talk": [
+			["n3", "المركب رجعت مليانة! الصيادين كلهم جايين جعانين دفا، عايزين شاي تقيل."],
+			["coal", "تقيل يعني إيه؟"],
+			["n3", "يعني المعلقة تقف فيه لوحدها يا عم صابر."],
+			["waiter", "هاتوا الصينية الكبيرة، دي شكلها ليلة!"]
+		],
+		"question": "نستقبلهم إزاي؟",
+		"choices": [
+			{
+				"text": "نضم الترابيزات",
+				"note": "ترابيزة زيادة",
+				"reply": ["waiter", "ضمّيت الترابيزات. دلوقتي اللي في الأول يعطس، اللي في الآخر يقول يرحمكم الله."],
+				"effect": {"tables": 1}
+			},
+			{"text": "نولّع بابور كمان", "note": "طلب زيادة على النار", "reply": ["coal", "بابورين؟ أنا كده مش قهوجي، أنا سواق قطر!"], "effect": {"stoves": 1}}
+		],
+		"shop": "السمك",
+		"reward": 360,
+		"goal": {"kind": "sell", "drink": "kebda", "text": "الصيادين جعانين: قدّم {orders} كبدة", "count": 7},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.8,
+			"patience": 0.478,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"combo": 21,
+			"happy": 77,
+			"menu": ["tea", "tea", "mint", "coffee", "shisha", "kebda", "kebda", "kebda"],
+			"people": ["n3", "n1", "n5", "n6", "n2", "seller", "dither", "miser", "fol"],
+			"events": [{"kind": "ball", "at": 45}]
+		}
+	},
+	{
+		"id": "alex-03",
+		"place": "alex",
+		"title": "زحمة المصيف",
+		"time": "day",
+		"talk": [
+			["n4", "يا جماعة المصيّفين وصلوا! الشاطئ مفيهوش مكان لفوطة."],
+			["hurry", "أنا جاية أستجم.. بس بسرعة، القطر الساعة ستة."],
+			["waiter", "حتى في المصيف مستعجلة يا مدام شهيرة؟"],
+			["boss", "الليمون الساقع هو سلاحنا النهاردة. محدش يفضل عطشان."]
+		],
+		"question": "سلاحنا إيه؟",
+		"choices": [
+			{
+				"text": "ليمون ساقع على الباب",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n4", "ليمون على الباب؟ أنا دخلت مرتين من بابين مختلفين!"],
+				"effect": {"patience": 1.15}
+			},
+			{"text": "شماسي زيادة", "note": "ترابيزة زيادة", "reply": ["hurry", "شمسية! أخيرًا هستجمّ.. معاكم سبع دقايق."], "effect": {"tables": 1}}
+		],
+		"shop": "عدة الصيد",
+		"reward": 430,
+		"goal": {"kind": "money", "count": 1100, "text": "اجمع {n} ج في زحمة المصيف"},
+		"shift": {
+			"seconds": 100,
+			"tables": 3,
+			"gap": 2.84,
+			"patience": 0.478,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"combo": 23,
+			"happy": 80,
+			"menu": ["lemon", "lemon", "tea", "coffee", "shisha", "kebda"],
+			"people": ["hurry", "n1", "n2", "n4", "n5", "n6", "miser", "dither", "regular", "fol"],
+			"events": [{"kind": "ball", "at": 22}, {"kind": "ball", "at": 54}]
+		}
+	},
+	{
+		"id": "alex-04",
+		"place": "alex",
+		"title": "النوّة جاية",
+		"time": "night",
+		"talk": [
+			["n3", "اسمعوا مني، دي ريحة نوّة. قدامنا ساعة والدنيا هتقلب."],
+			["miser", "ساعة؟ يبقى أشرب بسرعة وأمشي من غير ما أحاسب."],
+			["boss", "قاعد يا عم قرني، الباب ده محدش بيخرج منه بردان ولا مديون."],
+			["coal", "دخّلوا الكراسي البعيدة، وزوّدوا الفحم!"]
+		],
+		"question": "نواجهها إزاي؟",
+		"choices": [
+			{
+				"text": "كشافات وشمع",
+				"note": "الضلمة تبقى أخف، وتكلّفك 40 ج",
+				"reply": ["miser", "شمع؟ افتكرته عيد ميلادي. كنت هقول محدش يجيب هدايا وتدفّعوني تمنها."],
+				"effect": {"torch": 1, "cost": 40}
+			},
+			{"text": "سحلب للكل", "note": "البقشيش يعلى", "reply": ["n3", "نوّة وسحلب؟ يا ريت النوّة تيجي كل يوم!"], "effect": {"tips": 1.3}}
+		],
+		"shop": "الكبدة",
+		"reward": 260,
+		"goal": {"kind": "lost", "count": 2, "text": "النوّة هتقطع النور مرتين. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 3.98,
+			"patience": 0.405,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"combo": 19,
+			"happy": 68,
+			"menu": ["sahlab", "tea", "coffee", "mint", "shisha", "kebda"],
+			"people": ["n3", "n1", "n2", "miser", "regular", "n5", "hurry", "seller", "n6", "fol"],
+			"events": [{"kind": "dark", "at": 18}, {"kind": "dark", "at": 50}]
+		}
+	},
+	{
+		"id": "alex-05",
+		"place": "alex",
+		"title": "عيد ميلاد سلمى",
+		"time": "night",
+		"talk": [
+			["n6", "ششش! عيد ميلاد سلمى الليلة وهي فاكرة إننا ناسيين."],
+			["waiter", "والتورتة فين؟"],
+			["n6", "التورتة.. أنا كنت المفروض أجيب التورتة؟!"],
+			["boss", "خلاص يا ميدو. إحنا هنعملها ليلة تنسى فيها التورتة أصلًا."]
+		],
+		"question": "المفاجأة إيه؟",
+		"choices": [
+			{
+				"text": "أغنية من القهوة كلها",
+				"note": "الناس تستنى أكتر",
+				"reply": ["waiter", "القهوة كلها بتغني، وكل واحد في أغنية لوحده."],
+				"effect": {"patience": 1.12}
+			},
+			{
+				"text": "زينة وبلالين",
+				"note": "البقشيش يعلى",
+				"reply": ["n6", "نفخت أربعين بلونة. اللي بيتكلم دلوقتي مش أنا، ده الهوا اللي فاضل."],
+				"effect": {"tips": 1.3}
+			}
+		],
+		"shop": "الجيلاتي",
+		"reward": 500,
+		"goal": {"kind": "joy", "count": 66, "text": "خلّي رضا الناس كلها فوق {n}%"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 4.35,
+			"patience": 0.478,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"combo": 23,
+			"happy": 75,
+			"menu": ["lemon", "tea", "coffee", "shisha", "icecream"],
+			"people": ["n5", "n6", "dj", "dither", "n1", "n2", "regular", "hurry", "miser", "fol"],
+			"events": [{"kind": "drum", "at": 44}],
+			"vip": {"who": "n4", "after": 5, "drink": "lemon", "perfect": true}
+		}
+	},
+	{
+		"id": "alex-06",
+		"place": "alex",
+		"title": "سباق المراكب",
+		"time": "day",
+		"talk": [
+			["n3", "النهاردة سباق المراكب، وأنا بقالي عشر سنين باخد التاني."],
+			["dither", "أشجعك ولا أشجع الأول؟ محتار بصراحة."],
+			["n3", "شجّعني يا بني، ده أنا قاعد جنبك!"],
+			["boss", "كل ما مركبك تعدّي قدامنا يا ريس، القهوة كلها هتقف."]
+		],
+		"question": "نشجّع إزاي؟",
+		"choices": [
+			{
+				"text": "زيكا يجري بالصينية مع المركب",
+				"note": "زيكا أسرع",
+				"reply": ["waiter", "هجري مع المركب؟ يا معلمة المركب عنده شراع، وأنا عندي شبشب!"],
+				"effect": {"speed": 0.18}
+			},
+			{
+				"text": "شاي ببلاش لو كسب",
+				"note": "الناس تستنى أكتر، وتكلّفك 50 ج",
+				"reply": ["n3", "ببلاش لو كسبت؟ ده أنا كده بقى عندي جمهور!"],
+				"effect": {"patience": 1.15, "cost": 50}
+			}
+		],
+		"shop": "المراكب",
+		"reward": 280,
+		"goal": {"kind": "run", "text": "اخدم {tables} ورا بعض قبل خط النهاية", "count": 13},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.83,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"combo": 16,
+			"happy": 73,
+			"menu": ["tea", "coffee", "lemon", "mint", "shisha", "kebda"],
+			"people": ["n3", "dither", "n1", "n2", "n4", "n5", "n6", "seller", "miser", "hurry", "fol"],
+			"events": [{"kind": "ball", "at": 18}, {"kind": "cat", "at": 42}]
+		}
+	},
+	{
+		"id": "alex-07",
+		"place": "alex",
+		"title": "القطة لقت شغل",
+		"time": "night",
+		"talk": [
+			["waiter", "يا معلمة! بسكوتة مصاحبة قطط الميناء كلها، وعاملين اجتماع تحت النصبة!"],
+			["coal", "دي مش قطة دي زعيمة."],
+			["n3", "ده عشان ريحة السمك في إيدي. استحملوني الليلة."],
+			["boss", "اللي يهشّ قطة، يهشّها بحنية. يلا نشتغل."]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "طبق سمك بعيد عن الترابيزات",
+				"note": "البقشيش يعلى، وتكلّفك 30 ج",
+				"reply": ["n3", "القطط بتاكل سمك من إيد غيري؟ خيانة!"],
+				"effect": {"tips": 1.3, "cost": 30}
+			},
+			{"text": "زيكا يصحصح", "note": "زيكا أسرع", "reply": ["waiter", "هصحصح! أنا والقطة دلوقتي بيننا نظرات."], "effect": {"speed": 0.15}}
+		],
+		"shop": "الصدف",
+		"reward": 390,
+		"goal": {"kind": "tips", "text": "القطط بتضحّك الناس: اجمع {n} ج بقشيش", "count": 160},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.77,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"combo": 20,
+			"happy": 69,
+			"menu": ["tea", "coffee", "shisha", "mint", "icecream"],
+			"people": ["n3", "n1", "n2", "n4", "n5", "n6", "miser", "regular", "dj", "hurry", "fol"],
+			"events": [{"kind": "cat", "at": 16}, {"kind": "cat", "at": 34}, {"kind": "cat", "at": 52}, {"kind": "cat", "at": 70}]
+		}
+	},
+	{
+		"id": "alex-08",
+		"place": "alex",
+		"title": "المصوّر على الكورنيش",
+		"time": "day",
+		"talk": [
+			["n5", "فيه مصوّر بيلف على قهاوي الكورنيش، والصورة الحلوة هتنزل في المعرض."],
+			["boss", "يصوّر إيه؟ إحنا ناس بتشتغل."],
+			["n5", "ما هو ده اللي بيصوّره يا معلمة. الشغل المظبوط."],
+			["waiter", "يعني كل صبّة لازم تطلع زي الصورة. ربنا يستر."]
+		],
+		"question": "نستعد إزاي؟",
+		"choices": [
+			{
+				"text": "فناجين جديدة",
+				"note": "البقشيش يعلى، وتكلّفك 50 ج",
+				"reply": ["boss", "فناجين جديدة. اللي هيكسر واحد فيهم، صورته هتتعلّق جنبها."],
+				"effect": {"tips": 1.4, "cost": 50}
+			},
+			{"text": "على طبيعتنا", "note": "الناس تستنى أكتر", "reply": ["n5", "على طبيعتكم؟ طب خلّي زيكا يقفل بقّه في الصورة."], "effect": {"patience": 1.12}}
+		],
+		"shop": "النجّار",
+		"reward": 310,
+		"goal": {"kind": "perfect", "count": 5, "text": "صبّ {drinks} مظبوطين للصورة"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 4.52,
+			"patience": 0.401,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"combo": 18,
+			"happy": 67,
+			"menu": ["coffee", "tea", "mint", "lemon", "shisha", "icecream"],
+			"people": ["n1", "n2", "n3", "n4", "n6", "regular", "hurry", "miser", "dither", "fol"],
+			"events": [{"kind": "cat", "at": 40}],
+			"vip": {"who": "n5", "after": 6, "drink": "coffee", "perfect": true}
+		}
+	},
+	{
+		"id": "alex-09",
+		"place": "alex",
+		"title": "ليلة طرب على البحر",
+		"time": "night",
+		"talk": [
+			["guest", "بحر وقمر وقهوة نعمة.. لو ماغنّتش هنا، أغني فين؟"],
+			["regular", "غنّي يا بدرية، الموج نفسه مستني."],
+			["dj", "وأنا جايب السماعة الصغيرة.. اللي هي الكبيرة بس وطّيتها."],
+			["boss", "بدرية أولًا، وبعدها كاسيتا. الأصول أصول."]
+		],
+		"question": "نرتّبها إزاي؟",
+		"choices": [
+			{"text": "بدرية طول الليل", "note": "البقشيش يعلى", "reply": ["guest", "طول الليل؟ البحر نفسه هيطلب إعادة!"], "effect": {"tips": 1.35}},
+			{"text": "نص ونص", "note": "زباين أكتر", "reply": ["dj", "نص ليها ونص ليا؟ أنا موافق، بس نصّي أعلى."], "effect": {"gap": 0.88}}
+		],
+		"shop": "المكتبة البحرية",
+		"reward": 550,
+		"goal": {"kind": "vip", "count": 24, "text": "ماتخليش بدرية تستنى أكتر من {n} ثانية"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 3.76,
+			"patience": 0.521,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"combo": 25,
+			"happy": 69,
+			"menu": ["shisha", "tea", "coffee", "lemon", "kebda", "icecream"],
+			"people": ["regular", "dj", "n1", "n2", "n3", "n4", "n5", "n6", "miser", "hurry", "fol"],
+			"events": [{"kind": "dark", "at": 40}],
+			"vip": {"who": "guest", "after": 5, "drink": "shisha"}
+		}
+	},
+	{
+		"id": "alex-10",
+		"place": "alex",
+		"title": "فرح على المركب",
+		"time": "night",
+		"talk": [
+			["bride", "أنا والعريس قررنا نعمل عيد جوازنا الأول على المركب!"],
+			["groom", "وهي قالت المعازيم كلهم يعدّوا على القهوة الأول."],
+			["waiter", "المعازيم كام؟"],
+			["bride", "يعني.. إسكندرية كلها."]
+		],
+		"question": "نجاملهم بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للكل",
+				"note": "البقشيش يعلى قوي، وتكلّفك 80 ج",
+				"reply": ["groom", "شربات للكل؟ والبحر كمان واقف في الطابور!"],
+				"effect": {"tips": 1.7, "cost": 80}
+			},
+			{
+				"text": "فوانيس على السور",
+				"note": "الناس تستنى أكتر",
+				"reply": ["bride", "فوانيس على السور! أحلى من القاعة اللي سابت العربون عندها."],
+				"effect": {"patience": 1.15}
+			}
+		],
+		"shop": "الترام",
+		"reward": 480,
+		"goal": {"kind": "drum", "count": 11, "text": "اضرب على الطبلة {n} مرة مظبوطين"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 4.32,
+			"patience": 0.438,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"combo": 21,
+			"happy": 66,
+			"menu": ["lemon", "mint", "tea", "coffee", "shisha", "icecream"],
+			"people": ["n1", "n2", "n3", "n4", "n5", "n6", "dj", "regular", "miser", "dither", "fol"],
+			"events": [{"kind": "drum", "at": 13}],
+			"vip": {"who": "groom", "after": 4, "drink": "lemon", "double": true}
+		}
+	},
+	{
+		"id": "alex-11",
+		"place": "alex",
+		"title": "قهوة الميدان نزلت البحر",
+		"time": "day",
+		"talk": [
+			["dither", "يا جماعة.. قهوة الميدان فتحت فرع جنبنا. وعاملين الشاي بنص التمن."],
+			["coal", "ورانا ورانا؟ حتى البحر؟"],
+			["boss", "اللي بيبيع بنص التمن، بيبيع نص شاي. شغلنا هو اللي هيتكلم."],
+			["waiter", "المرة دي مش هنعلّق يافطتهم، هنخليهم يمسحوها."]
+		],
+		"question": "نكسبهم بإيه؟",
+		"choices": [
+			{"text": "السرعة", "note": "زيكا أسرع", "reply": ["waiter", "أسرع منهم؟ دول لسه بيكتبوا الطلب، وأنا بحاسب!"], "effect": {"speed": 0.16}},
+			{
+				"text": "المزاج",
+				"note": "البقشيش يعلى",
+				"reply": ["dither", "أنا جيت أقعد عندهم، ورجلي جابتني هنا. رجلي عمرها ماكانت محتارة."],
+				"effect": {"tips": 1.4}
+			}
+		],
+		"shop": "الأسطوانات القديمة",
+		"reward": 390,
+		"goal": {"kind": "money", "count": 1050, "text": "اكسب {n} ج قبل الفرع التاني"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.94,
+			"patience": 0.521,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"combo": 22,
+			"happy": 70,
+			"menu": ["tea", "coffee", "lemon", "shisha", "mint", "kebda", "icecream"],
+			"people": ["dither", "hurry", "n1", "n2", "n3", "n4", "n5", "n6", "miser", "seller", "regular", "fol"],
+			"events": [{"kind": "ball", "at": 26}, {"kind": "cat", "at": 56}]
+		}
+	},
+	{
+		"id": "alex-12",
+		"place": "alex",
+		"title": "الفنار",
+		"time": "night",
+		"talk": [
+			["n3", "الفنار بقاله سنين مطفي. زمان كان بينوّر للمراكب وهي راجعة."],
+			["regular", "الحاج كان يقولّي: اللي تايه يبص على النور ويرجع."],
+			["boss", "يبقى الليلة نجمع تمن تصليحه، من أول كوباية لآخر كوباية."],
+			["waiter", "يا سلام يا معلمة! القهوة تنوّر البحر كله!"]
+		],
+		"question": "نبدأ بمين؟",
+		"choices": [
+			{"text": "بالصيادين", "note": "الناس تستنى أكتر", "reply": ["n3", "الصيادين الأول! أهو أول مرة نوصل قبل السمك."], "effect": {"patience": 1.12}},
+			{
+				"text": "بالحاجة زينات",
+				"note": "البقشيش يعلى",
+				"reply": ["regular", "أنا الأول؟ طب ولّعوا الفنار بسرعة، قبل ما أعيّط والكحل يسيح."],
+				"effect": {"tips": 1.35}
+			}
+		],
+		"shop": "الفنار",
+		"reward": 440,
+		"goal": {"kind": "serve", "count": 38, "text": "اخدم {orders}، ومايمشيش أكتر من 3", "lost_max": 3},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.81,
+			"patience": 0.438,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"combo": 17,
+			"happy": 60,
+			"menu": ["tea", "coffee", "mint", "shisha", "sahlab", "kebda", "icecream"],
+			"people": ["n3", "n1", "n2", "n4", "n5", "n6", "miser", "seller", "dj", "dither", "hurry", "fol"],
+			"events": [{"kind": "dark", "at": 26}, {"kind": "drum", "at": 60}],
+			"vip": {"who": "regular", "after": 4, "drink": "mint", "perfect": true}
+		}
+	}
+]

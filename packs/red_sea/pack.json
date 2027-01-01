@@ -1,0 +1,6 @@
+{
+	"id": "red_sea",
+	"version": 1,
+	"title": "البحر الأحمر",
+	"needs": {"cairo": 1}
+}

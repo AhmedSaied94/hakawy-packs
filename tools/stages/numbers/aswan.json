@@ -1,0 +1,98 @@
+{
+	"aswan-01": {
+		"combo": 28,
+		"count": 47,
+		"happy": 80,
+		"income": 4487,
+		"patience": 0.282,
+		"reward": 1066
+	},
+	"aswan-02": {
+		"combo": 36,
+		"count": 3,
+		"happy": 86,
+		"income": 5144,
+		"patience": 0.282,
+		"reward": 1287
+	},
+	"aswan-03": {
+		"combo": 29,
+		"count": 1000,
+		"happy": 82,
+		"income": 4913,
+		"patience": 0.282,
+		"reward": 1167
+	},
+	"aswan-04": {
+		"combo": 30,
+		"count": 79,
+		"happy": 82,
+		"income": 4399,
+		"patience": 0.282,
+		"reward": 1042
+	},
+	"aswan-05": {
+		"combo": 20,
+		"count": 13,
+		"happy": 78,
+		"income": 2748,
+		"patience": 0.337,
+		"reward": 651
+	},
+	"aswan-06": {
+		"combo": 29,
+		"count": 11,
+		"happy": 80,
+		"income": 5043,
+		"patience": 0.282,
+		"reward": 1164
+	},
+	"aswan-07": {
+		"combo": 21,
+		"count": 17,
+		"happy": 77,
+		"income": 3063,
+		"patience": 0.282,
+		"reward": 654
+	},
+	"aswan-08": {
+		"combo": 27,
+		"count": 910,
+		"happy": 75,
+		"income": 5266,
+		"patience": 0.282,
+		"reward": 1128
+	},
+	"aswan-09": {
+		"combo": 31,
+		"count": 12,
+		"happy": 77,
+		"income": 6238,
+		"patience": 0.282,
+		"reward": 1309
+	},
+	"aswan-10": {
+		"combo": 21,
+		"count": 39,
+		"happy": 71,
+		"income": 3723,
+		"patience": 0.282,
+		"reward": 766
+	},
+	"aswan-11": {
+		"combo": 29,
+		"count": 5,
+		"happy": 80,
+		"income": 4542,
+		"patience": 0.282,
+		"reward": 950
+	},
+	"aswan-12": {
+		"combo": 27,
+		"count": 65,
+		"happy": 77,
+		"income": 6682,
+		"patience": 0.282,
+		"reward": 1304
+	}
+}

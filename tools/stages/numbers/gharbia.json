@@ -1,0 +1,98 @@
+{
+	"gharbia-01": {
+		"combo": 25,
+		"count": 39,
+		"happy": 78,
+		"income": 1960,
+		"patience": 0.401,
+		"reward": 517
+	},
+	"gharbia-02": {
+		"combo": 18,
+		"count": 12,
+		"happy": 78,
+		"income": 1424,
+		"patience": 0.401,
+		"reward": 347
+	},
+	"gharbia-03": {
+		"combo": 24,
+		"count": 1550,
+		"happy": 76,
+		"income": 2412,
+		"patience": 0.401,
+		"reward": 617
+	},
+	"gharbia-04": {
+		"combo": 22,
+		"count": 14,
+		"happy": 72,
+		"income": 1692,
+		"patience": 0.337,
+		"reward": 407
+	},
+	"gharbia-05": {
+		"combo": 21,
+		"count": 10,
+		"happy": 73,
+		"income": 2295,
+		"patience": 0.438,
+		"reward": 575
+	},
+	"gharbia-06": {
+		"combo": 17,
+		"count": 26,
+		"happy": 74,
+		"income": 1444,
+		"patience": 0.478,
+		"reward": 337
+	},
+	"gharbia-07": {
+		"combo": 20,
+		"count": 8,
+		"happy": 70,
+		"income": 2181,
+		"patience": 0.401,
+		"reward": 501
+	},
+	"gharbia-08": {
+		"combo": 20,
+		"count": 63,
+		"happy": 71,
+		"income": 2406,
+		"patience": 0.401,
+		"reward": 543
+	},
+	"gharbia-09": {
+		"combo": 26,
+		"count": 5,
+		"happy": 75,
+		"income": 1954,
+		"patience": 0.438,
+		"reward": 456
+	},
+	"gharbia-10": {
+		"combo": 25,
+		"count": 16,
+		"happy": 73,
+		"income": 2153,
+		"patience": 0.401,
+		"reward": 493
+	},
+	"gharbia-11": {
+		"combo": 17,
+		"count": 2,
+		"happy": 64,
+		"income": 2027,
+		"patience": 0.379,
+		"reward": 450
+	},
+	"gharbia-12": {
+		"combo": 31,
+		"count": 370,
+		"happy": 75,
+		"income": 3236,
+		"patience": 0.438,
+		"reward": 677
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"id": "damietta",
+	"version": 1,
+	"title": "دمياط",
+	"needs": {"cairo": 1}
+}

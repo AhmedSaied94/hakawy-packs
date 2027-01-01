@@ -1,0 +1,98 @@
+{
+	"red_sea-01": {
+		"combo": 30,
+		"count": 45,
+		"happy": 83,
+		"income": 4517,
+		"patience": 0.308,
+		"reward": 1086
+	},
+	"red_sea-02": {
+		"combo": 35,
+		"count": 29,
+		"happy": 81,
+		"income": 6454,
+		"patience": 0.282,
+		"reward": 1529
+	},
+	"red_sea-03": {
+		"combo": 28,
+		"count": 4,
+		"happy": 81,
+		"income": 3857,
+		"patience": 0.282,
+		"reward": 900
+	},
+	"red_sea-04": {
+		"combo": 27,
+		"count": 13,
+		"happy": 81,
+		"income": 4365,
+		"patience": 0.282,
+		"reward": 1034
+	},
+	"red_sea-05": {
+		"combo": 24,
+		"count": 67,
+		"happy": 73,
+		"income": 4726,
+		"patience": 0.282,
+		"reward": 1103
+	},
+	"red_sea-06": {
+		"combo": 21,
+		"count": 2,
+		"happy": 69,
+		"income": 3109,
+		"patience": 0.282,
+		"reward": 738
+	},
+	"red_sea-07": {
+		"combo": 27,
+		"count": 2800,
+		"happy": 71,
+		"income": 4411,
+		"patience": 0.308,
+		"reward": 1056
+	},
+	"red_sea-08": {
+		"combo": 28,
+		"count": 11,
+		"happy": 74,
+		"income": 5354,
+		"patience": 0.282,
+		"reward": 1120
+	},
+	"red_sea-09": {
+		"combo": 21,
+		"count": 32,
+		"happy": 75,
+		"income": 2934,
+		"patience": 0.308,
+		"reward": 713
+	},
+	"red_sea-10": {
+		"combo": 22,
+		"count": 12,
+		"happy": 71,
+		"income": 5813,
+		"patience": 0.282,
+		"reward": 1152
+	},
+	"red_sea-11": {
+		"combo": 31,
+		"count": 78,
+		"happy": 79,
+		"income": 4647,
+		"patience": 0.282,
+		"reward": 953
+	},
+	"red_sea-12": {
+		"combo": 24,
+		"count": 23,
+		"happy": 67,
+		"income": 5065,
+		"patience": 0.308,
+		"reward": 1128
+	}
+}

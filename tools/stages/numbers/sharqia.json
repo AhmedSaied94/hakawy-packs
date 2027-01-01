@@ -1,0 +1,98 @@
+{
+	"sharqia-01": {
+		"combo": 26,
+		"count": 10,
+		"happy": 80,
+		"income": 2687,
+		"patience": 0.401,
+		"reward": 682
+	},
+	"sharqia-02": {
+		"combo": 26,
+		"count": 3,
+		"happy": 84,
+		"income": 1916,
+		"patience": 0.401,
+		"reward": 501
+	},
+	"sharqia-03": {
+		"combo": 31,
+		"count": 2000,
+		"happy": 75,
+		"income": 3162,
+		"patience": 0.368,
+		"reward": 771
+	},
+	"sharqia-04": {
+		"combo": 26,
+		"count": 430,
+		"happy": 80,
+		"income": 2573,
+		"patience": 0.401,
+		"reward": 610
+	},
+	"sharqia-05": {
+		"combo": 17,
+		"count": 10,
+		"happy": 72,
+		"income": 1399,
+		"patience": 0.368,
+		"reward": 367
+	},
+	"sharqia-06": {
+		"combo": 33,
+		"count": 2,
+		"happy": 78,
+		"income": 3116,
+		"patience": 0.401,
+		"reward": 727
+	},
+	"sharqia-07": {
+		"combo": 26,
+		"count": 11,
+		"happy": 70,
+		"income": 2784,
+		"patience": 0.368,
+		"reward": 650
+	},
+	"sharqia-08": {
+		"combo": 20,
+		"count": 63,
+		"happy": 67,
+		"income": 2710,
+		"patience": 0.337,
+		"reward": 601
+	},
+	"sharqia-09": {
+		"combo": 20,
+		"count": 32,
+		"happy": 66,
+		"income": 1827,
+		"patience": 0.368,
+		"reward": 430
+	},
+	"sharqia-10": {
+		"combo": 26,
+		"count": 12,
+		"happy": 73,
+		"income": 3337,
+		"patience": 0.401,
+		"reward": 710
+	},
+	"sharqia-11": {
+		"combo": 19,
+		"count": 1250,
+		"happy": 67,
+		"income": 2423,
+		"patience": 0.438,
+		"reward": 476
+	},
+	"sharqia-12": {
+		"combo": 31,
+		"count": 480,
+		"happy": 76,
+		"income": 3556,
+		"patience": 0.438,
+		"reward": 728
+	}
+}

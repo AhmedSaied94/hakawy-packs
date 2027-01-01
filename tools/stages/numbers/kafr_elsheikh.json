@@ -1,0 +1,98 @@
+{
+	"kafr_elsheikh-01": {
+		"combo": 27,
+		"count": 36,
+		"happy": 86,
+		"income": 2252,
+		"patience": 0.478,
+		"reward": 564
+	},
+	"kafr_elsheikh-02": {
+		"combo": 20,
+		"count": 2,
+		"happy": 70,
+		"income": 1524,
+		"patience": 0.31,
+		"reward": 416
+	},
+	"kafr_elsheikh-03": {
+		"combo": 25,
+		"count": 11,
+		"happy": 74,
+		"income": 3324,
+		"patience": 0.337,
+		"reward": 763
+	},
+	"kafr_elsheikh-04": {
+		"combo": 21,
+		"count": 2,
+		"happy": 74,
+		"income": 1591,
+		"patience": 0.337,
+		"reward": 418
+	},
+	"kafr_elsheikh-05": {
+		"combo": 32,
+		"count": 60,
+		"happy": 80,
+		"income": 3014,
+		"patience": 0.401,
+		"reward": 754
+	},
+	"kafr_elsheikh-06": {
+		"combo": 20,
+		"count": 1300,
+		"happy": 72,
+		"income": 2409,
+		"patience": 0.401,
+		"reward": 513
+	},
+	"kafr_elsheikh-07": {
+		"combo": 25,
+		"count": 64,
+		"happy": 73,
+		"income": 2260,
+		"patience": 0.368,
+		"reward": 535
+	},
+	"kafr_elsheikh-08": {
+		"combo": 27,
+		"count": 19,
+		"happy": 73,
+		"income": 2741,
+		"patience": 0.401,
+		"reward": 619
+	},
+	"kafr_elsheikh-09": {
+		"combo": 17,
+		"count": 27,
+		"happy": 70,
+		"income": 1496,
+		"patience": 0.401,
+		"reward": 366
+	},
+	"kafr_elsheikh-10": {
+		"combo": 23,
+		"count": 12,
+		"happy": 74,
+		"income": 2999,
+		"patience": 0.401,
+		"reward": 684
+	},
+	"kafr_elsheikh-11": {
+		"combo": 22,
+		"count": 220,
+		"happy": 70,
+		"income": 2377,
+		"patience": 0.401,
+		"reward": 450
+	},
+	"kafr_elsheikh-12": {
+		"combo": 17,
+		"count": 15,
+		"happy": 60,
+		"income": 2593,
+		"patience": 0.368,
+		"reward": 597
+	}
+}

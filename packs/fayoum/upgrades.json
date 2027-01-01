@@ -1,0 +1,21 @@
+{
+	"make_farkha": {
+		"name": "نص فرخة",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 112 ج",
+		"shelf": "menu",
+		"adds": "farkha",
+		"prices": [9400],
+		"nights": [194],
+		"effect": {"tips": 1.01},
+		"needs": {"grill": 2}
+	},
+	"lamps": {
+		"name": "عمدان نور قديمة",
+		"note": "الرصيف ينوّر، والبقشيش يزيد",
+		"shelf": "decor",
+		"look": "lamps",
+		"prices": [15000],
+		"nights": [199],
+		"effect": {"tips": 1.05}
+	}
+}

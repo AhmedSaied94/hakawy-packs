@@ -1,0 +1,98 @@
+{
+	"assiut-01": {
+		"combo": 27,
+		"count": 9,
+		"happy": 82,
+		"income": 3944,
+		"patience": 0.337,
+		"reward": 1056
+	},
+	"assiut-02": {
+		"combo": 26,
+		"count": 700,
+		"happy": 75,
+		"income": 4230,
+		"patience": 0.282,
+		"reward": 1054
+	},
+	"assiut-03": {
+		"combo": 23,
+		"count": 2,
+		"happy": 72,
+		"income": 2753,
+		"patience": 0.282,
+		"reward": 700
+	},
+	"assiut-04": {
+		"combo": 28,
+		"count": 11,
+		"happy": 80,
+		"income": 4854,
+		"patience": 0.308,
+		"reward": 1163
+	},
+	"assiut-05": {
+		"combo": 20,
+		"count": 1400,
+		"happy": 78,
+		"income": 2471,
+		"patience": 0.337,
+		"reward": 594
+	},
+	"assiut-06": {
+		"combo": 18,
+		"count": 65,
+		"happy": 67,
+		"income": 3153,
+		"patience": 0.308,
+		"reward": 712
+	},
+	"assiut-07": {
+		"combo": 22,
+		"count": 2250,
+		"happy": 71,
+		"income": 3607,
+		"patience": 0.337,
+		"reward": 840
+	},
+	"assiut-08": {
+		"combo": 25,
+		"count": 11,
+		"happy": 73,
+		"income": 4979,
+		"patience": 0.308,
+		"reward": 1066
+	},
+	"assiut-09": {
+		"combo": 26,
+		"count": 36,
+		"happy": 76,
+		"income": 3004,
+		"patience": 0.308,
+		"reward": 690
+	},
+	"assiut-10": {
+		"combo": 27,
+		"count": 65,
+		"happy": 73,
+		"income": 5312,
+		"patience": 0.308,
+		"reward": 1111
+	},
+	"assiut-11": {
+		"combo": 21,
+		"count": 5,
+		"happy": 70,
+		"income": 3692,
+		"patience": 0.282,
+		"reward": 772
+	},
+	"assiut-12": {
+		"combo": 20,
+		"count": 52,
+		"happy": 68,
+		"income": 5238,
+		"patience": 0.308,
+		"reward": 936
+	}
+}

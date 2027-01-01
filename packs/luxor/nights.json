@@ -1,0 +1,470 @@
+[
+	{
+		"id": "luxor-01",
+		"place": "luxor",
+		"title": "صباح الخير يا الأقصر",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["abdo", "أنا اللي قلت لهم. نورتوا طيبة أم مية باب!"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 500 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 500, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "البازار",
+		"reward": 1000,
+		"goal": {"kind": "money", "count": 2450, "text": "اجمع {n} ج في أول يوم"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.67,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "cocktail", "shisha"],
+			"people": ["hurry", "n3", "n6", "n4", "n1", "seller", "n5", "miser", "abdo"],
+			"events": [],
+			"combo": 27,
+			"happy": 78
+		}
+	},
+	{
+		"id": "luxor-02",
+		"place": "luxor",
+		"title": "سوق الأقصر",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 600 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 600}}
+		],
+		"shop": "العطور",
+		"reward": 800,
+		"goal": {"kind": "tips", "count": 560, "text": "التجار جيبهم مليان: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 2.79,
+			"patience": 0.308,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "cocktail"],
+			"people": ["miser", "hurry", "n6", "n4", "dither", "dj", "n3", "seller", "abdo"],
+			"events": [{"kind": "ball", "at": 40}],
+			"combo": 26,
+			"happy": 78
+		}
+	},
+	{
+		"id": "luxor-03",
+		"place": "luxor",
+		"title": "ضيوف معبد الأقصر",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند معبد الأقصر، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "الفخراني",
+		"reward": 1300,
+		"goal": {"kind": "sell", "count": 11, "text": "السياح عايزين كوكتيل: قدّم {orders} منه", "drink": "cocktail"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 3.06,
+			"patience": 0.282,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "sahlab", "cocktail", "cocktail", "cocktail", "shisha"],
+			"people": ["n4", "hurry", "regular", "seller", "n1", "n2", "dj", "miser", "abdo"],
+			"events": [{"kind": "cat", "at": 36}, {"kind": "bus", "at": 61}],
+			"combo": 27,
+			"happy": 78
+		}
+	},
+	{
+		"id": "luxor-04",
+		"place": "luxor",
+		"title": "بدرية في الأقصر",
+		"time": "night",
+		"talk": [
+			["guest", "الأقصر وحشاني! جاية أغني لأهلها، بس أول حاجة: كوباية مظبوطة."],
+			["waiter", "يا ست الكل، الكوباية بتلبس وجاية."],
+			["regular", "صوتها يخلّي معبد الأقصر يهتز!"],
+			["boss", "محدش يخلّيها تستنى. دي لو زعلت، البلد كلها تزعل."]
+		],
+		"question": "نستقبلها إزاي؟",
+		"choices": [
+			{
+				"text": "ورد على الترابيزة",
+				"note": "بتكلف 400 ج، والسمعة تعلى",
+				"reply": ["guest", "ورد بلدي! الله على الذوق."],
+				"effect": {"cost": 400, "fame": 6, "patience": 1.05}
+			},
+			{"text": "نهدّي القهوة", "note": "الناس تستنى أكتر", "reply": ["coal", "هسسس.. الست هتقول آه."], "effect": {"patience": 1.15}}
+		],
+		"shop": "الفرن",
+		"reward": 950,
+		"goal": {"kind": "vip", "count": 13, "text": "بدرية ماتستناش أكتر من {n} ثانية"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.65,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "sahlab", "cocktail", "shisha"],
+			"people": ["n6", "n2", "n1", "hurry", "miser", "seller", "regular", "amthal", "abdo"],
+			"events": [{"kind": "dark", "at": 43}],
+			"vip": {"who": "guest", "after": 3},
+			"combo": 27,
+			"happy": 81
+		}
+	},
+	{
+		"id": "luxor-05",
+		"place": "luxor",
+		"title": "خميس الأقصر",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في الأقصر يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "العصير",
+		"reward": 1250,
+		"goal": {"kind": "money", "count": 3350, "text": "اجمع {n} ج في سهرة الخميس"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 2.65,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "cocktail", "shisha"],
+			"people": ["regular", "n2", "n3", "dither", "n5", "n4", "n1", "n6", "abdo"],
+			"events": [{"kind": "ball", "at": 40}, {"kind": "dark", "at": 75}],
+			"combo": 33,
+			"happy": 74
+		}
+	},
+	{
+		"id": "luxor-06",
+		"place": "luxor",
+		"title": "الوصفة السرية",
+		"time": "day",
+		"talk": [
+			["n2", "بقالي سنين بعمل كوكتيل، ولا مرة طلع الطعم زي هنا."],
+			["abdo", "السر عندي. وأنا مابقولوش غير بعد تالت طلب."],
+			["waiter", "هات التلاتة مرة واحدة ونختصر."],
+			["boss", "اعمل كتير، وبصّ على الإيد وهي شغّالة. الصنعة بتتسرق بالعين."]
+		],
+		"question": "نتعلم السر إزاي؟",
+		"choices": [
+			{"text": "نعمل ورا بعض", "note": "طلب زيادة على النار", "reply": ["coal", "النار دي هتحفظ الوصفة قبلنا."], "effect": {"stoves": 1}},
+			{"text": "نعمل على مهلنا", "note": "الناس تستنى أكتر", "reply": ["n2", "الاستعجال بيبوّظ أي حاجة. حتى الاستعجال."], "effect": {"patience": 1.16}}
+		],
+		"shop": "المرمر",
+		"reward": 1150,
+		"goal": {"kind": "sell", "count": 11, "text": "قدّم كوكتيل: {orders} لحد ما السر يبان", "drink": "cocktail"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.17,
+			"patience": 0.308,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "mint", "sahlab", "cocktail", "cocktail", "cocktail"],
+			"people": ["amthal", "dither", "n5", "n4", "n6", "seller", "hurry", "miser", "abdo"],
+			"events": [{"kind": "inspector", "at": 37}, {"kind": "cat", "at": 62}],
+			"combo": 30,
+			"happy": 77
+		}
+	},
+	{
+		"id": "luxor-07",
+		"place": "luxor",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند معبد الأقصر! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 340 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 340, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "الحنطور",
+		"reward": 650,
+		"goal": {"kind": "run", "count": 13, "text": "اخدم {tables} ورا بعض من غير عياط"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 1.98,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "cocktail"],
+			"people": ["dj", "dither", "n5", "n1", "n3", "amthal", "regular", "n4", "abdo"],
+			"events": [{"kind": "ball", "at": 19}, {"kind": "wind", "at": 32}, {"kind": "bus", "at": 43}],
+			"combo": 19,
+			"happy": 75
+		}
+	},
+	{
+		"id": "luxor-08",
+		"place": "luxor",
+		"title": "التمثال اللي طلب شاي",
+		"time": "night",
+		"talk": [
+			["abdo", "أنا حارس المعبد من أربعين سنة. والنهارده سمعت تمثال بيقول: واحد مظبوط."],
+			["dither", "كان بيكلمني أنا؟ طب أرد أقول إيه؟"],
+			["waiter", "هو بيحاسب كاش ولا بالبردي؟"],
+			["boss", "ملك طلب كوباية، يبقى تطلع لايقة على ملك. وللي حواليه كمان."]
+		],
+		"question": "نودّي الطلب للتمثال؟",
+		"choices": [
+			{
+				"text": "زيكا يوصّله",
+				"note": "البقشيش يزيد 25%",
+				"reply": ["waiter", "سبتها قدامه. رجعت لقيتها فاضية.. ولقيت حسام بيمسح بقه."],
+				"effect": {"tips": 1.25}
+			},
+			{
+				"text": "نعزم الحرّاس",
+				"note": "بتكلف 850 ج، والناس تستنى أكتر",
+				"reply": ["abdo", "الملوك كلهم بيشكروكم. أنا سامعهم."],
+				"effect": {"cost": 850, "patience": 1.2}
+			}
+		],
+		"shop": "البردي",
+		"reward": 1250,
+		"goal": {"kind": "perfect", "count": 6, "text": "صبّ {drinks} تليق بملوك"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 2.63,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "cocktail", "shisha"],
+			"people": ["n3", "n6", "hurry", "seller", "miser", "n2", "n1", "dj", "abdo"],
+			"events": [{"kind": "coal", "at": 36}, {"kind": "dark", "at": 61}, {"kind": "hawi", "at": 89}],
+			"combo": 31,
+			"happy": 74
+		}
+	},
+	{
+		"id": "luxor-09",
+		"place": "luxor",
+		"title": "ليلة الامتحانات",
+		"time": "night",
+		"talk": [
+			["n5", "الامتحان بكرة، وأنا فاتح الكتاب لأول مرة. طلع فيه صور!"],
+			["n4", "أنا عايزة قهوة تصحّي، وهدوء، وقلم، ودعوة."],
+			["amthal", "من ذاكر وجد، ومن شرب قهوة سهر."],
+			["boss", "الطلبة دول مالهمش في البقشيش، بس ليهم في الدعاء."]
+		],
+		"question": "نساعد الطلبة بإيه؟",
+		"choices": [
+			{"text": "قهوة على طول", "note": "زيكا أسرع 15%", "reply": ["waiter", "قهوة لترابيزة الكيميا! وليمون لترابيزة التاريخ!"], "effect": {"speed": 0.15}},
+			{"text": "نذاكر معاهم", "note": "الناس تستنى أكتر", "reply": ["n3", "سؤال: عاصمة الأقصر إيه؟ .. أنا اللي بسأل!"], "effect": {"patience": 1.16}}
+		],
+		"shop": "البالون",
+		"reward": 800,
+		"goal": {"kind": "run", "count": 22, "text": "اخدم {tables} ورا بعض من غير ما حد يسرح"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 2.76,
+			"patience": 0.308,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "cocktail", "shisha"],
+			"people": ["miser", "n6", "dj", "dither", "n5", "n3", "hurry", "amthal", "abdo"],
+			"events": [{"kind": "goat", "at": 21}, {"kind": "hawi", "at": 34}, {"kind": "dark", "at": 50}, {"kind": "cat", "at": 63}],
+			"combo": 25,
+			"happy": 76
+		}
+	},
+	{
+		"id": "luxor-10",
+		"place": "luxor",
+		"title": "المعزة الهربانة",
+		"time": "day",
+		"talk": [
+			["abdo", "حد شاف معزة؟ بيضا، وليها دقن، ونظرتها مش مريحة."],
+			["waiter", "شفتها! كانت بتقرا المنيو."],
+			["boss", "تقرا براحتها، بس ماتطلبش. وماتقربش من الطلبات."],
+			["amthal", "المعزة الجعانة تحلم بسوق الشاي."]
+		],
+		"question": "نعمل إيه في المعزة؟",
+		"choices": [
+			{
+				"text": "نحط لها برسيم بره",
+				"note": "بتكلف 440 ج، والناس تتفرج وتستنى",
+				"reply": ["abdo", "كده هتعتبركم أهلها."],
+				"effect": {"cost": 440, "patience": 1.18}
+			},
+			{"text": "زيكا يحرس الصينية", "note": "زيكا أسرع 12%", "reply": ["waiter", "أنا والمعزة، واحد فينا بس اللي هيروّح."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الفضة",
+		"reward": 950,
+		"goal": {"kind": "joy", "count": 69, "text": "خلّي رضا الناس فوق {n}% رغم المعزة"},
+		"shift": {
+			"seconds": 90,
+			"tables": 5,
+			"gap": 2.63,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "sahlab", "cocktail", "shisha"],
+			"people": ["dither", "amthal", "n5", "n3", "n4", "n2", "seller", "miser", "abdo"],
+			"events": [{"kind": "goat", "at": 24}, {"kind": "hawi", "at": 39}, {"kind": "goat", "at": 53}, {"kind": "cat", "at": 69}],
+			"combo": 29,
+			"happy": 73
+		}
+	},
+	{
+		"id": "luxor-11",
+		"place": "luxor",
+		"title": "النور قطع عند معبد الأقصر",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! الأقصر كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "السايح عايز شاي بالنعناع من غير نعناع ومن غير شاي!"]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 380 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 380}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "الكباش",
+		"reward": 750,
+		"goal": {"kind": "lost", "count": 2, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 2.75,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "cocktail", "shisha"],
+			"people": ["n1", "n4", "amthal", "n5", "dj", "hurry", "seller", "n3", "abdo"],
+			"events": [{"kind": "hawi", "at": 21}, {"kind": "dark", "at": 37}, {"kind": "coal", "at": 50}, {"kind": "dark", "at": 64}],
+			"combo": 17,
+			"happy": 66
+		}
+	},
+	{
+		"id": "luxor-12",
+		"place": "luxor",
+		"title": "ليلة الأقصر الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في الأقصر. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 1150 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 1150, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 1550 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 1550}}
+		],
+		"shop": "المعبد",
+		"reward": 1100,
+		"goal": {"kind": "serve", "count": 54, "text": "اخدم {orders} في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 1.96,
+			"patience": 0.308,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "mint", "lemon", "cocktail", "shisha"],
+			"people": ["n6", "n3", "amthal", "dj", "seller", "hurry", "n4", "regular", "abdo"],
+			"events": [{"kind": "dark", "at": 24}, {"kind": "coal", "at": 42}, {"kind": "hawi", "at": 59}, {"kind": "drum", "at": 75}],
+			"combo": 23,
+			"happy": 73
+		}
+	}
+]

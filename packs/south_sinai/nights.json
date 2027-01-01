@@ -1,0 +1,475 @@
+[
+	{
+		"id": "south_sinai-01",
+		"place": "south_sinai",
+		"title": "جنوب سيناء بترحّب بينا",
+		"time": "day",
+		"talk": [
+			["waiter", "يا معلمة، الشنط نزلت، والصواني نزلت، وأنا لسه ما نزلتش!"],
+			["bol", "المزاج هنا على المية، نورتوا!"],
+			["boss", "شايف يا زيكا؟ الناس دي مستنيانا من بدري. ماتكسفناش."],
+			["regular", "أنا جيت معاكم مخصوص. مين هيشرب شاي من غيري؟"]
+		],
+		"question": "نفرش فين؟",
+		"choices": [
+			{"text": "ترابيزة زيادة على الرصيف", "note": "مكان لزباين أكتر", "reply": ["waiter", "الرصيف كله بتاعنا النهارده!"], "effect": {"tables": 1}},
+			{"text": "قعدة مريحة", "note": "الناس تستنى أكتر", "reply": ["coal", "الراحة أول حاجة. الفلوس بتيجي وراها."], "effect": {"patience": 1.15}}
+		],
+		"shop": "الغوص",
+		"reward": 700,
+		"goal": {"kind": "run", "count": 21, "text": "اخدم {tables} ورا بعض من غير ما حد يمشي زعلان"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 3.65,
+			"patience": 0.401,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "mint", "sahlab", "greent", "shisha"],
+			"people": ["dither", "n5", "n2", "amthal", "hurry", "miser", "seller", "dj", "bol"],
+			"events": [],
+			"combo": 28,
+			"happy": 84
+		}
+	},
+	{
+		"id": "south_sinai-02",
+		"place": "south_sinai",
+		"title": "ضيوف جبال سيناء",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند جبال سيناء، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "البازار",
+		"reward": 950,
+		"goal": {"kind": "sell", "count": 11, "text": "السياح عايزين شاي أخضر: قدّم {orders} منه", "drink": "greent"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 3.5,
+			"patience": 0.368,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "sahlab", "mint", "greent", "greent", "greent", "shisha"],
+			"people": ["n6", "n4", "n5", "amthal", "dj", "miser", "hurry", "dither", "bol"],
+			"events": [{"kind": "cat", "at": 36}, {"kind": "bus", "at": 58}],
+			"combo": 29,
+			"happy": 85
+		}
+	},
+	{
+		"id": "south_sinai-03",
+		"place": "south_sinai",
+		"title": "الفحم رطب",
+		"time": "night",
+		"mood": "rain",
+		"talk": [
+			["coal", "يا معلمة، المطرة دخلت المخزن. الفحم كله بيعيّط."],
+			["boss", "وإنت بتقول لي دلوقتي؟ ده الناس على الباب!"],
+			["coal", "أنا هولّعه، بس كل شوية هيطفي. عايز حد يهفّ معايا."],
+			["waiter", "أنا بنفخ في الشوربة وبتبرد. تفتكر ينفع؟"]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "نشتري شكارة ناشفة",
+				"note": "بتكلف 370 ج، وطلب زيادة على النار",
+				"reply": ["seller", "ناشفة زي قلب عم قرني."],
+				"effect": {"cost": 370, "stoves": 1}
+			},
+			{
+				"text": "نصبّر الناس بحكاية",
+				"note": "الناس تستنى أكتر",
+				"reply": ["amthal", "عندي حكاية من أيام ما الفحم كان ألماظ."],
+				"effect": {"patience": 1.2}
+			}
+		],
+		"shop": "العطور",
+		"reward": 650,
+		"goal": {"kind": "perfect", "count": 3, "text": "صبّ {drinks} مظبوطين، والنار بتطفي"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.64,
+			"patience": 0.337,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "greent", "shisha"],
+			"people": ["n6", "amthal", "n5", "n2", "seller", "n1", "dj", "hurry", "bol"],
+			"events": [{"kind": "coal", "at": 32}, {"kind": "coal", "at": 60}],
+			"combo": 27,
+			"happy": 79
+		}
+	},
+	{
+		"id": "south_sinai-04",
+		"place": "south_sinai",
+		"title": "تحدي القهوة القديمة",
+		"time": "night",
+		"talk": [
+			["seller", "القهوة القديمة اللي على الناصية بتقول إنكم بطيئين!"],
+			["waiter", "بطيئين؟! أنا رديت قبل ما يخلّصوا الجملة!"],
+			["boss", "الرد بالشغل. ترابيزة ورا ترابيزة، ومن غير غلطة."],
+			["miser", "أنا هقعد نص الوقت هنا ونصه هناك، وأشوف مين أرخص."]
+		],
+		"question": "نكسب التحدي بإيه؟",
+		"choices": [
+			{"text": "بالسرعة", "note": "زيكا أسرع 18%", "reply": ["waiter", "قولوا للقهوة القديمة تستنى الهوا اللي ورايا."], "effect": {"speed": 0.18}},
+			{"text": "بالمزاج", "note": "البقشيش يزيد 25%", "reply": ["boss", "السرعة بتتنسي. المزاج لأ."], "effect": {"tips": 1.25}}
+		],
+		"shop": "السمّاك",
+		"reward": 550,
+		"goal": {"kind": "money", "count": 1250, "text": "اكسب {n} ج قبل القهوة القديمة"},
+		"shift": {
+			"seconds": 62,
+			"tables": 3,
+			"gap": 2.27,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "greent", "shisha"],
+			"people": ["n1", "n6", "n5", "n4", "n2", "hurry", "amthal", "dj", "bol"],
+			"events": [{"kind": "cat", "at": 33}],
+			"combo": 18,
+			"happy": 74
+		}
+	},
+	{
+		"id": "south_sinai-05",
+		"place": "south_sinai",
+		"title": "الوصفة السرية",
+		"time": "day",
+		"talk": [
+			["n2", "بقالي سنين بعمل شاي أخضر، ولا مرة طلع الطعم زي هنا."],
+			["bol", "السر عندي. وأنا مابقولوش غير بعد تالت طلب."],
+			["waiter", "هات التلاتة مرة واحدة ونختصر."],
+			["boss", "اعمل كتير، وبصّ على الإيد وهي شغّالة. الصنعة بتتسرق بالعين."]
+		],
+		"question": "نتعلم السر إزاي؟",
+		"choices": [
+			{"text": "نعمل ورا بعض", "note": "طلب زيادة على النار", "reply": ["coal", "النار دي هتحفظ الوصفة قبلنا."], "effect": {"stoves": 1}},
+			{"text": "نعمل على مهلنا", "note": "الناس تستنى أكتر", "reply": ["n2", "الاستعجال بيبوّظ أي حاجة. حتى الاستعجال."], "effect": {"patience": 1.16}}
+		],
+		"shop": "الخوص",
+		"reward": 700,
+		"goal": {"kind": "sell", "count": 8, "text": "قدّم شاي أخضر: {orders} لحد ما السر يبان", "drink": "greent"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.63,
+			"patience": 0.337,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "lemon", "mint", "greent", "greent", "greent", "shisha"],
+			"people": ["dj", "n6", "amthal", "seller", "hurry", "n4", "regular", "miser", "bol"],
+			"events": [{"kind": "hawi", "at": 32}, {"kind": "cat", "at": 59}],
+			"combo": 24,
+			"happy": 73
+		}
+	},
+	{
+		"id": "south_sinai-06",
+		"place": "south_sinai",
+		"title": "المفتشة في جنوب سيناء",
+		"time": "day",
+		"talk": [
+			["n2", "الحقوا! دكتورة نجلاء بتاعة الصحة في جنوب سيناء، ومعاها الدفتر!"],
+			["boss", "إحنا نضاف. بس زيكا، شيل الجورب ده من على الشباك."],
+			["waiter", "ده مش جورب، ده فلتر القهوة.. كان."],
+			["seha", "أنا سمعت الجملة دي. وكتبتها."]
+		],
+		"question": "نستعد للمفتشة إزاي؟",
+		"choices": [
+			{
+				"text": "ننضّف القهوة كلها",
+				"note": "الوقت يقل 6 ثواني، والناس تستنى أكتر",
+				"reply": ["coal", "أنا لمّعت الفحم كمان."],
+				"effect": {"seconds": -6, "patience": 1.18}
+			},
+			{
+				"text": "زيكا يلبس يونيفورم",
+				"note": "زيكا أسرع 10%، والبقشيش يزيد",
+				"reply": ["waiter", "الياقة بتخنق، بس الهيبة هيبة."],
+				"effect": {"speed": 0.1, "tips": 1.08}
+			}
+		],
+		"shop": "الشراع",
+		"reward": 650,
+		"goal": {"kind": "perfect", "count": 5, "text": "ورّي المفتشة {drinks} مظبوطين"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.02,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "mint", "sahlab", "greent", "shisha"],
+			"people": ["dither", "miser", "dj", "regular", "n3", "n1", "n5", "n2", "bol"],
+			"events": [{"kind": "inspector", "at": 26}, {"kind": "wind", "at": 45}, {"kind": "cat", "at": 65}],
+			"combo": 21,
+			"happy": 70
+		}
+	},
+	{
+		"id": "south_sinai-07",
+		"place": "south_sinai",
+		"title": "فرح جنب جبال سيناء",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["groom", "فرحي الليلة جنب جبال سيناء! والمعازيم كلهم هيعدّوا عليكم!"],
+			["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
+			["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."],
+			["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]
+		],
+		"question": "نهادي العريس بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للمعازيم",
+				"note": "بتكلف 300 ج، والسمعة تعلى",
+				"reply": ["bride", "تسلم إيديكم. ده أحلى من التورتة."],
+				"effect": {"cost": 300, "fame": 5, "patience": 1.05}
+			},
+			{"text": "زغرودة وبس", "note": "البقشيش يزيد 15%", "reply": ["regular", "لولولولي! دي مني أنا."], "effect": {"tips": 1.15}}
+		],
+		"shop": "الأعشاب",
+		"reward": 850,
+		"goal": {"kind": "tips", "count": 610, "text": "نقوط الفرح: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.47,
+			"patience": 0.401,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "shish"],
+			"people": ["amthal", "miser", "n2", "dj", "seller", "n1", "hurry", "n3", "bol"],
+			"events": [{"kind": "coal", "at": 34}, {"kind": "drum", "at": 58}],
+			"combo": 27,
+			"happy": 78
+		}
+	},
+	{
+		"id": "south_sinai-08",
+		"place": "south_sinai",
+		"title": "رسالة من تحت المية",
+		"time": "day",
+		"talk": [
+			["bol", "لقيت إزازة في قاع البحر، جواها ورقة مكتوب عليها: واحد شاي سكر زيادة."],
+			["waiter", "الطلب ده متأخر كام سنة؟"],
+			["bol", "من سنة تلاتة وعشرين."],
+			["boss", "إحنا قهوة محترمة، الطلب يوصل ولو بعد مية سنة. اعمل الشاي يا صابر."]
+		],
+		"question": "نرد على الرسالة؟",
+		"choices": [
+			{"text": "نبعت المنيو في إزازة", "note": "زباين أكتر", "reply": ["bol", "وصلت لمركب صيد. وكلهم نازلين علينا!"], "effect": {"gap": 0.86}},
+			{
+				"text": "نعمل شاي السكر الزيادة",
+				"note": "البقشيش يزيد 22%",
+				"reply": ["coal", "ده شاي بقاله مية سنة مستني، يبقى يتعمل على مهله."],
+				"effect": {"tips": 1.22}
+			}
+		],
+		"shop": "الجيب",
+		"reward": 500,
+		"goal": {"kind": "run", "count": 13, "text": "اخدم {tables} ورا بعض في نَفَس واحد"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.26,
+			"patience": 0.368,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "shish"],
+			"people": ["n3", "dither", "n1", "dj", "hurry", "n4", "miser", "n6", "bol"],
+			"events": [{"kind": "bus", "at": 20}, {"kind": "inspector", "at": 30}, {"kind": "cat", "at": 42}],
+			"combo": 18,
+			"happy": 69
+		}
+	},
+	{
+		"id": "south_sinai-09",
+		"place": "south_sinai",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "الفضة",
+		"reward": 1100,
+		"goal": {"kind": "joy", "count": 68, "text": "خلّي الناس تقول الله: رضا فوق {n}%"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 3.01,
+			"patience": 0.371,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "shish", "shisha"],
+			"people": ["n1", "n4", "n2", "n5", "regular", "dither", "n3", "hurry", "bol"],
+			"events": [{"kind": "cat", "at": 35}, {"kind": "goat", "at": 61}, {"kind": "dark", "at": 86}],
+			"combo": 36,
+			"happy": 81
+		}
+	},
+	{
+		"id": "south_sinai-10",
+		"place": "south_sinai",
+		"title": "المعزة الهربانة",
+		"time": "day",
+		"talk": [
+			["bol", "حد شاف معزة؟ بيضا، وليها دقن، ونظرتها مش مريحة."],
+			["waiter", "شفتها! كانت بتقرا المنيو."],
+			["boss", "تقرا براحتها، بس ماتطلبش. وماتقربش من الطلبات."],
+			["amthal", "المعزة الجعانة تحلم بسوق الشاي."]
+		],
+		"question": "نعمل إيه في المعزة؟",
+		"choices": [
+			{
+				"text": "نحط لها برسيم بره",
+				"note": "بتكلف 330 ج، والناس تتفرج وتستنى",
+				"reply": ["bol", "كده هتعتبركم أهلها."],
+				"effect": {"cost": 330, "patience": 1.18}
+			},
+			{"text": "زيكا يحرس الصينية", "note": "زيكا أسرع 12%", "reply": ["waiter", "أنا والمعزة، واحد فينا بس اللي هيروّح."], "effect": {"speed": 0.12}}
+		],
+		"shop": "المرجان",
+		"reward": 750,
+		"goal": {"kind": "serve", "count": 43, "text": "اخدم {orders}، والمعزة ماتاكلش الطلبات"},
+		"shift": {
+			"seconds": 90,
+			"tables": 5,
+			"gap": 3.0,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "shish", "shisha"],
+			"people": ["hurry", "n2", "regular", "n1", "amthal", "dither", "n6", "miser", "bol"],
+			"events": [{"kind": "hawi", "at": 22}, {"kind": "goat", "at": 37}, {"kind": "ball", "at": 51}, {"kind": "goat", "at": 67}],
+			"combo": 26,
+			"happy": 73
+		}
+	},
+	{
+		"id": "south_sinai-11",
+		"place": "south_sinai",
+		"title": "أكلة وحكاية",
+		"time": "day",
+		"talk": [
+			["regular", "أكلنا السمك على الفحم دلوقتي حالًا، والبطن بتنادي على شاي تقيل."],
+			["waiter", "يا حاجة، كلتي ولا دخلتي معركة؟"],
+			["regular", "الاتنين يا ابني. هات لي شاي، وهات لنفسك واحد."],
+			["boss", "الليلة الناس شبعانة ومزاجها عالي. يعني الدرج يتملي."]
+		],
+		"question": "نقدّم إيه بعد الأكل؟",
+		"choices": [
+			{
+				"text": "صينية هضم على حسابنا",
+				"note": "بتكلف 390 ج، والناس تستنى أكتر",
+				"reply": ["regular", "ربنا يهضّم عليكم أيامكم."],
+				"effect": {"cost": 390, "patience": 1.18}
+			},
+			{"text": "نسمع الحكاية معاهم", "note": "البقشيش يزيد 15%", "reply": ["waiter", "الحكاية طويلة، والبقشيش أطول."], "effect": {"tips": 1.15}}
+		],
+		"shop": "المخيّم",
+		"reward": 850,
+		"goal": {"kind": "tips", "count": 550, "text": "الناس مزاجها عالي: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 3.45,
+			"patience": 0.337,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "sahlab", "shish"],
+			"people": ["n6", "n4", "dj", "miser", "regular", "n2", "dither", "n1", "bol"],
+			"events": [{"kind": "wind", "at": 30}, {"kind": "cat", "at": 45}, {"kind": "hawi", "at": 68}],
+			"combo": 23,
+			"happy": 74
+		}
+	},
+	{
+		"id": "south_sinai-12",
+		"place": "south_sinai",
+		"title": "جنوب سيناء كلها على القهوة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["hurry", "أنا أجّلت مشواري عشان الليلة دي. وأنا عمري ما أجّلت مشوار!"],
+			["n4", "صوّرونا كلنا جنب جبال سيناء، قبل ما تمشوا."],
+			["boss", "الصورة دي هتتعلّق على حيطة القهوة. ابتسم يا زيكا."],
+			["waiter", "أنا مبتسم من ساعة ما وصلنا، بس الصينية مغطّياني."]
+		],
+		"question": "آخر طلب على مين؟",
+		"choices": [
+			{"text": "على حسابنا", "note": "بتكلف 850 ج، والبقشيش يزيد 40%", "reply": ["boss", "وراهم حاجة يفتكروها."], "effect": {"cost": 850, "tips": 1.4}},
+			{"text": "على حساب عم قرني", "note": "ترابيزة زيادة من كتر الضحك", "reply": ["miser", "إيه؟! لأ.. طيب، بس نص كوباية."], "effect": {"tables": 1}}
+		],
+		"shop": "القمة",
+		"reward": 850,
+		"goal": {"kind": "serve", "count": 49, "text": "اخدم {orders} قبل ما نمشي"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.25,
+			"patience": 0.337,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "sahlab", "mint", "shish"],
+			"people": ["amthal", "seller", "miser", "n1", "n2", "dither", "n4", "regular", "bol"],
+			"events": [{"kind": "coal", "at": 26}, {"kind": "ball", "at": 42}, {"kind": "goat", "at": 60}, {"kind": "drum", "at": 73}],
+			"combo": 18,
+			"happy": 62
+		}
+	}
+]

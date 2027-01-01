@@ -1,0 +1,20 @@
+{
+	"make_erksous": {
+		"name": "عرقسوس",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 38 ج",
+		"shelf": "menu",
+		"adds": "erksous",
+		"prices": [8600],
+		"nights": [98],
+		"effect": {"tips": 1.01}
+	},
+	"make_termes": {
+		"name": "ترمس",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 34 ج",
+		"shelf": "menu",
+		"adds": "termes",
+		"prices": [8600],
+		"nights": [103],
+		"effect": {"tips": 1.01}
+	}
+}

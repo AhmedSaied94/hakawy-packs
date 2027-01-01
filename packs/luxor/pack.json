@@ -1,0 +1,6 @@
+{
+	"id": "luxor",
+	"version": 1,
+	"title": "الأقصر",
+	"needs": {"cairo": 1}
+}

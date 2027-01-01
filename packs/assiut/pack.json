@@ -1,0 +1,6 @@
+{
+	"id": "assiut",
+	"version": 1,
+	"title": "أسيوط",
+	"needs": {"cairo": 1}
+}

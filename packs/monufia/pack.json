@@ -1,0 +1,6 @@
+{
+	"id": "monufia",
+	"version": 1,
+	"title": "المنوفية",
+	"needs": {"cairo": 1}
+}

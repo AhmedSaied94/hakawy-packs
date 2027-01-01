@@ -1,0 +1,98 @@
+{
+	"matrouh-01": {
+		"combo": 29,
+		"count": 10,
+		"happy": 82,
+		"income": 6278,
+		"patience": 0.282,
+		"reward": 1619
+	},
+	"matrouh-02": {
+		"combo": 29,
+		"count": 4,
+		"happy": 87,
+		"income": 4838,
+		"patience": 0.282,
+		"reward": 1163
+	},
+	"matrouh-03": {
+		"combo": 28,
+		"count": 1,
+		"happy": 84,
+		"income": 4297,
+		"patience": 0.282,
+		"reward": 1172
+	},
+	"matrouh-04": {
+		"combo": 30,
+		"count": 1500,
+		"happy": 85,
+		"income": 6166,
+		"patience": 0.282,
+		"reward": 1479
+	},
+	"matrouh-05": {
+		"combo": 21,
+		"count": 15,
+		"happy": 79,
+		"income": 3672,
+		"patience": 0.282,
+		"reward": 937
+	},
+	"matrouh-06": {
+		"combo": 29,
+		"count": 75,
+		"happy": 79,
+		"income": 5288,
+		"patience": 0.282,
+		"reward": 1256
+	},
+	"matrouh-07": {
+		"combo": 39,
+		"count": 3700,
+		"happy": 83,
+		"income": 6497,
+		"patience": 0.282,
+		"reward": 1415
+	},
+	"matrouh-08": {
+		"combo": 30,
+		"count": 14,
+		"happy": 80,
+		"income": 4687,
+		"patience": 0.282,
+		"reward": 1074
+	},
+	"matrouh-09": {
+		"combo": 35,
+		"count": 52,
+		"happy": 83,
+		"income": 5136,
+		"patience": 0.282,
+		"reward": 1223
+	},
+	"matrouh-10": {
+		"combo": 31,
+		"count": 1,
+		"happy": 78,
+		"income": 4168,
+		"patience": 0.282,
+		"reward": 986
+	},
+	"matrouh-11": {
+		"combo": 28,
+		"count": 13,
+		"happy": 74,
+		"income": 6239,
+		"patience": 0.282,
+		"reward": 1305
+	},
+	"matrouh-12": {
+		"combo": 39,
+		"count": 66,
+		"happy": 76,
+		"income": 8369,
+		"patience": 0.282,
+		"reward": 1334
+	}
+}

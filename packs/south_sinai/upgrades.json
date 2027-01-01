@@ -1,0 +1,21 @@
+{
+	"make_greent": {
+		"name": "شاي أخضر",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
+		"shelf": "menu",
+		"adds": "greent",
+		"prices": [11000],
+		"nights": [182],
+		"effect": {"tips": 1.01}
+	},
+	"make_shish": {
+		"name": "شيش طاووق",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 90 ج",
+		"shelf": "menu",
+		"adds": "shish",
+		"prices": [9700],
+		"nights": [187],
+		"effect": {"tips": 1.01},
+		"needs": {"grill": 2}
+	}
+}

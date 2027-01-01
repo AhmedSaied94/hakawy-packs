@@ -1,0 +1,98 @@
+{
+	"qalyubia-01": {
+		"combo": 25,
+		"count": 17,
+		"happy": 84,
+		"income": 1747,
+		"patience": 0.521,
+		"reward": 437
+	},
+	"qalyubia-02": {
+		"combo": 22,
+		"count": 17,
+		"happy": 77,
+		"income": 1653,
+		"patience": 0.438,
+		"reward": 432
+	},
+	"qalyubia-03": {
+		"combo": 17,
+		"count": 700,
+		"happy": 80,
+		"income": 1243,
+		"patience": 0.521,
+		"reward": 303
+	},
+	"qalyubia-04": {
+		"combo": 22,
+		"count": 3,
+		"happy": 77,
+		"income": 1798,
+		"patience": 0.401,
+		"reward": 444
+	},
+	"qalyubia-05": {
+		"combo": 20,
+		"count": 28,
+		"happy": 69,
+		"income": 1407,
+		"patience": 0.438,
+		"reward": 348
+	},
+	"qalyubia-06": {
+		"combo": 19,
+		"count": 61,
+		"happy": 69,
+		"income": 2235,
+		"patience": 0.438,
+		"reward": 530
+	},
+	"qalyubia-07": {
+		"combo": 24,
+		"count": 8,
+		"happy": 76,
+		"income": 2029,
+		"patience": 0.438,
+		"reward": 488
+	},
+	"qalyubia-08": {
+		"combo": 23,
+		"count": 31,
+		"happy": 74,
+		"income": 1535,
+		"patience": 0.478,
+		"reward": 369
+	},
+	"qalyubia-09": {
+		"combo": 25,
+		"count": 10,
+		"happy": 71,
+		"income": 2325,
+		"patience": 0.438,
+		"reward": 568
+	},
+	"qalyubia-10": {
+		"combo": 23,
+		"count": 240,
+		"happy": 75,
+		"income": 2247,
+		"patience": 0.401,
+		"reward": 524
+	},
+	"qalyubia-11": {
+		"combo": 12,
+		"count": 830,
+		"happy": 64,
+		"income": 1504,
+		"patience": 0.438,
+		"reward": 315
+	},
+	"qalyubia-12": {
+		"combo": 18,
+		"count": 14,
+		"happy": 61,
+		"income": 2187,
+		"patience": 0.438,
+		"reward": 520
+	}
+}

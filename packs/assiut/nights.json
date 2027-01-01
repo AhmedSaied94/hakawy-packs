@@ -1,0 +1,481 @@
+[
+	{
+		"id": "assiut-01",
+		"place": "assiut",
+		"title": "صباح الخير يا أسيوط",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["awad", "أنا اللي قلت لهم. يا مرحب بالضيف والمضيف!"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 550 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 550, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الترزي",
+		"reward": 1050,
+		"goal": {"kind": "sell", "count": 9, "text": "خلّي أسيوط تدوق عصير رمان: قدّم {orders} منه", "drink": "roman"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 2.83,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "roman", "roman", "roman", "shisha"],
+			"people": ["n4", "miser", "dither", "seller", "dj", "n3", "regular", "n1", "awad"],
+			"events": [],
+			"combo": 27,
+			"happy": 82
+		}
+	},
+	{
+		"id": "assiut-02",
+		"place": "assiut",
+		"title": "أكلة وحكاية",
+		"time": "day",
+		"talk": [
+			["regular", "أكلنا الرمان المنفلوطي دلوقتي حالًا، والبطن بتنادي على شاي تقيل."],
+			["waiter", "يا حاجة، كلتي ولا دخلتي معركة؟"],
+			["regular", "الاتنين يا ابني. هات لي شاي، وهات لنفسك واحد."],
+			["boss", "الليلة الناس شبعانة ومزاجها عالي. يعني الدرج يتملي."]
+		],
+		"question": "نقدّم إيه بعد الأكل؟",
+		"choices": [
+			{
+				"text": "صينية هضم على حسابنا",
+				"note": "بتكلف 420 ج، والناس تستنى أكتر",
+				"reply": ["regular", "ربنا يهضّم عليكم أيامكم."],
+				"effect": {"cost": 420, "patience": 1.18}
+			},
+			{"text": "نسمع الحكاية معاهم", "note": "البقشيش يزيد 15%", "reply": ["waiter", "الحكاية طويلة، والبقشيش أطول."], "effect": {"tips": 1.15}}
+		],
+		"shop": "الفرن",
+		"reward": 1050,
+		"goal": {"kind": "tips", "count": 700, "text": "الناس مزاجها عالي: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 3.25,
+			"patience": 0.282,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "sahlab", "mint", "roman", "shisha"],
+			"people": ["hurry", "regular", "n5", "n4", "n3", "miser", "n6", "amthal", "awad"],
+			"events": [{"kind": "cat", "at": 43}],
+			"combo": 26,
+			"happy": 75
+		}
+	},
+	{
+		"id": "assiut-03",
+		"place": "assiut",
+		"title": "هبّة خماسين",
+		"time": "day",
+		"mood": "sand",
+		"talk": [
+			["hurry", "الجو أصفر! أنا داخلة ومش طالعة غير لما يبقى أزرق."],
+			["n1", "دي خماسين يا بنتي. خمسين يوم، وكل سنة بتيجي وإحنا مش جاهزين."],
+			["boss", "اقفلوا الشيش، وغطّوا السكر. وكل كوباية ليها طبق فوقها."],
+			["waiter", "أنا أكلت تراب يكفي أبني بيه أوضة."]
+		],
+		"question": "نقاوم التراب بإيه؟",
+		"choices": [
+			{
+				"text": "قماش مبلول على الشبابيك",
+				"note": "بتكلف 320 ج، والناس تستنى أكتر",
+				"reply": ["n1", "دي وصفة أمي. الله يرحمها ويرحم القماش."],
+				"effect": {"cost": 320, "patience": 1.2}
+			},
+			{"text": "حاجة ساقعة للكل", "note": "البقشيش يزيد 20%", "reply": ["hurry", "ساقعة! أنا هدفع من غير ما أسأل بكام."], "effect": {"tips": 1.2}}
+		],
+		"shop": "الفول",
+		"reward": 700,
+		"goal": {"kind": "lost", "count": 2, "text": "الناس مش طايقة نفسها. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 3,
+			"gap": 2.96,
+			"patience": 0.282,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "mint", "roman", "shisha"],
+			"people": ["dj", "seller", "hurry", "n1", "regular", "dither", "n4", "n6", "awad"],
+			"events": [{"kind": "wind", "at": 33}, {"kind": "wind", "at": 56}],
+			"combo": 23,
+			"happy": 72
+		}
+	},
+	{
+		"id": "assiut-04",
+		"place": "assiut",
+		"title": "فرح جنب قناطر أسيوط",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["groom", "فرحي الليلة جنب قناطر أسيوط! والمعازيم كلهم هيعدّوا عليكم!"],
+			["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
+			["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."],
+			["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]
+		],
+		"question": "نهادي العريس بإيه؟",
+		"choices": [
+			{
+				"text": "شربات للمعازيم",
+				"note": "بتكلف 400 ج، والسمعة تعلى",
+				"reply": ["bride", "تسلم إيديكم. ده أحلى من التورتة."],
+				"effect": {"cost": 400, "fame": 5, "patience": 1.05}
+			},
+			{"text": "زغرودة وبس", "note": "البقشيش يزيد 15%", "reply": ["regular", "لولولولي! دي مني أنا."], "effect": {"tips": 1.15}}
+		],
+		"shop": "الرمان",
+		"reward": 1150,
+		"goal": {"kind": "drum", "count": 11, "text": "اضرب {hits} مظبوطة على الطبلة مع الزفة"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 3.24,
+			"patience": 0.308,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "mint", "sahlab", "roman"],
+			"people": ["amthal", "n6", "dither", "n4", "seller", "n5", "hurry", "regular", "awad"],
+			"events": [{"kind": "drum", "at": 13}],
+			"combo": 28,
+			"happy": 80
+		}
+	},
+	{
+		"id": "assiut-05",
+		"place": "assiut",
+		"title": "تحدي القهوة القديمة",
+		"time": "night",
+		"talk": [
+			["seller", "القهوة القديمة اللي على الناصية بتقول إنكم بطيئين!"],
+			["waiter", "بطيئين؟! أنا رديت قبل ما يخلّصوا الجملة!"],
+			["boss", "الرد بالشغل. ترابيزة ورا ترابيزة، ومن غير غلطة."],
+			["miser", "أنا هقعد نص الوقت هنا ونصه هناك، وأشوف مين أرخص."]
+		],
+		"question": "نكسب التحدي بإيه؟",
+		"choices": [
+			{"text": "بالسرعة", "note": "زيكا أسرع 18%", "reply": ["waiter", "قولوا للقهوة القديمة تستنى الهوا اللي ورايا."], "effect": {"speed": 0.18}},
+			{"text": "بالمزاج", "note": "البقشيش يزيد 25%", "reply": ["boss", "السرعة بتتنسي. المزاج لأ."], "effect": {"tips": 1.25}}
+		],
+		"shop": "العطور",
+		"reward": 600,
+		"goal": {"kind": "money", "count": 1400, "text": "اكسب {n} ج قبل القهوة القديمة"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.11,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "lemon", "mint", "roman", "shisha"],
+			"people": ["n2", "amthal", "n5", "seller", "n3", "regular", "dj", "dither", "awad"],
+			"events": [{"kind": "cat", "at": 22}, {"kind": "ball", "at": 38}],
+			"combo": 20,
+			"happy": 78
+		}
+	},
+	{
+		"id": "assiut-06",
+		"place": "assiut",
+		"title": "الحاوي عند قناطر أسيوط",
+		"time": "day",
+		"talk": [
+			["hawi", "جلا جلا! الحاوي في أسيوط! اللي يغمض عينه تفوته الدنيا!"],
+			["miser", "أنا فتحت عيني، ولقيت محفظتي في إيده. رجّعها!"],
+			["hawi", "دي لقيتها فاضية يا عم. أنا اللي حطيت فيها قرش."],
+			["boss", "اقعد يا حاوي، وفرّج الناس. بس الكوبايات تطلع زي ما دخلت."]
+		],
+		"question": "نتفق مع الحاوي؟",
+		"choices": [
+			{"text": "يلعب بين الترابيزات", "note": "البقشيش يزيد 25%", "reply": ["hawi", "وراك بيضة يا أستاذ! وراها كتكوت!"], "effect": {"tips": 1.25}},
+			{"text": "يلعب على الباب", "note": "زباين أكتر", "reply": ["waiter", "الناس داخلة تتفرج وناسية هي جاية ليه."], "effect": {"gap": 0.88}}
+		],
+		"shop": "التلّي",
+		"reward": 700,
+		"goal": {"kind": "joy", "count": 65, "text": "خلّي رضا الناس كلها فوق {n}%"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.37,
+			"patience": 0.308,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "sahlab", "mint", "roman", "shisha"],
+			"people": ["amthal", "miser", "hurry", "n4", "n2", "seller", "n3", "dj", "awad"],
+			"events": [{"kind": "hawi", "at": 25}, {"kind": "cat", "at": 50}, {"kind": "inspector", "at": 66}],
+			"combo": 18,
+			"happy": 67
+		}
+	},
+	{
+		"id": "assiut-07",
+		"place": "assiut",
+		"title": "شال الحاج عوض",
+		"time": "night",
+		"talk": [
+			["awad", "الشال ده فيه عشر آلاف غرزة تلّي. أمي عدّتهم، وأنا صدّقتها."],
+			["n4", "ياخد كام ده؟"],
+			["awad", "ياخد عمر. والتمن على قد ما تقدري عليه."],
+			["boss", "اقعد يا حاج عوض، والناس تتفرج، وكل متفرج له كوباية."]
+		],
+		"question": "نعرض الشيلان إزاي؟",
+		"choices": [
+			{"text": "على حيطة القهوة", "note": "زباين أكتر", "reply": ["awad", "الحيطة لبست أحسن من ولاد أخويا."], "effect": {"gap": 0.88}},
+			{
+				"text": "شال لكل ست كبيرة",
+				"note": "بتكلف 480 ج، والبقشيش يزيد 32%",
+				"reply": ["regular", "يا حلاوتي! أنا رجعت عروسة."],
+				"effect": {"cost": 480, "tips": 1.32}
+			}
+		],
+		"shop": "السجاد",
+		"reward": 850,
+		"goal": {"kind": "money", "count": 2250, "text": "اجمع {n} ج من زباين الشيلان"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 2.8,
+			"patience": 0.337,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "hotch"],
+			"people": ["dither", "regular", "hurry", "miser", "n4", "n5", "n3", "dj", "awad"],
+			"events": [{"kind": "wind", "at": 28}, {"kind": "cat", "at": 44}, {"kind": "coal", "at": 63}],
+			"combo": 22,
+			"happy": 71
+		}
+	},
+	{
+		"id": "assiut-08",
+		"place": "assiut",
+		"title": "مولد الفرغل",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["amthal", "اللي مايحضرش مولد الفرغل، يبقى ماعاشش في أسيوط!"],
+			["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
+			["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."],
+			["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]
+		],
+		"question": "نستعد للزحمة إزاي؟",
+		"choices": [
+			{"text": "نار زيادة", "note": "طلب زيادة على النار في نفس الوقت", "reply": ["coal", "النار جاهزة، والمروحة في إيدي."], "effect": {"stoves": 1}},
+			{
+				"text": "مشروب على الماشي",
+				"note": "بتكلف 650 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "اشرب وانت واقف، وزقّ وانت ماشي!"],
+				"effect": {"cost": 650, "patience": 1.2}
+			}
+		],
+		"shop": "العاج",
+		"reward": 1050,
+		"goal": {"kind": "sell", "count": 11, "text": "الكل بيسأل على هوت شوكليت: قدّم {orders} منه", "drink": "hotch"},
+		"shift": {
+			"seconds": 100,
+			"tables": 4,
+			"gap": 2.1,
+			"patience": 0.308,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "mint", "hotch", "hotch", "hotch", "shisha"],
+			"people": ["n2", "n1", "n5", "n3", "dj", "amthal", "hurry", "n4", "awad"],
+			"events": [{"kind": "dark", "at": 28}, {"kind": "cat", "at": 50}, {"kind": "drum", "at": 71}],
+			"combo": 25,
+			"happy": 73
+		}
+	},
+	{
+		"id": "assiut-09",
+		"place": "assiut",
+		"title": "ليلة الامتحانات",
+		"time": "night",
+		"talk": [
+			["n5", "الامتحان بكرة، وأنا فاتح الكتاب لأول مرة. طلع فيه صور!"],
+			["n4", "أنا عايزة قهوة تصحّي، وهدوء، وقلم، ودعوة."],
+			["amthal", "من ذاكر وجد، ومن شرب قهوة سهر."],
+			["boss", "الطلبة دول مالهمش في البقشيش، بس ليهم في الدعاء."]
+		],
+		"question": "نساعد الطلبة بإيه؟",
+		"choices": [
+			{"text": "قهوة على طول", "note": "زيكا أسرع 15%", "reply": ["waiter", "قهوة لترابيزة الكيميا! وليمون لترابيزة التاريخ!"], "effect": {"speed": 0.15}},
+			{"text": "نذاكر معاهم", "note": "الناس تستنى أكتر", "reply": ["n3", "سؤال: عاصمة أسيوط إيه؟ .. أنا اللي بسأل!"], "effect": {"patience": 1.16}}
+		],
+		"shop": "الجامعة",
+		"reward": 700,
+		"goal": {"kind": "serve", "count": 36, "text": "اخدم {orders} لحد ما يخلّصوا المنهج"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 2.93,
+			"patience": 0.308,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "hotch", "shisha"],
+			"people": ["dj", "n6", "n2", "regular", "n3", "n5", "miser", "seller", "awad"],
+			"events": [{"kind": "dark", "at": 22}, {"kind": "cat", "at": 35}, {"kind": "goat", "at": 51}, {"kind": "coal", "at": 63}],
+			"combo": 26,
+			"happy": 76
+		}
+	},
+	{
+		"id": "assiut-10",
+		"place": "assiut",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "المضيفة",
+		"reward": 1100,
+		"goal": {"kind": "joy", "count": 65, "text": "خلّي الناس تقول الله: رضا فوق {n}%"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 2.79,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "hotch"],
+			"people": ["n4", "regular", "n1", "n3", "hurry", "dj", "n5", "n6", "awad"],
+			"events": [{"kind": "cat", "at": 35}, {"kind": "dark", "at": 59}, {"kind": "coal", "at": 86}],
+			"combo": 27,
+			"happy": 73
+		}
+	},
+	{
+		"id": "assiut-11",
+		"place": "assiut",
+		"title": "المفتشة في أسيوط",
+		"time": "day",
+		"talk": [
+			["n2", "الحقوا! دكتورة نجلاء بتاعة الصحة في أسيوط، ومعاها الدفتر!"],
+			["boss", "إحنا نضاف. بس زيكا، شيل الجورب ده من على الشباك."],
+			["waiter", "ده مش جورب، ده فلتر القهوة.. كان."],
+			["seha", "أنا سمعت الجملة دي. وكتبتها."]
+		],
+		"question": "نستعد للمفتشة إزاي؟",
+		"choices": [
+			{
+				"text": "ننضّف القهوة كلها",
+				"note": "الوقت يقل 6 ثواني، والناس تستنى أكتر",
+				"reply": ["coal", "أنا لمّعت الفحم كمان."],
+				"effect": {"seconds": -6, "patience": 1.18}
+			},
+			{
+				"text": "زيكا يلبس يونيفورم",
+				"note": "زيكا أسرع 10%، والبقشيش يزيد",
+				"reply": ["waiter", "الياقة بتخنق، بس الهيبة هيبة."],
+				"effect": {"speed": 0.1, "tips": 1.08}
+			}
+		],
+		"shop": "القناطر",
+		"reward": 750,
+		"goal": {"kind": "perfect", "count": 5, "text": "ورّي المفتشة {drinks} مظبوطين"},
+		"shift": {
+			"seconds": 90,
+			"tables": 5,
+			"gap": 2.78,
+			"patience": 0.282,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "lemon", "mint", "hotch", "shisha"],
+			"people": ["seller", "n2", "dj", "n3", "dither", "amthal", "n5", "regular", "awad"],
+			"events": [{"kind": "wind", "at": 22}, {"kind": "hawi", "at": 37}, {"kind": "inspector", "at": 51}, {"kind": "cat", "at": 67}],
+			"combo": 21,
+			"happy": 70
+		}
+	},
+	{
+		"id": "assiut-12",
+		"place": "assiut",
+		"title": "ليلة أسيوط الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في أسيوط. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 1050 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 1050, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 1400 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 1400}}
+		],
+		"shop": "النيل",
+		"reward": 950,
+		"goal": {"kind": "serve", "count": 52, "text": "اخدم {orders} في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.08,
+			"patience": 0.308,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "mint", "sahlab", "hotch"],
+			"people": ["n3", "regular", "n2", "dj", "n1", "n6", "n4", "hurry", "awad"],
+			"events": [{"kind": "dark", "at": 26}, {"kind": "hawi", "at": 44}, {"kind": "goat", "at": 59}, {"kind": "drum", "at": 74}],
+			"combo": 20,
+			"happy": 68
+		}
+	}
+]

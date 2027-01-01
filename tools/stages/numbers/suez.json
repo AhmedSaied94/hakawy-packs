@@ -1,0 +1,98 @@
+{
+	"suez-01": {
+		"combo": 26,
+		"count": 1800,
+		"happy": 81,
+		"income": 2722,
+		"patience": 0.401,
+		"reward": 721
+	},
+	"suez-02": {
+		"combo": 20,
+		"count": 3,
+		"happy": 71,
+		"income": 1954,
+		"patience": 0.308,
+		"reward": 519
+	},
+	"suez-03": {
+		"combo": 24,
+		"count": 4,
+		"happy": 80,
+		"income": 2758,
+		"patience": 0.368,
+		"reward": 633
+	},
+	"suez-04": {
+		"combo": 26,
+		"count": 1950,
+		"happy": 76,
+		"income": 3057,
+		"patience": 0.337,
+		"reward": 763
+	},
+	"suez-05": {
+		"combo": 24,
+		"count": 10,
+		"happy": 74,
+		"income": 2497,
+		"patience": 0.401,
+		"reward": 643
+	},
+	"suez-06": {
+		"combo": 17,
+		"count": 11,
+		"happy": 73,
+		"income": 1740,
+		"patience": 0.368,
+		"reward": 424
+	},
+	"suez-07": {
+		"combo": 28,
+		"count": 3,
+		"happy": 75,
+		"income": 3688,
+		"patience": 0.368,
+		"reward": 833
+	},
+	"suez-08": {
+		"combo": 25,
+		"count": 9,
+		"happy": 73,
+		"income": 3369,
+		"patience": 0.368,
+		"reward": 786
+	},
+	"suez-09": {
+		"combo": 26,
+		"count": 45,
+		"happy": 81,
+		"income": 2902,
+		"patience": 0.446,
+		"reward": 592
+	},
+	"suez-10": {
+		"combo": 26,
+		"count": 12,
+		"happy": 78,
+		"income": 4122,
+		"patience": 0.401,
+		"reward": 1004
+	},
+	"suez-11": {
+		"combo": 15,
+		"count": 12,
+		"happy": 70,
+		"income": 2289,
+		"patience": 0.401,
+		"reward": 479
+	},
+	"suez-12": {
+		"combo": 23,
+		"count": 50,
+		"happy": 71,
+		"income": 4131,
+		"patience": 0.401,
+		"reward": 820
+	}
+}

@@ -1,0 +1,482 @@
+[
+	{
+		"id": "sharqia-01",
+		"place": "sharqia",
+		"title": "أول ليلة في الشرقية",
+		"time": "day",
+		"talk": [
+			["erk", "الشراقوة كرماء، عزومتكم علينا!"],
+			["boss", "وصلنا الشرقية يا ولاد! بلد جديدة، ورزق جديد. نفرش الترابيزات ونبتدي على هدوء."],
+			["waiter", "سمعت إن الشراقوة عزموا القطر. القطر لسه بياكل."],
+			["coal", "الفحم والع. سمّوا الله."]
+		],
+		"question": "نبتدي إزاي؟",
+		"choices": [
+			{
+				"text": "كوباية ترحيب لكل زبون",
+				"note": "بتكلف 220 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "أول كوباية علينا، والتانية عليكم!"],
+				"effect": {"cost": 220, "fame": 6, "patience": 1.12}
+			},
+			{"text": "نبتدي على خفيف", "note": "من غير مصاريف، والبقشيش أعلى شوية", "reply": ["boss", "على خفيف، بس بابتسامة."], "effect": {"tips": 1.12}}
+		],
+		"shop": "الفول",
+		"reward": 700,
+		"goal": {"kind": "sell", "count": 10, "text": "عرّف الناس على عرقسوس: قدّم {orders} منه", "drink": "erksous"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.42,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "erksous", "erksous", "erksous"],
+			"people": ["regular", "n4", "n2", "n6", "n1", "hurry", "seller", "dj", "erk"],
+			"events": [],
+			"combo": 26,
+			"happy": 80
+		}
+	},
+	{
+		"id": "sharqia-02",
+		"place": "sharqia",
+		"title": "الفحم رطب",
+		"time": "night",
+		"mood": "rain",
+		"talk": [
+			["coal", "يا معلمة، المطرة دخلت المخزن. الفحم كله بيعيّط."],
+			["boss", "وإنت بتقول لي دلوقتي؟ ده الناس على الباب!"],
+			["coal", "أنا هولّعه، بس كل شوية هيطفي. عايز حد يهفّ معايا."],
+			["waiter", "أنا بنفخ في الشوربة وبتبرد. تفتكر ينفع؟"]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "نشتري شكارة ناشفة",
+				"note": "بتكلف 290 ج، وطلب زيادة على النار",
+				"reply": ["seller", "ناشفة زي قلب عم قرني."],
+				"effect": {"cost": 290, "stoves": 1}
+			},
+			{
+				"text": "نصبّر الناس بحكاية",
+				"note": "الناس تستنى أكتر",
+				"reply": ["amthal", "عندي حكاية من أيام ما الفحم كان ألماظ."],
+				"effect": {"patience": 1.2}
+			}
+		],
+		"shop": "المانجة",
+		"reward": 500,
+		"goal": {"kind": "perfect", "count": 3, "text": "صبّ {drinks} مظبوطين، والنار بتطفي"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 4.1,
+			"patience": 0.401,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "mint", "lemon", "erksous"],
+			"people": ["n6", "n1", "dither", "dj", "hurry", "seller", "miser", "amthal", "erk"],
+			"events": [{"kind": "coal", "at": 35}, {"kind": "coal", "at": 57}],
+			"combo": 26,
+			"happy": 84
+		}
+	},
+	{
+		"id": "sharqia-03",
+		"place": "sharqia",
+		"title": "خميس الشرقية",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في الشرقية يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "الترزي",
+		"reward": 750,
+		"goal": {"kind": "money", "count": 2000, "text": "اجمع {n} ج في سهرة الخميس"},
+		"shift": {
+			"seconds": 120,
+			"tables": 3,
+			"gap": 3.41,
+			"patience": 0.368,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "lemon", "mint", "erksous", "shisha"],
+			"people": ["n1", "miser", "n5", "hurry", "n2", "dj", "dither", "n4", "erk"],
+			"events": [{"kind": "ball", "at": 54}],
+			"combo": 31,
+			"happy": 75
+		}
+	},
+	{
+		"id": "sharqia-04",
+		"place": "sharqia",
+		"title": "الحاوي عند الساقية القديمة",
+		"time": "day",
+		"talk": [
+			["hawi", "جلا جلا! الحاوي في الشرقية! اللي يغمض عينه تفوته الدنيا!"],
+			["miser", "أنا فتحت عيني، ولقيت محفظتي في إيده. رجّعها!"],
+			["hawi", "دي لقيتها فاضية يا عم. أنا اللي حطيت فيها قرش."],
+			["boss", "اقعد يا حاوي، وفرّج الناس. بس الكوبايات تطلع زي ما دخلت."]
+		],
+		"question": "نتفق مع الحاوي؟",
+		"choices": [
+			{"text": "يلعب بين الترابيزات", "note": "البقشيش يزيد 25%", "reply": ["hawi", "وراك بيضة يا أستاذ! وراها كتكوت!"], "effect": {"tips": 1.25}},
+			{"text": "يلعب على الباب", "note": "زباين أكتر", "reply": ["waiter", "الناس داخلة تتفرج وناسية هي جاية ليه."], "effect": {"gap": 0.88}}
+		],
+		"shop": "الفرن",
+		"reward": 600,
+		"goal": {"kind": "tips", "count": 430, "text": "الناس مبسوطة: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 95,
+			"tables": 3,
+			"gap": 4.09,
+			"patience": 0.401,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "erksous", "shisha"],
+			"people": ["n3", "n4", "dj", "amthal", "n2", "n5", "n6", "seller", "erk"],
+			"events": [{"kind": "hawi", "at": 35}, {"kind": "cat", "at": 62}],
+			"combo": 26,
+			"happy": 80
+		}
+	},
+	{
+		"id": "sharqia-05",
+		"place": "sharqia",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند الساقية القديمة! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 165 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 165, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "العطار",
+		"reward": 370,
+		"goal": {"kind": "run", "count": 10, "text": "اخدم {tables} ورا بعض من غير عياط"},
+		"shift": {
+			"seconds": 62,
+			"tables": 4,
+			"gap": 2.55,
+			"patience": 0.368,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "erksous", "shisha"],
+			"people": ["amthal", "n3", "regular", "n6", "seller", "n2", "n5", "n1", "erk"],
+			"events": [{"kind": "ball", "at": 19}, {"kind": "bus", "at": 30}, {"kind": "cat", "at": 44}],
+			"combo": 17,
+			"happy": 72
+		}
+	},
+	{
+		"id": "sharqia-06",
+		"place": "sharqia",
+		"title": "الست بتغني الليلة",
+		"time": "night",
+		"talk": [
+			["n1", "أول خميس في الشهر! الست هتغني، والراديو لازم يكون مظبوط على الشعرة."],
+			["dj", "أنا مستعد أوطّي الكاسيت.. مرة واحدة في العمر."],
+			["regular", "وقت الأغنية محدش يتكلم. اللي عايز سكّر، يشاور."],
+			["waiter", "يعني أجري على طراطيف صوابعي؟ حاضر."]
+		],
+		"question": "نظبط القعدة إزاي؟",
+		"choices": [
+			{
+				"text": "نهدّي الدنيا",
+				"note": "الناس تستنى أكتر، وزباين أقل شوية",
+				"reply": ["n1", "الله يا ست! عظمة على عظمة!"],
+				"effect": {"patience": 1.25, "gap": 1.08}
+			},
+			{
+				"text": "نرصّ الكراسي قدام الراديو",
+				"note": "ترابيزة زيادة الليلة",
+				"reply": ["waiter", "كرسي في الصف الأول، يا بخت أهلك."],
+				"effect": {"tables": 1}
+			}
+		],
+		"shop": "السرّاج",
+		"reward": 750,
+		"goal": {"kind": "lost", "count": 2, "text": "محدش يقوم في نص الأغنية: مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 120,
+			"tables": 4,
+			"gap": 3.4,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "erksous"],
+			"people": ["hurry", "n6", "miser", "n1", "amthal", "n4", "n5", "n2", "erk"],
+			"events": [{"kind": "dark", "at": 44}, {"kind": "goat", "at": 75}],
+			"combo": 33,
+			"happy": 78
+		}
+	},
+	{
+		"id": "sharqia-07",
+		"place": "sharqia",
+		"title": "الحصان اللي بيرقص",
+		"time": "day",
+		"mood": "party",
+		"talk": [
+			["erk", "شفا وخمير يا عرقسوس! وسّعوا السكة، الحصان داخل يرقص!"],
+			["dj", "الحصان ده أحسن مني.. أنا طالب إعادة!"],
+			["n1", "كنت برقص زيه زمان. لحد ما قعدت على كرسي القهوة ده."],
+			["boss", "زيكا، ابعد الصينية عن رجل الحصان. وابعد رجلك كمان."]
+		],
+		"question": "نحيّي الحصان إزاي؟",
+		"choices": [
+			{"text": "سكّر من إيد زيكا", "note": "الناس تستنى أكتر", "reply": ["waiter", "كلّه من إيدي.. ومعاه الزرار."], "effect": {"patience": 1.15}},
+			{
+				"text": "ننقّطه",
+				"note": "بتكلف 280 ج، والبقشيش يزيد 30%",
+				"reply": ["erk", "الحصان انحنى لكم! ده مابينحنيش للعمدة."],
+				"effect": {"cost": 280, "tips": 1.3}
+			}
+		],
+		"shop": "الخيّال",
+		"reward": 650,
+		"goal": {"kind": "drum", "count": 11, "text": "الحصان بيرقص على طبلتك: {hits} مظبوطة"},
+		"shift": {
+			"seconds": 100,
+			"tables": 4,
+			"gap": 2.55,
+			"patience": 0.368,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "mint", "lemon", "termes", "shisha"],
+			"people": ["dj", "seller", "dither", "n3", "regular", "n5", "miser", "n4", "erk"],
+			"events": [{"kind": "drum", "at": 13}, {"kind": "cat", "at": 48}, {"kind": "inspector", "at": 71}],
+			"combo": 26,
+			"happy": 70
+		}
+	},
+	{
+		"id": "sharqia-08",
+		"place": "sharqia",
+		"title": "ضيوف الساقية القديمة",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند الساقية القديمة، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "الجبنة",
+		"reward": 600,
+		"goal": {"kind": "joy", "count": 63, "text": "رضا الضيوف يوصل {n}%"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.9,
+			"patience": 0.337,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "termes"],
+			"people": ["dj", "amthal", "n4", "n2", "dither", "regular", "seller", "n3", "erk"],
+			"events": [{"kind": "cat", "at": 26}, {"kind": "ball", "at": 46}, {"kind": "bus", "at": 69}],
+			"combo": 20,
+			"happy": 67
+		}
+	},
+	{
+		"id": "sharqia-09",
+		"place": "sharqia",
+		"title": "النور قطع عند الساقية القديمة",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! الشرقية كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "الحصان هنا بيرقص أحسن من كاسيتا، بس ماتقولوش له."]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 210 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 210}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "العلاف",
+		"reward": 430,
+		"goal": {"kind": "serve", "count": 32, "text": "اخدم {orders}، والنور رايح جاي"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.56,
+			"patience": 0.368,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "termes", "shisha"],
+			"people": ["n4", "regular", "n6", "n1", "n3", "dither", "n2", "miser", "erk"],
+			"events": [{"kind": "ball", "at": 23}, {"kind": "dark", "at": 44}, {"kind": "dark", "at": 59}],
+			"combo": 20,
+			"happy": 66
+		}
+	},
+	{
+		"id": "sharqia-10",
+		"place": "sharqia",
+		"title": "مهرجان الخيل",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["amthal", "اللي مايحضرش مهرجان الخيل، يبقى ماعاشش في الشرقية!"],
+			["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
+			["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."],
+			["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]
+		],
+		"question": "نستعد للزحمة إزاي؟",
+		"choices": [
+			{"text": "نار زيادة", "note": "طلب زيادة على النار في نفس الوقت", "reply": ["coal", "النار جاهزة، والمروحة في إيدي."], "effect": {"stoves": 1}},
+			{
+				"text": "مشروب على الماشي",
+				"note": "بتكلف 440 ج، والناس تستنى أكتر",
+				"reply": ["waiter", "اشرب وانت واقف، وزقّ وانت ماشي!"],
+				"effect": {"cost": 440, "patience": 1.2}
+			}
+		],
+		"shop": "الدوّار",
+		"reward": 700,
+		"goal": {"kind": "sell", "count": 12, "text": "الكل بيسأل على ترمس: قدّم {orders} منه", "drink": "termes"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.54,
+			"patience": 0.401,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "termes", "termes", "termes", "shisha"],
+			"people": ["n2", "n1", "n5", "hurry", "n6", "seller", "amthal", "n3", "erk"],
+			"events": [{"kind": "dark", "at": 27}, {"kind": "cat", "at": 49}, {"kind": "drum", "at": 73}],
+			"combo": 26,
+			"happy": 73
+		}
+	},
+	{
+		"id": "sharqia-11",
+		"place": "sharqia",
+		"title": "سوق الشرقية",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 400 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 400}}
+		],
+		"shop": "المضيفة",
+		"reward": 480,
+		"goal": {"kind": "money", "count": 1250, "text": "اجمع {n} ج من السوق"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.55,
+			"patience": 0.438,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "termes", "shisha"],
+			"people": ["hurry", "miser", "n1", "n5", "n2", "n4", "regular", "dj", "erk"],
+			"events": [{"kind": "ball", "at": 31}, {"kind": "goat", "at": 55}],
+			"combo": 19,
+			"happy": 67
+		}
+	},
+	{
+		"id": "sharqia-12",
+		"place": "sharqia",
+		"title": "سهرة الوداع",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["erk", "تمشوا إزاي؟ ده أنا لسه بتعلّم أسامي الكوبايات!"],
+			["boss", "القهوة هتفضل مفتوحة. إحنا بس رايحين نفتح أختها."],
+			["amthal", "اللي يشرب من إيد زيكا، لازم يرجع يشرب تاني."],
+			["waiter", "المثل ده لسه طالع حالًا، بس عجبني."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "على الطبلة",
+				"note": "البقشيش يزيد 35%، بس الناس أقل صبر",
+				"reply": ["dj", "أخيرًا حد طلب الطبلة!"],
+				"effect": {"tips": 1.35, "patience": 0.92}
+			},
+			{"text": "على الرواق", "note": "الناس تستنى أكتر", "reply": ["regular", "رواق.. كلمة حلوة في سني."], "effect": {"patience": 1.16}}
+		],
+		"shop": "الساقية",
+		"reward": 750,
+		"goal": {"kind": "tips", "count": 480, "text": "الناس بتودّعكم: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 120,
+			"tables": 5,
+			"gap": 3.37,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "mint", "lemon", "termes", "shisha"],
+			"people": ["n5", "n3", "regular", "hurry", "n2", "amthal", "dj", "miser", "erk"],
+			"events": [{"kind": "cat", "at": 35}, {"kind": "drum", "at": 63}, {"kind": "ball", "at": 88}],
+			"combo": 31,
+			"happy": 76
+		}
+	}
+]

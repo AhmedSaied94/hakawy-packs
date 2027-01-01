@@ -1,0 +1,21 @@
+{
+	"make_kebab": {
+		"name": "كباب",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 132 ج",
+		"shelf": "menu",
+		"adds": "kebab",
+		"prices": [16500],
+		"nights": [314],
+		"effect": {"tips": 1.01},
+		"needs": {"grill": 3}
+	},
+	"make_lebb": {
+		"name": "لب",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 52 ج",
+		"shelf": "menu",
+		"adds": "lebb",
+		"prices": [33000],
+		"nights": [319],
+		"effect": {"tips": 1.01}
+	}
+}

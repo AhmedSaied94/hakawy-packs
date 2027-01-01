@@ -1,0 +1,98 @@
+{
+	"dakahlia-01": {
+		"combo": 26,
+		"count": 1600,
+		"happy": 81,
+		"income": 2550,
+		"patience": 0.438,
+		"reward": 663
+	},
+	"dakahlia-02": {
+		"combo": 25,
+		"count": 3,
+		"happy": 74,
+		"income": 2036,
+		"patience": 0.337,
+		"reward": 496
+	},
+	"dakahlia-03": {
+		"combo": 18,
+		"count": 14,
+		"happy": 83,
+		"income": 1797,
+		"patience": 0.478,
+		"reward": 432
+	},
+	"dakahlia-04": {
+		"combo": 25,
+		"count": 14,
+		"happy": 76,
+		"income": 2359,
+		"patience": 0.368,
+		"reward": 604
+	},
+	"dakahlia-05": {
+		"combo": 23,
+		"count": 30,
+		"happy": 71,
+		"income": 1920,
+		"patience": 0.401,
+		"reward": 474
+	},
+	"dakahlia-06": {
+		"combo": 24,
+		"count": 9,
+		"happy": 71,
+		"income": 2725,
+		"patience": 0.368,
+		"reward": 636
+	},
+	"dakahlia-07": {
+		"combo": 22,
+		"count": 5,
+		"happy": 70,
+		"income": 1928,
+		"patience": 0.368,
+		"reward": 443
+	},
+	"dakahlia-08": {
+		"combo": 18,
+		"count": 1100,
+		"happy": 75,
+		"income": 1876,
+		"patience": 0.438,
+		"reward": 416
+	},
+	"dakahlia-09": {
+		"combo": 20,
+		"count": 340,
+		"happy": 69,
+		"income": 2764,
+		"patience": 0.401,
+		"reward": 661
+	},
+	"dakahlia-10": {
+		"combo": 18,
+		"count": 2,
+		"happy": 67,
+		"income": 2333,
+		"patience": 0.379,
+		"reward": 508
+	},
+	"dakahlia-11": {
+		"combo": 19,
+		"count": 310,
+		"happy": 67,
+		"income": 3054,
+		"patience": 0.368,
+		"reward": 671
+	},
+	"dakahlia-12": {
+		"combo": 25,
+		"count": 52,
+		"happy": 71,
+		"income": 3351,
+		"patience": 0.401,
+		"reward": 689
+	}
+}

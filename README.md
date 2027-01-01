@@ -1,0 +1,102 @@
+# Hakawy packs
+
+The stages of Hakawy that are not inside the game. The game downloads them in the background.
+
+- `packs/<id>/` is one pack. Cairo (the first 12 nights) ships inside the game, in `godot-test/packs/cairo`.
+- The game reads `packs.json` and downloads each pack as `<id>-<version>.zip`.
+
+## Where the nights come from
+
+Nights, recipes, goods and prices of all 27 places are written by `tools/stages`. Do not edit
+`nights.json` and `upgrades.json` by hand: the next run would overwrite it.
+
+| File | What |
+|------|------|
+| `stories.py` | nights that any place can have, and since which place |
+| `own_nights.py` | one night for each place that no other place has |
+| `first_places.py`, `words/` | Cairo and Alexandria, which have their own words |
+| `places.py` | name, sight, food and jokes of each place |
+| `goods.py` | what the shop sells, where and when it comes, and who lives in each place |
+| `shapes.py` | how long, crowded and hurried a night is, and its events |
+| `choose.py` | deals the stories out so that nothing comes back too soon |
+| `prices.py` | prices that follow from what the nights bring |
+| `numbers/` | what the tuner measured: goals, stars, patience, rewards and money |
+
+After a change:
+
+```bash
+cd tools/stages && python3 plan.py ../../../godot-test && ./tune.sh ../../../godot-test && python3 plan.py ../../../godot-test
+```
+
+`tune.sh` plays every night hundreds of times and takes about ten minutes. Name a few places after
+the folder of the game to tune only those.
+
+How often an average player should win a night at once, and how many guests should give up on them,
+is in `_wanted_wins` and `_wanted_leavers` in the game's `tools/tune.gd`. Every place starts easy
+and ends hard, and every place is a little harder than the one before.
+
+## Change or add a pack
+
+1. Edit the files, or add a folder. The folder's name is the id of the pack.
+2. Raise `version` in its `pack.json`. A published version never changes.
+3. Build, from the folder of the game:
+
+   ```bash
+   godot --headless --path . --script tools/build_packs.gd -- ../hakawy-packs/packs ../hakawy-packs/dist
+   ```
+
+   The builder checks every name, number, picture and body, and stops if something is wrong.
+4. Try the difficulty, from the same folder:
+
+   ```bash
+   godot --headless --path . --script tools/balance.gd -- ../hakawy-packs/packs/alex
+   ```
+
+   This plays every night without the shop. To play the whole game from the first night, buying
+   things on the way, as a `good`, `middle` or `new` player:
+
+   ```bash
+   godot --headless --path . --script tools/balance.gd -- campaign ../hakawy-packs/packs new 1
+   ```
+
+5. Commit and push `packs/` and `dist/` together. The game reads `dist/` on the `main` branch, so a
+   pack is live as soon as it is pushed. Never delete or replace a zip that was pushed.
+
+## What is in a pack
+
+| File | What |
+|------|------|
+| `pack.json` | `id`, `version`, `title`, and `needs`: other packs with their lowest version |
+| `places.json` | places on the map |
+| `nights.json` | the nights: talk, choices, goal and shift |
+| `people.json`, `groups.json` | new people, and who comes together |
+| `drinks.json` | new drinks. `cup` is `glass`, `tall`, `cup`, `mug`, `shisha`, `plate`, `slice` or `bowl`; `color` is like `a8380e` |
+| `upgrades.json` | things for the shop: `name`, `note`, a price for each level, the `effect` of one level, and `look` if it can be seen in the café. `nights` says how many nights must be won before each level, `shelf` is `tools`, `menu` or `decor`, `adds` is a drink that guests order everywhere from then on, and `needs` are other things that must be bought first |
+| `art/upgrades/<id>` | icon of something in the shop |
+| `art/places/<id>_day`, `_night` | pictures of the street |
+| `art/people/<id>.person` and `.webp` | the 3D body and the portrait of a new person |
+| `art/drinks/<id>` | icon of a new drink |
+| `sound/<night>-<line>.mp3` | recorded lines |
+
+A pack adds things. It cannot change what another pack brought, and it holds no code.
+
+## Old and new games
+
+Every game has an engine level (`EngineInfo.LEVEL`). The builder finds the lowest level a pack
+needs from what the pack uses, and writes it into the pack. A player whose game is older keeps the
+newest version that still fits, so leave the old versions in `packs.json` and online.
+
+## People
+
+`tools/people` turns the sculpted people of the first game into `.person` files. It reads
+their data and runs none of the old code. `person_model.gd` in the game explains the format.
+
+```bash
+g++ -O2 -o tools/people/slim tools/people/slim.cpp
+```
+```bash
+python3 tools/people/decode.py <people.js> raw.pkl
+```
+```bash
+python3 tools/people/make_people.py raw.pkl <people.mjs> <output folder> nub,shaby 18000 7000
+```

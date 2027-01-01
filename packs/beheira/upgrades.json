@@ -1,0 +1,20 @@
+{
+	"make_batikh": {
+		"name": "عصير بطيخ",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
+		"shelf": "menu",
+		"adds": "batikh",
+		"prices": [7900],
+		"nights": [110],
+		"effect": {"tips": 1.01}
+	},
+	"sign": {
+		"name": "يافطة نيون",
+		"note": "تتشاف من آخر الشارع، وزباين أكتر تيجي",
+		"shelf": "decor",
+		"look": "sign",
+		"prices": [11000],
+		"nights": [115],
+		"effect": {"gap": 0.97}
+	}
+}

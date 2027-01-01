@@ -1,0 +1,6 @@
+{
+	"id": "gharbia",
+	"version": 1,
+	"title": "الغربية",
+	"needs": {"cairo": 1}
+}

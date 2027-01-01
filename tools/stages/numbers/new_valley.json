@@ -1,0 +1,98 @@
+{
+	"new_valley-01": {
+		"combo": 29,
+		"count": 9,
+		"happy": 82,
+		"income": 4476,
+		"patience": 0.282,
+		"reward": 1186
+	},
+	"new_valley-02": {
+		"combo": 27,
+		"count": 3,
+		"happy": 86,
+		"income": 4308,
+		"patience": 0.282,
+		"reward": 1036
+	},
+	"new_valley-03": {
+		"combo": 37,
+		"count": 78,
+		"happy": 87,
+		"income": 5877,
+		"patience": 0.282,
+		"reward": 1392
+	},
+	"new_valley-04": {
+		"combo": 28,
+		"count": 39,
+		"happy": 87,
+		"income": 3964,
+		"patience": 0.282,
+		"reward": 939
+	},
+	"new_valley-05": {
+		"combo": 25,
+		"count": 3150,
+		"happy": 77,
+		"income": 4924,
+		"patience": 0.282,
+		"reward": 1226
+	},
+	"new_valley-06": {
+		"combo": 27,
+		"count": 880,
+		"happy": 75,
+		"income": 4559,
+		"patience": 0.282,
+		"reward": 1011
+	},
+	"new_valley-07": {
+		"combo": 18,
+		"count": 1950,
+		"happy": 74,
+		"income": 3532,
+		"patience": 0.282,
+		"reward": 739
+	},
+	"new_valley-08": {
+		"combo": 32,
+		"count": 1,
+		"happy": 80,
+		"income": 4933,
+		"patience": 0.282,
+		"reward": 1311
+	},
+	"new_valley-09": {
+		"combo": 23,
+		"count": 740,
+		"happy": 78,
+		"income": 4160,
+		"patience": 0.308,
+		"reward": 851
+	},
+	"new_valley-10": {
+		"combo": 20,
+		"count": 16,
+		"happy": 74,
+		"income": 3245,
+		"patience": 0.282,
+		"reward": 664
+	},
+	"new_valley-11": {
+		"combo": 29,
+		"count": 1,
+		"happy": 78,
+		"income": 3794,
+		"patience": 0.282,
+		"reward": 904
+	},
+	"new_valley-12": {
+		"combo": 31,
+		"count": 63,
+		"happy": 78,
+		"income": 7114,
+		"patience": 0.282,
+		"reward": 1305
+	}
+}

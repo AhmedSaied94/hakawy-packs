@@ -1,0 +1,98 @@
+{
+	"north_sinai-01": {
+		"combo": 25,
+		"count": 9,
+		"happy": 83,
+		"income": 3186,
+		"patience": 0.337,
+		"reward": 841
+	},
+	"north_sinai-02": {
+		"combo": 18,
+		"count": 27,
+		"happy": 85,
+		"income": 1980,
+		"patience": 0.438,
+		"reward": 476
+	},
+	"north_sinai-03": {
+		"combo": 23,
+		"count": 4,
+		"happy": 74,
+		"income": 2601,
+		"patience": 0.282,
+		"reward": 597
+	},
+	"north_sinai-04": {
+		"combo": 24,
+		"count": 40,
+		"happy": 79,
+		"income": 2616,
+		"patience": 0.282,
+		"reward": 651
+	},
+	"north_sinai-05": {
+		"combo": 24,
+		"count": 15,
+		"happy": 77,
+		"income": 2220,
+		"patience": 0.368,
+		"reward": 541
+	},
+	"north_sinai-06": {
+		"combo": 24,
+		"count": 5,
+		"happy": 75,
+		"income": 2471,
+		"patience": 0.337,
+		"reward": 567
+	},
+	"north_sinai-07": {
+		"combo": 18,
+		"count": 2,
+		"happy": 67,
+		"income": 2051,
+		"patience": 0.308,
+		"reward": 497
+	},
+	"north_sinai-08": {
+		"combo": 23,
+		"count": 71,
+		"happy": 74,
+		"income": 3087,
+		"patience": 0.368,
+		"reward": 685
+	},
+	"north_sinai-09": {
+		"combo": 31,
+		"count": 2350,
+		"happy": 76,
+		"income": 3959,
+		"patience": 0.368,
+		"reward": 894
+	},
+	"north_sinai-10": {
+		"combo": 24,
+		"count": 320,
+		"happy": 70,
+		"income": 2983,
+		"patience": 0.368,
+		"reward": 585
+	},
+	"north_sinai-11": {
+		"combo": 22,
+		"count": 15,
+		"happy": 69,
+		"income": 2731,
+		"patience": 0.308,
+		"reward": 624
+	},
+	"north_sinai-12": {
+		"combo": 29,
+		"count": 730,
+		"happy": 77,
+		"income": 4821,
+		"patience": 0.368,
+		"reward": 964
+	}
+}

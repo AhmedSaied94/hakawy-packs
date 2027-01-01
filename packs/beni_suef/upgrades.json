@@ -1,0 +1,21 @@
+{
+	"make_zabado": {
+		"name": "زبادي خلاط",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 54 ج",
+		"shelf": "menu",
+		"adds": "zabado",
+		"prices": [11500],
+		"nights": [206],
+		"effect": {"tips": 1.01}
+	},
+	"make_omali": {
+		"name": "أم علي",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 74 ج",
+		"shelf": "menu",
+		"adds": "omali",
+		"prices": [11500],
+		"nights": [211],
+		"effect": {"tips": 1.01},
+		"needs": {"case": 2}
+	}
+}

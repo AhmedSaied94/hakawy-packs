@@ -1,0 +1,11 @@
+{
+	"make_cocktail": {
+		"name": "كوكتيل",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 84 ج",
+		"shelf": "menu",
+		"adds": "cocktail",
+		"prices": [9600],
+		"nights": [266],
+		"effect": {"tips": 1.01}
+	}
+}

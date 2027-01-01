@@ -1,0 +1,98 @@
+{
+	"ismailia-01": {
+		"combo": 27,
+		"count": 37,
+		"happy": 84,
+		"income": 2489,
+		"patience": 0.401,
+		"reward": 615
+	},
+	"ismailia-02": {
+		"combo": 25,
+		"count": 64,
+		"happy": 74,
+		"income": 2835,
+		"patience": 0.368,
+		"reward": 700
+	},
+	"ismailia-03": {
+		"combo": 24,
+		"count": 1250,
+		"happy": 76,
+		"income": 2413,
+		"patience": 0.368,
+		"reward": 528
+	},
+	"ismailia-04": {
+		"combo": 18,
+		"count": 3,
+		"happy": 66,
+		"income": 1820,
+		"patience": 0.282,
+		"reward": 481
+	},
+	"ismailia-05": {
+		"combo": 24,
+		"count": 4,
+		"happy": 73,
+		"income": 2005,
+		"patience": 0.368,
+		"reward": 495
+	},
+	"ismailia-06": {
+		"combo": 23,
+		"count": 34,
+		"happy": 74,
+		"income": 2325,
+		"patience": 0.368,
+		"reward": 525
+	},
+	"ismailia-07": {
+		"combo": 16,
+		"count": 3,
+		"happy": 62,
+		"income": 2293,
+		"patience": 0.337,
+		"reward": 535
+	},
+	"ismailia-08": {
+		"combo": 18,
+		"count": 1150,
+		"happy": 73,
+		"income": 2118,
+		"patience": 0.438,
+		"reward": 461
+	},
+	"ismailia-09": {
+		"combo": 30,
+		"count": 21,
+		"happy": 71,
+		"income": 3597,
+		"patience": 0.401,
+		"reward": 826
+	},
+	"ismailia-10": {
+		"combo": 18,
+		"count": 320,
+		"happy": 68,
+		"income": 2703,
+		"patience": 0.401,
+		"reward": 565
+	},
+	"ismailia-11": {
+		"combo": 23,
+		"count": 70,
+		"happy": 72,
+		"income": 2963,
+		"patience": 0.368,
+		"reward": 636
+	},
+	"ismailia-12": {
+		"combo": 27,
+		"count": 24,
+		"happy": 75,
+		"income": 3398,
+		"patience": 0.438,
+		"reward": 765
+	}
+}

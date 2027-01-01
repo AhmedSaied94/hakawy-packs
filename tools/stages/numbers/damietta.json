@@ -1,0 +1,98 @@
+{
+	"damietta-01": {
+		"combo": 25,
+		"count": 8,
+		"happy": 77,
+		"income": 2560,
+		"patience": 0.401,
+		"reward": 683
+	},
+	"damietta-02": {
+		"combo": 18,
+		"count": 26,
+		"happy": 81,
+		"income": 1793,
+		"patience": 0.438,
+		"reward": 431
+	},
+	"damietta-03": {
+		"combo": 33,
+		"count": 24,
+		"happy": 78,
+		"income": 3425,
+		"patience": 0.401,
+		"reward": 835
+	},
+	"damietta-04": {
+		"combo": 17,
+		"count": 26,
+		"happy": 71,
+		"income": 1639,
+		"patience": 0.308,
+		"reward": 411
+	},
+	"damietta-05": {
+		"combo": 22,
+		"count": 11,
+		"happy": 68,
+		"income": 3210,
+		"patience": 0.368,
+		"reward": 772
+	},
+	"damietta-06": {
+		"combo": 24,
+		"count": 250,
+		"happy": 76,
+		"income": 2237,
+		"patience": 0.401,
+		"reward": 463
+	},
+	"damietta-07": {
+		"combo": 25,
+		"count": 4,
+		"happy": 77,
+		"income": 2046,
+		"patience": 0.401,
+		"reward": 509
+	},
+	"damietta-08": {
+		"combo": 22,
+		"count": 15,
+		"happy": 73,
+		"income": 2424,
+		"patience": 0.401,
+		"reward": 538
+	},
+	"damietta-09": {
+		"combo": 15,
+		"count": 3,
+		"happy": 69,
+		"income": 2104,
+		"patience": 0.368,
+		"reward": 527
+	},
+	"damietta-10": {
+		"combo": 23,
+		"count": 69,
+		"happy": 72,
+		"income": 3309,
+		"patience": 0.438,
+		"reward": 692
+	},
+	"damietta-11": {
+		"combo": 15,
+		"count": 2,
+		"happy": 64,
+		"income": 2157,
+		"patience": 0.368,
+		"reward": 474
+	},
+	"damietta-12": {
+		"combo": 26,
+		"count": 2000,
+		"happy": 71,
+		"income": 3613,
+		"patience": 0.368,
+		"reward": 714
+	}
+}

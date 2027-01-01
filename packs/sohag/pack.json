@@ -1,0 +1,6 @@
+{
+	"id": "sohag",
+	"version": 1,
+	"title": "سوهاج",
+	"needs": {"cairo": 1}
+}

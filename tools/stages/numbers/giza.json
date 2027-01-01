@@ -1,0 +1,98 @@
+{
+	"giza-01": {
+		"combo": 21,
+		"count": 8,
+		"happy": 77,
+		"income": 1846,
+		"patience": 0.438,
+		"reward": 476
+	},
+	"giza-02": {
+		"combo": 28,
+		"count": 25,
+		"happy": 83,
+		"income": 2277,
+		"patience": 0.478,
+		"reward": 570
+	},
+	"giza-03": {
+		"combo": 21,
+		"count": 3,
+		"happy": 80,
+		"income": 1507,
+		"patience": 0.438,
+		"reward": 362
+	},
+	"giza-04": {
+		"combo": 19,
+		"count": 2,
+		"happy": 68,
+		"income": 1627,
+		"patience": 0.368,
+		"reward": 412
+	},
+	"giza-05": {
+		"combo": 21,
+		"count": 26,
+		"happy": 74,
+		"income": 1377,
+		"patience": 0.438,
+		"reward": 361
+	},
+	"giza-06": {
+		"combo": 30,
+		"count": 2,
+		"happy": 81,
+		"income": 2636,
+		"patience": 0.478,
+		"reward": 615
+	},
+	"giza-07": {
+		"combo": 14,
+		"count": 26,
+		"happy": 66,
+		"income": 1264,
+		"patience": 0.438,
+		"reward": 303
+	},
+	"giza-08": {
+		"combo": 23,
+		"count": 1000,
+		"happy": 72,
+		"income": 1621,
+		"patience": 0.438,
+		"reward": 391
+	},
+	"giza-09": {
+		"combo": 23,
+		"count": 11,
+		"happy": 66,
+		"income": 2188,
+		"patience": 0.478,
+		"reward": 516
+	},
+	"giza-10": {
+		"combo": 20,
+		"count": 145,
+		"happy": 69,
+		"income": 1686,
+		"patience": 0.521,
+		"reward": 344
+	},
+	"giza-11": {
+		"combo": 18,
+		"count": 14,
+		"happy": 69,
+		"income": 1474,
+		"patience": 0.478,
+		"reward": 315
+	},
+	"giza-12": {
+		"combo": 30,
+		"count": 64,
+		"happy": 73,
+		"income": 2733,
+		"patience": 0.478,
+		"reward": 572
+	}
+}

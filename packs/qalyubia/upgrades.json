@@ -1,0 +1,20 @@
+{
+	"make_portoqan": {
+		"name": "عصير برتقال",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 32 ج",
+		"shelf": "menu",
+		"adds": "portoqan",
+		"prices": [5000],
+		"nights": [38],
+		"effect": {"tips": 1.01}
+	},
+	"make_farawla": {
+		"name": "فراولة",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 38 ج",
+		"shelf": "menu",
+		"adds": "farawla",
+		"prices": [4400],
+		"nights": [43],
+		"effect": {"tips": 1.01}
+	}
+}

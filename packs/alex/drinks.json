@@ -1,0 +1,4 @@
+{
+	"kebda": {"name": "كبدة إسكندراني", "price": 40, "time": 3.0, "cup": "plate", "color": "7a3a22"},
+	"icecream": {"name": "آيس كريم", "price": 42, "time": 1.8, "cup": "bowl", "color": "f7d6e0"}
+}

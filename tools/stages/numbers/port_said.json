@@ -1,0 +1,98 @@
+{
+	"port_said-01": {
+		"combo": 25,
+		"count": 41,
+		"happy": 83,
+		"income": 2699,
+		"patience": 0.438,
+		"reward": 694
+	},
+	"port_said-02": {
+		"combo": 25,
+		"count": 490,
+		"happy": 76,
+		"income": 3018,
+		"patience": 0.401,
+		"reward": 769
+	},
+	"port_said-03": {
+		"combo": 18,
+		"count": 1100,
+		"happy": 74,
+		"income": 1825,
+		"patience": 0.368,
+		"reward": 432
+	},
+	"port_said-04": {
+		"combo": 23,
+		"count": 8,
+		"happy": 76,
+		"income": 2622,
+		"patience": 0.337,
+		"reward": 630
+	},
+	"port_said-05": {
+		"combo": 25,
+		"count": 16,
+		"happy": 77,
+		"income": 2397,
+		"patience": 0.401,
+		"reward": 605
+	},
+	"port_said-06": {
+		"combo": 28,
+		"count": 11,
+		"happy": 72,
+		"income": 3470,
+		"patience": 0.401,
+		"reward": 809
+	},
+	"port_said-07": {
+		"combo": 18,
+		"count": 3,
+		"happy": 70,
+		"income": 2383,
+		"patience": 0.371,
+		"reward": 565
+	},
+	"port_said-08": {
+		"combo": 24,
+		"count": 45,
+		"happy": 74,
+		"income": 2946,
+		"patience": 0.401,
+		"reward": 700
+	},
+	"port_said-09": {
+		"combo": 36,
+		"count": 67,
+		"happy": 77,
+		"income": 3531,
+		"patience": 0.438,
+		"reward": 811
+	},
+	"port_said-10": {
+		"combo": 15,
+		"count": 3,
+		"happy": 69,
+		"income": 1962,
+		"patience": 0.368,
+		"reward": 470
+	},
+	"port_said-11": {
+		"combo": 26,
+		"count": 420,
+		"happy": 73,
+		"income": 3121,
+		"patience": 0.368,
+		"reward": 675
+	},
+	"port_said-12": {
+		"combo": 26,
+		"count": 61,
+		"happy": 69,
+		"income": 3945,
+		"patience": 0.368,
+		"reward": 789
+	}
+}

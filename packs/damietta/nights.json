@@ -1,0 +1,466 @@
+[
+	{
+		"id": "damietta-01",
+		"place": "damietta",
+		"title": "صباح الخير يا دمياط",
+		"time": "day",
+		"talk": [
+			["n3", "لسه بنفتح، والناس واقفة على الباب! هي عرفت منين؟"],
+			["sup", "أنا اللي قلت لهم. عندنا الأوضة والمشبّك، ناقصكم إيه؟"],
+			["boss", "يبقى إنت أول زبون، وحسابك عندنا."],
+			["miser", "وأنا تاني زبون! حسابي عند مين؟"]
+		],
+		"question": "مين يدوق الأول؟",
+		"choices": [
+			{
+				"text": "دوّقهم ببلاش",
+				"note": "بتكلف 340 ج، والبقشيش يزيد 25%",
+				"reply": ["miser", "ببلاش؟ أنا هنا من امبارح!"],
+				"effect": {"cost": 340, "tips": 1.25}
+			},
+			{"text": "كله بحسابه", "note": "زيكا يركّز ويجري أسرع", "reply": ["waiter", "حاضر، بس عم قرني زعل."], "effect": {"speed": 0.12}}
+		],
+		"shop": "الموبيليا",
+		"reward": 700,
+		"goal": {"kind": "sell", "count": 8, "text": "خلّي دمياط تدوق لقمة القاضي: قدّم {orders} منها", "drink": "zalabia"},
+		"shift": {
+			"seconds": 90,
+			"tables": 3,
+			"gap": 3.31,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "zalabia", "zalabia", "zalabia", "shisha"],
+			"people": ["seller", "dj", "dither", "miser", "n2", "n6", "regular", "hurry", "sup"],
+			"events": [],
+			"combo": 25,
+			"happy": 77
+		}
+	},
+	{
+		"id": "damietta-02",
+		"place": "damietta",
+		"title": "ماتش دمياط",
+		"time": "night",
+		"talk": [
+			["n6", "فريق دمياط لاعب الليلة! حاجزين الترابيزات من الضهر!"],
+			["dither", "أنا مع دمياط.. ولا مع الضيوف؟ لأ، مع اللي يكسب."],
+			["boss", "الشارع كله هنا. زيكا، شدّ حيلك، النهارده زحمة بجد."],
+			["waiter", "أنا والشبشب جاهزين. لو جه جون، امسكوا الترابيزات!"]
+		],
+		"question": "نجهّز لإيه؟",
+		"choices": [
+			{"text": "كراسي زيادة على الرصيف", "note": "ترابيزة زيادة الليلة", "reply": ["waiter", "كرسي زيادة، يعني رجلين زيادة!"], "effect": {"tables": 1}},
+			{"text": "شاي قبل الصفارة", "note": "الناس تستنى أكتر", "reply": ["coal", "شاي قبل الصفارة، ومحدش يزعل."], "effect": {"patience": 1.15}}
+		],
+		"shop": "الحلواني",
+		"reward": 430,
+		"goal": {"kind": "serve", "count": 26, "text": "اخدم {orders} قبل صفارة النهاية"},
+		"shift": {
+			"seconds": 62,
+			"tables": 3,
+			"gap": 2.48,
+			"patience": 0.438,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "zalabia", "shisha"],
+			"people": ["regular", "seller", "n3", "dither", "hurry", "dj", "miser", "amthal", "sup"],
+			"events": [{"kind": "ball", "at": 22}, {"kind": "ball", "at": 39}],
+			"combo": 18,
+			"happy": 81
+		}
+	},
+	{
+		"id": "damietta-03",
+		"place": "damietta",
+		"title": "خميس دمياط",
+		"time": "night",
+		"talk": [
+			["dj", "الخميس في دمياط يعني سهر للصبح! أنا والكاسيت وصلنا!"],
+			["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
+			["coal", "الشيش كلها مولّعة، وأنا على قلبي."],
+			["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]
+		],
+		"question": "السهرة على إيه؟",
+		"choices": [
+			{
+				"text": "كوتشينة ودومينو",
+				"note": "الناس تستنى أكتر",
+				"reply": ["n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف."],
+				"effect": {"patience": 1.12}
+			},
+			{"text": "أغاني على الطلب", "note": "البقشيش يزيد 12%", "reply": ["dj", "الطلب بجنيه، والإعادة ببلاش!"], "effect": {"tips": 1.12}}
+		],
+		"shop": "السمّاك",
+		"reward": 850,
+		"goal": {"kind": "run", "count": 24, "text": "اخدم {tables} ورا بعض في السهرة"},
+		"shift": {
+			"seconds": 120,
+			"tables": 3,
+			"gap": 3.3,
+			"patience": 0.401,
+			"groups": 0.6,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.12,
+			"menu": ["tea", "coffee", "sahlab", "mint", "zalabia", "shisha"],
+			"people": ["n5", "n2", "n6", "n4", "miser", "n3", "n1", "hurry", "sup"],
+			"events": [{"kind": "ball", "at": 59}],
+			"combo": 33,
+			"happy": 78
+		}
+	},
+	{
+		"id": "damietta-04",
+		"place": "damietta",
+		"title": "رحلة المدرسة",
+		"time": "day",
+		"talk": [
+			["n6", "أبلة سهام جايبة المدرسة كلها رحلة عند اللسان! أتوبيس بحاله!"],
+			["boss", "عيال وعصير وجري.. زيكا، شيل أي حاجة بتتكسر."],
+			["waiter", "يبقى أشيل نفسي أول واحد."],
+			["n2", "أنا هقعّدهم. أنا مربّية تلاتة، والأتوبيس ده قد نص كريم."]
+		],
+		"question": "نستقبل العيال إزاي؟",
+		"choices": [
+			{
+				"text": "كل طلب وعليه بلالين",
+				"note": "بتكلف 190 ج، والناس تستنى أكتر",
+				"reply": ["n6", "بلالين! أنا عايز الحمرا!"],
+				"effect": {"cost": 190, "patience": 1.2}
+			},
+			{"text": "نظام وصفّ", "note": "زيكا أسرع 15%", "reply": ["n2", "اللي يقف في الصف ياخد الأول. وإنت كمان يا زيكا."], "effect": {"speed": 0.15}}
+		],
+		"shop": "الأويما",
+		"reward": 410,
+		"goal": {"kind": "serve", "count": 26, "text": "اخدم {orders} قبل ما الأتوبيس يمشي"},
+		"shift": {
+			"seconds": 62,
+			"tables": 3,
+			"gap": 2.48,
+			"patience": 0.308,
+			"groups": 0.6,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "lemon", "zalabia", "shisha"],
+			"people": ["regular", "n5", "n2", "n1", "amthal", "n6", "n3", "dither", "sup"],
+			"events": [{"kind": "ball", "at": 22}, {"kind": "bus", "at": 38}],
+			"combo": 17,
+			"happy": 71
+		}
+	},
+	{
+		"id": "damietta-05",
+		"place": "damietta",
+		"title": "ضيوف اللسان",
+		"time": "day",
+		"talk": [
+			["n4", "فيه أتوبيس سياح نزل عند اللسان، وكلهم عايزين يشربوا حاجة مصري!"],
+			["waiter", "ويلكم! شاي؟ تي؟ ليمون؟ ليموون؟"],
+			["dither", "أنا هترجم. هو عايز شاي.. لأ، هو بيسأل على الحمام."],
+			["boss", "الضيف لازم يمشي وهو بيضحك. دي سمعة بلد."]
+		],
+		"question": "نرحّب بالسياح إزاي؟",
+		"choices": [
+			{"text": "نعلّمهم كلمة عربي", "note": "الناس تستنى أكتر", "reply": ["waiter", "قولوا ورايا: كمان واحد!"], "effect": {"patience": 1.12}},
+			{"text": "زيكا يجري أسرع", "note": "زيكا أسرع 10%", "reply": ["waiter", "أنا كده هبقى سريع بالإنجليزي كمان."], "effect": {"speed": 0.1}}
+		],
+		"shop": "البقال",
+		"reward": 750,
+		"goal": {"kind": "sell", "count": 11, "text": "السياح عايزين لقمة القاضي: قدّم {orders} منها", "drink": "zalabia"},
+		"shift": {
+			"seconds": 95,
+			"tables": 4,
+			"gap": 3.79,
+			"patience": 0.368,
+			"groups": 0.92,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.1,
+			"menu": ["tea", "coffee", "lemon", "mint", "zalabia", "zalabia", "zalabia", "shisha"],
+			"people": ["n1", "regular", "n5", "n6", "amthal", "dither", "n2", "n4", "sup"],
+			"events": [{"kind": "cat", "at": 25}, {"kind": "coal", "at": 47}, {"kind": "bus", "at": 67}],
+			"combo": 22,
+			"happy": 68
+		}
+	},
+	{
+		"id": "damietta-06",
+		"place": "damietta",
+		"title": "سوق دمياط",
+		"time": "day",
+		"talk": [
+			["seller", "السوق نازل النهارده قدام القهوة! بضاعة وزباين وفلوس رايحة جاية."],
+			["miser", "فلوس رايحة؟ أنا أقعد أتفرج من بعيد."],
+			["boss", "التاجر يحب الشاي التقيل، ويحب الحساب الأخف. إحنا هنظبطهم."],
+			["waiter", "والبضاعة القديمة عندنا في المخزن، هنبيعها لهم!"]
+		],
+		"question": "نستفيد من السوق إزاي؟",
+		"choices": [
+			{"text": "نعمل عرض", "note": "زباين أكتر، وبقشيش أقل شوية", "reply": ["seller", "عرض وطلب! أنا اللي مخترعها."], "effect": {"gap": 0.9, "tips": 0.95}},
+			{"text": "نبيع بضاعة المخزن", "note": "مكافأة 370 ج لو كسبت", "reply": ["boss", "وأخيرًا نشوف حيطة المخزن."], "effect": {"bonus": 370}}
+		],
+		"shop": "المشبّك",
+		"reward": 460,
+		"goal": {"kind": "tips", "count": 250, "text": "التجار جيبهم مليان: اجمع {n} ج بقشيش"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.46,
+			"patience": 0.401,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "zalabia"],
+			"people": ["dither", "n5", "amthal", "n3", "n6", "seller", "dj", "miser", "sup"],
+			"events": [{"kind": "hawi", "at": 29}, {"kind": "ball", "at": 55}],
+			"combo": 24,
+			"happy": 76
+		}
+	},
+	{
+		"id": "damietta-07",
+		"place": "damietta",
+		"title": "كرسي الأسطى نجيب",
+		"time": "day",
+		"talk": [
+			["sup", "الكرسي ده بيعرج. تلاتة مللي من رجله الشمال. أنا مش هقعد عليه."],
+			["waiter", "أنا كمان بعرج تلاتة مللي، ومحدش صلّحني."],
+			["sup", "هات المنشار. هصلّح القهوة كلها، وإنتوا ظبّطوا لي الكوباية بالمللي."],
+			["boss", "اتفقنا يا أسطى: مللي قصاد مللي."]
+		],
+		"question": "الأسطى يصلّح إيه؟",
+		"choices": [
+			{
+				"text": "يعمل ترابيزة جديدة",
+				"note": "بتكلف 270 ج، وترابيزة زيادة الليلة",
+				"reply": ["sup", "دي هتعيش بعدنا كلنا. وبعد عم قرني كمان."],
+				"effect": {"cost": 270, "tables": 1}
+			},
+			{"text": "يظبط الكراسي", "note": "الناس تستنى أكتر", "reply": ["regular", "الله! أول كرسي ما يزقّنيش."], "effect": {"patience": 1.18}}
+		],
+		"shop": "المراكب",
+		"reward": 500,
+		"goal": {"kind": "perfect", "count": 4, "text": "صبّ {drinks} بالمللي"},
+		"shift": {
+			"seconds": 90,
+			"tables": 4,
+			"gap": 3.94,
+			"patience": 0.401,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.5,
+			"menu": ["tea", "coffee", "sahlab", "mint", "konafa", "shisha"],
+			"people": ["miser", "n4", "seller", "n3", "amthal", "hurry", "n2", "regular"],
+			"events": [{"kind": "cat", "at": 26}, {"kind": "ball", "at": 46}, {"kind": "goat", "at": 63}],
+			"vip": {"who": "sup", "after": 3, "perfect": true},
+			"combo": 25,
+			"happy": 77
+		}
+	},
+	{
+		"id": "damietta-08",
+		"place": "damietta",
+		"title": "ليلة الامتحانات",
+		"time": "night",
+		"talk": [
+			["n5", "الامتحان بكرة، وأنا فاتح الكتاب لأول مرة. طلع فيه صور!"],
+			["n4", "أنا عايزة قهوة تصحّي، وهدوء، وقلم، ودعوة."],
+			["amthal", "من ذاكر وجد، ومن شرب قهوة سهر."],
+			["boss", "الطلبة دول مالهمش في البقشيش، بس ليهم في الدعاء."]
+		],
+		"question": "نساعد الطلبة بإيه؟",
+		"choices": [
+			{"text": "قهوة على طول", "note": "زيكا أسرع 15%", "reply": ["waiter", "قهوة لترابيزة الكيميا! وليمون لترابيزة التاريخ!"], "effect": {"speed": 0.15}},
+			{"text": "نذاكر معاهم", "note": "الناس تستنى أكتر", "reply": ["n3", "سؤال: عاصمة دمياط إيه؟ .. أنا اللي بسأل!"], "effect": {"patience": 1.16}}
+		],
+		"shop": "الدهّان",
+		"reward": 550,
+		"goal": {"kind": "run", "count": 15, "text": "اخدم {tables} ورا بعض من غير ما حد يسرح"},
+		"shift": {
+			"seconds": 85,
+			"tables": 4,
+			"gap": 3.45,
+			"patience": 0.401,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "mint", "sahlab", "konafa", "shisha"],
+			"people": ["n5", "n4", "regular", "dj", "amthal", "hurry", "dither", "n1", "sup"],
+			"events": [{"kind": "dark", "at": 27}, {"kind": "coal", "at": 43}, {"kind": "cat", "at": 58}],
+			"combo": 22,
+			"happy": 73
+		}
+	},
+	{
+		"id": "damietta-09",
+		"place": "damietta",
+		"title": "الفحم رطب",
+		"time": "night",
+		"mood": "rain",
+		"talk": [
+			["coal", "يا معلمة، المطرة دخلت المخزن. الفحم كله بيعيّط."],
+			["boss", "وإنت بتقول لي دلوقتي؟ ده الناس على الباب!"],
+			["coal", "أنا هولّعه، بس كل شوية هيطفي. عايز حد يهفّ معايا."],
+			["waiter", "أنا بنفخ في الشوربة وبتبرد. تفتكر ينفع؟"]
+		],
+		"question": "نتصرف إزاي؟",
+		"choices": [
+			{
+				"text": "نشتري شكارة ناشفة",
+				"note": "بتكلف 320 ج، وطلب زيادة على النار",
+				"reply": ["seller", "ناشفة زي قلب عم قرني."],
+				"effect": {"cost": 320, "stoves": 1}
+			},
+			{
+				"text": "نصبّر الناس بحكاية",
+				"note": "الناس تستنى أكتر",
+				"reply": ["amthal", "عندي حكاية من أيام ما الفحم كان ألماظ."],
+				"effect": {"patience": 1.2}
+			}
+		],
+		"shop": "الجبنة",
+		"reward": 550,
+		"goal": {"kind": "lost", "count": 3, "text": "الفحم رطب. مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 90,
+			"tables": 5,
+			"gap": 3.93,
+			"patience": 0.368,
+			"groups": 0.35,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.45,
+			"menu": ["tea", "coffee", "mint", "lemon", "konafa", "shisha"],
+			"people": ["n3", "miser", "n1", "amthal", "n6", "n5", "hurry", "regular", "sup"],
+			"events": [{"kind": "coal", "at": 28}, {"kind": "coal", "at": 44}, {"kind": "hawi", "at": 65}],
+			"combo": 15,
+			"happy": 69
+		}
+	},
+	{
+		"id": "damietta-10",
+		"place": "damietta",
+		"title": "الحاوي عند اللسان",
+		"time": "day",
+		"talk": [
+			["hawi", "جلا جلا! الحاوي في دمياط! اللي يغمض عينه تفوته الدنيا!"],
+			["miser", "أنا فتحت عيني، ولقيت محفظتي في إيده. رجّعها!"],
+			["hawi", "دي لقيتها فاضية يا عم. أنا اللي حطيت فيها قرش."],
+			["boss", "اقعد يا حاوي، وفرّج الناس. بس الكوبايات تطلع زي ما دخلت."]
+		],
+		"question": "نتفق مع الحاوي؟",
+		"choices": [
+			{"text": "يلعب بين الترابيزات", "note": "البقشيش يزيد 25%", "reply": ["hawi", "وراك بيضة يا أستاذ! وراها كتكوت!"], "effect": {"tips": 1.25}},
+			{"text": "يلعب على الباب", "note": "زباين أكتر", "reply": ["waiter", "الناس داخلة تتفرج وناسية هي جاية ليه."], "effect": {"gap": 0.88}}
+		],
+		"shop": "الستايري",
+		"reward": 700,
+		"goal": {"kind": "joy", "count": 69, "text": "خلّي رضا الناس كلها فوق {n}%"},
+		"shift": {
+			"seconds": 95,
+			"tables": 5,
+			"gap": 3.93,
+			"patience": 0.438,
+			"groups": 0.5,
+			"rush": false,
+			"stoves": 1,
+			"perfect": 0.2,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "konafa", "shisha"],
+			"people": ["dj", "regular", "seller", "n4", "n6", "dither", "n1", "hurry", "sup"],
+			"events": [{"kind": "inspector", "at": 26}, {"kind": "hawi", "at": 49}, {"kind": "cat", "at": 68}],
+			"combo": 23,
+			"happy": 72
+		}
+	},
+	{
+		"id": "damietta-11",
+		"place": "damietta",
+		"title": "النور قطع عند اللسان",
+		"time": "night",
+		"mood": "dark",
+		"talk": [
+			["seller", "لمبات وكشافات! دمياط كلها هتضلّم الليلة، أنا بشمّها."],
+			["boss", "الناس بتحب الضلمة لو معاها شمعة وشاي سخن."],
+			["coal", "الفحم بينوّر لوحده، ماتقلقوش."],
+			["waiter", "المشبّك ده لو شبك في سنانك، يفضل معاك لحد دمياط الجديدة."]
+		],
+		"question": "نجهّز للضلمة؟",
+		"choices": [
+			{
+				"text": "نشتري كشافات",
+				"note": "بتكلف 250 ج، والضلمة ماتضايقش حد",
+				"reply": ["seller", "أحسن كشاف في البلد. بينوّر ساعة ويفكّر ساعة."],
+				"effect": {"torch": 1, "cost": 250}
+			},
+			{"text": "شمع على الترابيزات", "note": "الناس تستنى أكتر", "reply": ["n4", "شمع؟ دي بقت قعدة شاعرية!"], "effect": {"patience": 1.14}}
+		],
+		"shop": "العشّة",
+		"reward": 470,
+		"goal": {"kind": "lost", "count": 2, "text": "مايمشيش أكتر من {guests}"},
+		"shift": {
+			"seconds": 85,
+			"tables": 5,
+			"gap": 3.43,
+			"patience": 0.368,
+			"groups": 0.4,
+			"rush": true,
+			"stoves": 1,
+			"perfect": 0.05,
+			"menu": ["tea", "coffee", "sahlab", "lemon", "konafa", "shisha"],
+			"people": ["dj", "seller", "miser", "amthal", "n1", "n6", "n2", "n5", "sup"],
+			"events": [{"kind": "goat", "at": 27}, {"kind": "dark", "at": 43}, {"kind": "dark", "at": 60}],
+			"combo": 15,
+			"happy": 64
+		}
+	},
+	{
+		"id": "damietta-12",
+		"place": "damietta",
+		"title": "ليلة دمياط الكبيرة",
+		"time": "night",
+		"mood": "party",
+		"talk": [
+			["boss", "آخر ليلة لينا في دمياط. البلد كلها جاية تودّعنا."],
+			["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
+			["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."],
+			["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]
+		],
+		"question": "نودّعهم إزاي؟",
+		"choices": [
+			{
+				"text": "ضيافة على القهوة",
+				"note": "بتكلف 700 ج، والناس تستنى أكتر",
+				"reply": ["boss", "الكرم آخر حاجة بيفتكروها."],
+				"effect": {"cost": 700, "fame": 12, "patience": 1.12}
+			},
+			{"text": "ليلة شغل للآخر", "note": "مكافأة 950 ج لو كسبت", "reply": ["waiter", "للآخر يعني للآخر!"], "effect": {"bonus": 950}}
+		],
+		"shop": "اللسان",
+		"reward": 700,
+		"goal": {"kind": "money", "count": 2000, "text": "اجمع {n} ج في ليلة الوداع"},
+		"shift": {
+			"seconds": 100,
+			"tables": 5,
+			"gap": 2.45,
+			"patience": 0.368,
+			"groups": 0.72,
+			"rush": true,
+			"stoves": 2,
+			"perfect": 0.15,
+			"menu": ["tea", "coffee", "lemon", "sahlab", "konafa"],
+			"people": ["n2", "regular", "n5", "n1", "dj", "amthal", "n3", "seller", "sup"],
+			"events": [{"kind": "hawi", "at": 30}, {"kind": "dark", "at": 49}, {"kind": "drum", "at": 72}],
+			"combo": 26,
+			"happy": 71
+		}
+	}
+]

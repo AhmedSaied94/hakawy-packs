@@ -1,0 +1,21 @@
+{
+	"make_zalabia": {
+		"name": "لقمة القاضي",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 54 ج",
+		"shelf": "menu",
+		"adds": "zalabia",
+		"prices": [8200],
+		"nights": [122],
+		"effect": {"tips": 1.01}
+	},
+	"make_konafa": {
+		"name": "كنافة",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 66 ج",
+		"shelf": "menu",
+		"adds": "konafa",
+		"prices": [7600],
+		"nights": [127],
+		"effect": {"tips": 1.01},
+		"needs": {"case": 2}
+	}
+}

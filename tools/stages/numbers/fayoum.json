@@ -1,0 +1,98 @@
+{
+	"fayoum-01": {
+		"combo": 26,
+		"count": 8,
+		"happy": 77,
+		"income": 4233,
+		"patience": 0.337,
+		"reward": 1126
+	},
+	"fayoum-02": {
+		"combo": 17,
+		"count": 3,
+		"happy": 65,
+		"income": 2481,
+		"patience": 0.282,
+		"reward": 654
+	},
+	"fayoum-03": {
+		"combo": 25,
+		"count": 14,
+		"happy": 70,
+		"income": 3068,
+		"patience": 0.282,
+		"reward": 781
+	},
+	"fayoum-04": {
+		"combo": 24,
+		"count": 3,
+		"happy": 73,
+		"income": 2836,
+		"patience": 0.282,
+		"reward": 682
+	},
+	"fayoum-05": {
+		"combo": 25,
+		"count": 18,
+		"happy": 77,
+		"income": 2892,
+		"patience": 0.368,
+		"reward": 695
+	},
+	"fayoum-06": {
+		"combo": 19,
+		"count": 30,
+		"happy": 69,
+		"income": 2453,
+		"patience": 0.308,
+		"reward": 589
+	},
+	"fayoum-07": {
+		"combo": 25,
+		"count": 1850,
+		"happy": 74,
+		"income": 2965,
+		"patience": 0.368,
+		"reward": 710
+	},
+	"fayoum-08": {
+		"combo": 28,
+		"count": 12,
+		"happy": 75,
+		"income": 4876,
+		"patience": 0.337,
+		"reward": 1154
+	},
+	"fayoum-09": {
+		"combo": 18,
+		"count": 28,
+		"happy": 67,
+		"income": 2342,
+		"patience": 0.337,
+		"reward": 538
+	},
+	"fayoum-10": {
+		"combo": 24,
+		"count": 600,
+		"happy": 74,
+		"income": 4034,
+		"patience": 0.401,
+		"reward": 826
+	},
+	"fayoum-11": {
+		"combo": 31,
+		"count": 28,
+		"happy": 71,
+		"income": 5473,
+		"patience": 0.337,
+		"reward": 1120
+	},
+	"fayoum-12": {
+		"combo": 30,
+		"count": 2750,
+		"happy": 73,
+		"income": 5263,
+		"patience": 0.368,
+		"reward": 1018
+	}
+}

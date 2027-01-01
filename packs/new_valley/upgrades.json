@@ -1,0 +1,11 @@
+{
+	"make_tamr": {
+		"name": "تمر هندي",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 66 ج",
+		"shelf": "menu",
+		"adds": "tamr",
+		"prices": [9400],
+		"nights": [302],
+		"effect": {"tips": 1.01}
+	}
+}

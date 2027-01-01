@@ -1,0 +1,21 @@
+{
+	"make_kharoub": {
+		"name": "خروب",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 44 ج",
+		"shelf": "menu",
+		"adds": "kharoub",
+		"prices": [8700],
+		"nights": [158],
+		"effect": {"tips": 1.01}
+	},
+	"make_kofta": {
+		"name": "كفتة",
+		"note": "ينزل المنيو في كل محافظة، الطلب بـ 82 ج",
+		"shelf": "menu",
+		"adds": "kofta",
+		"prices": [9800],
+		"nights": [163],
+		"effect": {"tips": 1.01},
+		"needs": {"grill": 2}
+	}
+}

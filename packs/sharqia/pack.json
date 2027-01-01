@@ -1,0 +1,6 @@
+{
+	"id": "sharqia",
+	"version": 1,
+	"title": "الشرقية",
+	"needs": {"cairo": 1}
+}
