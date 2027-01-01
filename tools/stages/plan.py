@@ -6,6 +6,7 @@ Edit stories.py, own_nights.py, goods.py and shapes.py, run this, then tune.sh, 
 tune.sh plays the nights and writes what it measured into numbers/. The prices of the shop follow
 from those numbers, see prices.py.
 Cairo and Alexandria keep the words of their nights; only the numbers and goals change here.
+words/recorded.json has pairs of lines: what a story says, and what was recorded and is said instead.
 """
 import json
 import pathlib
@@ -54,16 +55,22 @@ def read(path, otherwise=None):
 class Planner:
     def __init__(self, game):
         self.cairo = game / "packs/cairo"
+        self.accounts = read(self.cairo / "accounts.json")
         self.measured = {}
         # Nights that only have numbers to start from.
         self.guessed = []
         for file in (HERE / "numbers").glob("*.json"):
             self.measured |= read(file)
-        self.prices = prices.find(arrivals(), self.incomes(), weights())
+        self.recorded = {tuple(said): heard for said, heard in read(HERE / "words/recorded.json")}
+        self.prices = prices.find(arrivals(), self.left_to_spend(), weights())
 
     def incomes(self):
         """What every night brings, in the order of the journey."""
         return [self._income(f"{place}-{spot + 1:02d}") for place in IDS for spot in range(12)]
+
+    def left_to_spend(self):
+        """The same, without what the accounts take."""
+        return [income - prices.running_costs(self.accounts, night, income) for night, income in enumerate(self.incomes())]
 
     def write_all(self):
         self._write_cairo()
@@ -92,7 +99,17 @@ class Planner:
         for key, start in (("combo", 8), ("happy", 80)):
             night["shift"][key] = found.get(key, start)
         night["shift"]["patience"] = found.get("patience", night["shift"]["patience"])
-        return night
+        return self._as_recorded(night)
+
+    def _as_recorded(self, value):
+        """The same with every line replaced that was recorded in other words."""
+        if isinstance(value, dict):
+            return {key: self._as_recorded(item) for key, item in value.items()}
+        if not isinstance(value, list):
+            return value
+        if len(value) == 2 and all(isinstance(item, str) for item in value):
+            return list(self.recorded.get(tuple(value), value))
+        return [self._as_recorded(item) for item in value]
 
     def _write_nights(self, place, order, nights):
         write(ONLINE / place / "nights.json", nights)
@@ -115,6 +132,8 @@ class Planner:
             shift["perfect"] = change["perfect"]
         if "events" in change:
             shift["events"] = [{"kind": kind, "at": at} for kind, at in change["events"]]
+        if "shows" in change:
+            shift["shows"] = [{"act": act, "at": at} for act, at in change["shows"]]
         shift["menu"] = shift["menu"] + change.get("menu", [])
         shift["people"] = shift["people"] + change.get("people", [])
         return self._finish({**night, "goal": dict(change.get("goal", night["goal"])), "shift": shift})
@@ -128,9 +147,12 @@ class Planner:
             for drink, (price, _) in recipes.items():
                 if drink in drinks:
                     drinks[drink]["price"] = price
+        for drink, facts in drinks.items():
+            facts["goods"] = self._goods_of(drink, facts["price"])
         write(self.cairo / "drinks.json", drinks)
         self.drinks = {key: drink["name"] for key, drink in drinks.items()} | {key: food[0] for key, food in goods.FOODS.items()}
-        write(self.cairo / "upgrades.json", self._tools() | self._recipes("cairo", 1))
+        # The stages of the café and the decoration of Cairo are written by hand, and stay.
+        write(self.cairo / "upgrades.json", read(self.cairo / "upgrades.json") | self._tools() | self._recipes("cairo", 1))
 
     # The shop
 
@@ -154,12 +176,21 @@ class Planner:
         write(ONLINE / place / "upgrades.json", upgrades)
         foods = {drink: dict(zip(("name", "price", "time", "cup", "color"), (goods.FOODS[drink][0], price, *goods.FOODS[drink][1:])))
                  for drink, (price, _) in goods.RECIPES[place].items() if drink in goods.FOODS}
+        for drink, facts in foods.items():
+            facts["goods"] = self._goods_of(drink, facts["price"])
         if foods:
             write(ONLINE / place / "drinks.json", foods)
 
+    def _goods_of(self, drink, price):
+        """What goes into one glass or plate of it."""
+        good = next(key for key, drinks in goods.MADE_OF.items() if drink in drinks.split())
+        return {good: max(1, round(price * goods.MAKING_SHARE / self.accounts["goods"][good]["price"]))}
+
     def _write_people(self, place):
         who, name, patience, tips = goods.LOCALS[place]
-        write(ONLINE / place / "people.json", {who: {"name": name, "patience": patience, "tips": tips}})
+        # Some are known from Cairo already.
+        if who not in goods.CAIRO_PEOPLE:
+            write(ONLINE / place / "people.json", {who: {"name": name, "patience": patience, "tips": tips}})
         write(ONLINE / place / "groups.json", [[who, "n1"], [who, "x3"], [who, "n2", "x5"], [who, "x2", "x6", "n3"]])
 
     # The places after them
@@ -184,6 +215,8 @@ class Planner:
         shift["events"] = shapes.events(kinds, kind, shift["seconds"], story["time"], order, spot, dice)
         if vip:
             shift["vip"] = vip
+        if "show" in story:
+            shift["shows"] = shapes.shows(story["show"], shift["events"], shift["seconds"])
         night = {"id": f"{place}-{spot + 1:02d}", "place": place, "title": self._fill(story["title"], words), "time": story["time"]}
         if "mood" in story:
             night["mood"] = story["mood"]

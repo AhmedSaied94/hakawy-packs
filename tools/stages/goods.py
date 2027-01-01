@@ -83,6 +83,16 @@ FOODS = {
 }
 FEMININE = {"kebda", "basbosa", "mokas", "mahal", "zalabia", "konafa", "kofta", "torta", "helba", "gawafa", "farawla", "cinn", "sobia", "mahwg"}
 
+# What everything is made of: an id of "goods" in accounts.json of Cairo to its drinks and dishes.
+MADE_OF = {
+    "tea": "tea mint karkade yansoon helba greent", "coffee": "coffee nescafe capp mahwg icecof",
+    "milk": "sahlab cinn sobia basbosa omali hotch rozlaban konafa zabado mahal zalabia fiteer", "coal": "shisha",
+    "fruit": "lemon mango tamr asab gawafa farawla kharoub erksous batikh portoqan moz roman cocktail",
+    "food": "hawawshi sogok kofta kebda shish farkha kebab", "nuts": "lebb termes feshar mokas", "sweets": "icecream torta",
+}
+# The part of its price that it costs to make something.
+MAKING_SHARE = 0.22
+
 # The guest who lives there. place: (id, name, patience, tips)
 LOCALS = {
     "alex": ("fol", "بتاعة الفل", 1.1, 1.0), "giza": ("star", "فايق نور", 0.9, 2.0), "qalyubia": ("veg", "بتاع الخضار", 1.1, 0.9),
@@ -101,4 +111,6 @@ BODIES = {"abdo": "beg"}
 CAIRO_PEOPLE = {
     "seha": dict(name="دكتورة نجلاء"), "hawi": dict(name="الحاوي", patience=1.2, tips=1.2),
     "samir": dict(name="سمير"), "awatef": dict(name="عواطف"),
+    # The landlord. He comes from Assiut, and is a guest there.
+    "awad": dict(name="الحاج عوض", patience=1.3, tips=1.4),
 }

@@ -1,7 +1,8 @@
 """What the things in the shop cost.
 
 Every price follows from what the nights bring, so that the money of a player is spent about
-as fast as it comes, and there is always something to save for.
+as fast as it comes, and there is always something to save for. What the accounts take goes off
+first.
 """
 
 # Part of the money that the shop should take.
@@ -12,6 +13,35 @@ AROUND = 7
 DEARER = 1.25
 # The first things must be within reach after the first night.
 FIRST_PRICES = {("slip", 0): 60, ("tray", 0): 90}
+
+
+# What the accounts cost, for a guess: drinks in a night, how many things use electricity or gas
+# after some nights, and the part of the income that goes into tea and sugar. tools/balance.gd of
+# the game prints what it really is.
+ORDERS = 50
+THINGS = (3, 0.06)
+STOCK_SHARE = 0.15
+# Every fourth rent costs half.
+RENT_SHARE = 0.875
+EVENINGS = 6
+
+
+def running_costs(accounts, night, income):
+    """What a night costs once the books are open: wages, a part of the rent, the bills, the stock."""
+    def grown(thing):
+        return thing["price"] + thing["each_night"] * night
+
+    def bill(facts):
+        used = THINGS[0] + THINGS[1] * night if "from" in facts else ORDERS
+        return grown(facts) * (1 + facts["each"] * used)
+
+    costs = {
+        "wages": sum(map(grown, accounts["workers"].values())),
+        "rent": grown(accounts["rent"]) / EVENINGS * RENT_SHARE,
+        "bills": sum(map(bill, accounts["bills"].values())),
+        "stock": income * STOCK_SHARE,
+    }
+    return sum(cost for chapter, cost in costs.items() if night >= accounts["chapters"][chapter]["after"])
 
 
 def nice(amount):

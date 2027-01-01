@@ -5,6 +5,7 @@ greeting, {joke1} and {joke2} two jokes, {local} the name of its own guest, {dri
 In goals, {of_it} agrees with the speciality, and {orders}, {n_goal}, {guests}, {tables} and {hits}
 are filled in by the game itself. "local" as a speaker is the guest from there. "since" is the first
 place that may have the story. The nights that belong to one place only are in own_nights.py.
+"show" is an act of Cairo that comes in and performs, see shows() in shapes.py.
 """
 
 FIRST = [
@@ -32,21 +33,21 @@ FIRST = [
 ]
 
 LAST = [
-    dict(key="last_a", title="ليلة {n} الكبيرة", time="night", mood="party", shape="crowd", events=["dark", "drum"],
+    dict(key="last_a", title="ليلة {n} الكبيرة", time="night", mood="party", shape="crowd", events=["dark", "drum"], show="singer",
          talk=[["boss", "آخر ليلة لينا في {n}. البلد كلها جاية تودّعنا."], ["regular", "هتوحشونا يا ولاد. القهوة دي بقت من أهل البلد."],
                ["waiter", "أنا عندي حاجة في عيني.. لأ مش دموع، دي بهارات."], ["coal", "يلا نختمها بليلة يحكوا عليها. وبعدها على المحافظة اللي بعدها!"]],
          question="نودّعهم إزاي؟",
          choices=[["ضيافة على القهوة", "بتكلف 60 ج، والناس تستنى أكتر", "boss", "الكرم آخر حاجة بيفتكروها.", dict(cost=60, fame=12, patience=1.12)],
                   ["ليلة شغل للآخر", "مكافأة 80 ج لو كسبت", "waiter", "للآخر يعني للآخر!", dict(bonus=80)]],
          goals=[("serve", "اخدم {orders} في ليلة الوداع"), ("money", "اجمع {n_goal} ج في ليلة الوداع")]),
-    dict(key="last_b", title="سهرة الوداع", time="night", mood="party", shape="long", events=["cat", "drum"],
+    dict(key="last_b", title="سهرة الوداع", time="night", mood="party", shape="long", events=["cat", "drum"], show="duffs",
          talk=[["local", "تمشوا إزاي؟ ده أنا لسه بتعلّم أسامي الكوبايات!"], ["boss", "القهوة هتفضل مفتوحة. إحنا بس رايحين نفتح أختها."],
                ["amthal", "اللي يشرب من إيد زيكا، لازم يرجع يشرب تاني."], ["waiter", "المثل ده لسه طالع حالًا، بس عجبني."]],
          question="السهرة على إيه؟",
          choices=[["على الطبلة", "البقشيش يزيد 35%، بس الناس أقل صبر", "dj", "أخيرًا حد طلب الطبلة!", dict(tips=1.35, patience=0.92)],
                   ["على الرواق", "الناس تستنى أكتر", "regular", "رواق.. كلمة حلوة في سني.", dict(patience=1.16)]],
          goals=[("tips", "الناس بتودّعكم: اجمع {n_goal} ج بقشيش"), ("joy", "خلّي رضا الناس كلها فوق {n_goal}%")]),
-    dict(key="last_c", title="{n} كلها على القهوة", time="night", mood="party", shape="crowd", events=["ball", "drum"],
+    dict(key="last_c", title="{n} كلها على القهوة", time="night", mood="party", shape="crowd", events=["ball", "drum"], show="cassette",
          talk=[["hurry", "أنا أجّلت مشواري عشان الليلة دي. وأنا عمري ما أجّلت مشوار!"], ["n4", "صوّرونا كلنا جنب {spot}، قبل ما تمشوا."],
                ["boss", "الصورة دي هتتعلّق على حيطة القهوة. ابتسم يا زيكا."], ["waiter", "أنا مبتسم من ساعة ما وصلنا، بس الصينية مغطّياني."]],
          question="آخر طلب على مين؟",
@@ -84,7 +85,7 @@ MIDDLE = [
          choices=[["ورد على الترابيزة", "بتكلف 30 ج، والسمعة تعلى", "guest", "ورد بلدي! الله على الذوق.", dict(cost=30, fame=6, patience=1.05)],
                   ["نهدّي القهوة", "الناس تستنى أكتر", "coal", "هسسس.. الست هتقول آه.", dict(patience=1.15)]],
          goals=[("vip", "بدرية ماتستناش أكتر من {n_goal} ثانية")]),
-    dict(key="wedding", title="فرح جنب {spot}", time="night", mood="party", shape="families", events=["drum"],
+    dict(key="wedding", title="فرح جنب {spot}", time="night", mood="party", shape="families", events=["drum"], show="singer",
          talk=[["groom", "فرحي الليلة جنب {spot}! والمعازيم كلهم هيعدّوا عليكم!"], ["bride", "هو قال لهم الشربات عندكم، من غير ما يسألكم."],
                ["boss", "ألف مبروك! الشربات علينا، والحساب عليكم."], ["waiter", "أنا هزفّ العريس، وأزفّ الطلبات في نفس الوقت."]],
          question="نهادي العريس بإيه؟",
@@ -105,14 +106,14 @@ MIDDLE = [
          choices=[["نعلّمهم كلمة عربي", "الناس تستنى أكتر", "waiter", "قولوا ورايا: كمان واحد!", dict(patience=1.12)],
                   ["زيكا يجري أسرع", "زيكا أسرع 10%", "waiter", "أنا كده هبقى سريع بالإنجليزي كمان.", dict(speed=0.1)]],
          goals=[("joy", "رضا الضيوف يوصل {n_goal}%"), ("sell", "السياح عايزين {drink}: قدّم {orders} {of_it}")]),
-    dict(key="thursday", title="خميس {n}", time="night", shape="long", events=["ball"],
+    dict(key="thursday", title="خميس {n}", time="night", shape="long", events=["ball"], show="cassette",
          talk=[["dj", "الخميس في {n} يعني سهر للصبح! أنا والكاسيت وصلنا!"], ["miser", "يعني هتدفعوا أكتر؟ أنا مروّح.. طب كوباية واحدة."],
                ["coal", "الشيش كلها مولّعة، وأنا على قلبي."], ["boss", "ليلة حلوة وطويلة. نشتغل على رواق ونكسب."]],
          question="السهرة على إيه؟",
          choices=[["كوتشينة ودومينو", "الناس تستنى أكتر", "n3", "أنا كسبت امبارح. وهكسب بكرة. النهارده مش عارف.", dict(patience=1.12)],
                   ["أغاني على الطلب", "البقشيش يزيد 12%", "dj", "الطلب بجنيه، والإعادة ببلاش!", dict(tips=1.12)]],
          goals=[("serve", "اخدم {orders} في سهرة الخميس"), ("run", "اخدم {tables} ورا بعض في السهرة"), ("money", "اجمع {n_goal} ج في سهرة الخميس")]),
-    dict(key="feast", title="{feast}", time="night", mood="party", shape="crowd", events=["cat", "drum"], lost_max=3,
+    dict(key="feast", title="{feast}", time="night", mood="party", shape="crowd", events=["cat", "drum"], show="duffs", lost_max=3,
          talk=[["amthal", "اللي مايحضرش {feast}، يبقى ماعاشش في {n}!"], ["waiter", "البلد كلها في الشارع! أنا عديت لحد مية وتهت."],
                ["boss", "أكبر زحمة في السنة. اللي يشتغل صح الليلة، اسمه يفضل العمر كله."], ["n3", "وحياتك يا معلمة، الحمص والشاي علينا كلنا!"]],
          question="نستعد للزحمة إزاي؟",

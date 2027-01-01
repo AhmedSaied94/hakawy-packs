@@ -19,6 +19,8 @@ SHAPES = {
     "crowd": dict(seconds=100, gap=0.75, patience=1.05, groups=0.72, rush=True, perfect=0.15),
 }
 GAP = (3.8, 2.4)
+# Seconds from the street to the rug before the counter.
+WALK_IN = 8
 PATIENCE = (0.95, 0.62)
 
 # Events that may come on top of those of the story: first place, times of day.
@@ -56,6 +58,13 @@ def events(kinds, goal_kind, seconds, time, order, spot, dice: random.Random):
     for kind in extra:
         story.insert(dice.randint(0, len(story)), kind)
     return _spread(story, 8, seconds - 8, dice)
+
+
+def shows(act, its_events, seconds):
+    """Whoever performs is there when the drum begins. Without a drum they come twice."""
+    drums = [event["at"] for event in its_events if event["kind"] == "drum"]
+    times = [max(2, drums[0] - WALK_IN)] if drums else [3, round(seconds * 0.58)]
+    return [{"act": act, "at": at} for at in times]
 
 
 def _spread(kinds, start, end, dice):
