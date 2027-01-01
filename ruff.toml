@@ -1,0 +1,3 @@
+[lint]
+# The nights are written as dict(title=..., goal=...), which reads better around Arabic words.
+extend-ignore = ["C408"]

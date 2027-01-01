@@ -1,9 +1,23 @@
-import sys,re,json,base64,zlib,pickle
-t=open(sys.argv[1]).read()
-i=t.index('PEOPLE={m:')+len('PEOPLE={m:')
-m,end=json.JSONDecoder().raw_decode(t[i:])
-z=re.match(r',z:"([^"]+)"',t[i+end:]).group(1)
-r=zlib.decompress(base64.b64decode(z),-15)
-pickle.dump((m,r),open(sys.argv[2],'wb'))
-print(len(m),'people, raw MB',round(len(r)/1e6,1))
-for k,e in m.items(): print(k,e['n'],e['i']//3,sorted(set(e)-{'a','n','i','J','sx'}))
+"""Takes the sculpted people out of the first game's people.js, without running it.
+
+    python3 decode.py <people.js> <raw.pkl>
+"""
+import base64
+import json
+import pathlib
+import pickle
+import re
+import sys
+import zlib
+
+START = "PEOPLE={m:"
+
+text = pathlib.Path(sys.argv[1]).read_text()
+start = text.index(START) + len(START)
+people, length = json.JSONDecoder().raw_decode(text[start:])
+packed = re.match(r',z:"([^"]+)"', text[start + length:]).group(1)
+raw = zlib.decompress(base64.b64decode(packed), -15)
+pathlib.Path(sys.argv[2]).write_bytes(pickle.dumps((people, raw)))
+print(len(people), "people, raw MB", round(len(raw) / 1e6, 1))
+for name, person in people.items():
+    print(name, person["n"], person["i"] // 3, sorted(set(person) - {"a", "n", "i", "J", "sx"}))

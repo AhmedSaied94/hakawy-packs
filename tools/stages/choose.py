@@ -1,5 +1,6 @@
 """Chooses the stories of a place, so that nothing comes back too soon."""
 import random
+from itertools import pairwise
 
 from own_nights import OWN
 from stories import FIRST, LAST, MIDDLE
@@ -51,7 +52,7 @@ class Chooser:
         kinds = [goal[0] for _, goal in nights]
         shapes = [story["shape"] for story, _ in nights]
         times = [story["time"] for story, _ in nights]
-        cost = 100 * sum(a == b for a, b in zip(kinds, kinds[1:])) + 4 * sum(a == b for a, b in zip(shapes, shapes[1:]))
+        cost = 100 * sum(a == b for a, b in pairwise(kinds)) + 4 * sum(a == b for a, b in pairwise(shapes))
         cost += 25 * sum(max(0, kinds.count(kind) - 2) for kind in set(kinds)) - 3 * len(set(kinds))
         cost += 3 * sum(a == b == c for a, b, c in zip(times, times[1:], times[2:]))
         cost += 5 * sum(self.last_goal.get(story["key"]) == goal[0] for story, goal in nights)

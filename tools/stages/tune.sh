@@ -8,6 +8,7 @@ shift
 mkdir -p "$here/numbers"
 # Old numbers must not pass for new ones if something goes wrong.
 for place in "$@"; do rm -f "$here/numbers/$place.json"; done
+# shellcheck disable=SC2016 # the inner shell fills these in
 printf '%s\n' "$@" | xargs -P 10 -I PLACE nice sh -c \
 	'godot --headless --path "$1" --script tools/tune.gd -- "$2/../../packs" "$2/numbers" PLACE 2>/dev/null | grep "^PLACE-"' tune "$game" "$here"
 for place in "$@"; do [ -f "$here/numbers/$place.json" ] || echo "FAILED: $place"; done
