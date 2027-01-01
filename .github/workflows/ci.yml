@@ -74,7 +74,7 @@ jobs:
         with:
           persist-credentials: false
           repository: AhmedSaied94/hakawy-game
-          ref: feat/game-engine
+          ref: main
           path: game
       - uses: ./game/.github/actions/setup-godot
       - name: Import the game
