@@ -61,6 +61,7 @@ and ends hard, and every place is a little harder than the one before.
 
 5. Commit and push `packs/` and `dist/` together. The game reads `dist/` on the `main` branch, so a
    pack is live as soon as it is pushed. Never delete or replace a zip that was pushed.
+   Push to another branch first: the checks on GitHub say if something is wrong.
 
 ## What is in a pack
 

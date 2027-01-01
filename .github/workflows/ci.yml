@@ -1,0 +1,96 @@
+name: CI
+
+# What is pushed to main reaches the players at once. So try a change on a branch first, and
+# bring it to main when it is green.
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# With a shell that is named, a command that fails inside a pipe fails the step.
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install ruff
+        run: pip install "ruff==0.17.8"
+      - name: Stage tools
+        run: ruff check tools
+      - name: Shell scripts
+        run: git ls-files -z '*.sh' | xargs -0 shellcheck
+
+  secrets:
+    name: Gitleaks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      VERSION: 8.30.1
+      SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --output "$RUNNER_TEMP/gitleaks.tar.gz" \
+            "https://github.com/gitleaks/gitleaks/releases/download/v$VERSION/gitleaks_${VERSION}_linux_x64.tar.gz"
+          echo "$SHA256  $RUNNER_TEMP/gitleaks.tar.gz" | sha256sum --check
+          tar --extract --gzip --file "$RUNNER_TEMP/gitleaks.tar.gz" --directory "$RUNNER_TEMP" gitleaks
+      - name: Look for secrets in every commit
+        run: '"$RUNNER_TEMP/gitleaks" git --redact --verbose .'
+
+  packs:
+    name: Packs
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          path: hakawy-packs
+      # The builder and its checks are part of the game.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          repository: AhmedSaied94/hakawy-game
+          ref: feat/game-engine
+          path: game
+      - uses: ./game/.github/actions/setup-godot
+      - name: Import the game
+        run: game/tools/import.sh
+      - name: Published files never change
+        run: hakawy-packs/tools/check_published.sh
+      - name: Every pack is right, and dist/ is up to date
+        run: |
+          godot --headless --path game --script tools/build_packs.gd -- "$PWD/hakawy-packs/packs" "$PWD/hakawy-packs/dist" 2>&1 | tee build.log
+          # After an error inside a script Godot goes on, and may still report success.
+          if grep --quiet ERROR build.log; then
+            exit 1
+          fi
+          changes="$(git -C hakawy-packs status --porcelain dist)"
+          if [[ -n "$changes" ]]; then
+            echo "dist/ is not what packs/ gives. Build it and commit it too:"
+            echo "$changes"
+            exit 1
+          fi
