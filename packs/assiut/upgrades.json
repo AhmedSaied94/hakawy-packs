@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 64 ج",
 		"shelf": "menu",
 		"adds": "roman",
-		"prices": [12500],
+		"prices": [7700],
 		"nights": [230],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 70 ج",
 		"shelf": "menu",
 		"adds": "hotch",
-		"prices": [13000],
+		"prices": [7800],
 		"nights": [235],
 		"effect": {"tips": 1.01}
 	}

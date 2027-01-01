@@ -1,4 +1,4 @@
 {
-	"hawawshi": {"name": "حواوشي", "price": 45, "time": 3.4, "cup": "plate", "color": "b8763a"},
-	"feshar": {"name": "فشار", "price": 30, "time": 1.6, "cup": "bowl", "color": "fff3cf"}
+	"hawawshi": {"name": "حواوشي", "price": 45, "time": 3.4, "cup": "plate", "color": "b8763a", "goods": {"food": 1}},
+	"feshar": {"name": "فشار", "price": 30, "time": 1.6, "cup": "bowl", "color": "fff3cf", "goods": {"nuts": 2}}
 }

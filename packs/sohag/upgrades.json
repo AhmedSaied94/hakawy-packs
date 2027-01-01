@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 84 ج",
 		"shelf": "menu",
 		"adds": "sogok",
-		"prices": [11500],
+		"prices": [7100],
 		"nights": [242],
 		"effect": {"tips": 1.01},
 		"needs": {"grill": 3}
@@ -14,7 +14,7 @@
 		"note": "القعدة تدفى، والزبون يطلب تاني",
 		"shelf": "decor",
 		"look": "rug",
-		"prices": [14500],
+		"prices": [8600],
 		"nights": [247],
 		"effect": {"rounds": 0.05}
 	}

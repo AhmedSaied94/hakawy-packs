@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 62 ج",
 		"shelf": "menu",
 		"adds": "karkade",
-		"prices": [13000],
+		"prices": [7900],
 		"nights": [278],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 64 ج",
 		"shelf": "menu",
 		"adds": "sobia",
-		"prices": [16000],
+		"prices": [9700],
 		"nights": [283],
 		"effect": {"tips": 1.01}
 	}

@@ -1,6 +1,6 @@
 {
 	"id": "matrouh",
-	"version": 1,
+	"version": 2,
 	"title": "مطروح",
-	"needs": {"cairo": 1}
+	"needs": {"cairo": 2}
 }

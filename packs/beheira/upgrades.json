@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
 		"shelf": "menu",
 		"adds": "batikh",
-		"prices": [7900],
+		"prices": [5200],
 		"nights": [110],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "تتشاف من آخر الشارع، وزباين أكتر تيجي",
 		"shelf": "decor",
 		"look": "sign",
-		"prices": [11000],
+		"prices": [7000],
 		"nights": [115],
 		"effect": {"gap": 0.97}
 	}

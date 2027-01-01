@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 80 ج",
 		"shelf": "menu",
 		"adds": "icecof",
-		"prices": [14000],
+		"prices": [8600],
 		"nights": [290],
 		"effect": {"tips": 1.01},
 		"needs": {"grind": 5}
@@ -14,7 +14,7 @@
 		"note": "صوت المية يروّق أي حد",
 		"shelf": "decor",
 		"look": "fountain",
-		"prices": [20000],
+		"prices": [12000],
 		"nights": [295],
 		"effect": {"patience": 1.05}
 	}

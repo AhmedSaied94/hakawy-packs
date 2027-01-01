@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 32 ج",
 		"shelf": "menu",
 		"adds": "portoqan",
-		"prices": [5000],
+		"prices": [3800],
 		"nights": [38],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 38 ج",
 		"shelf": "menu",
 		"adds": "farawla",
-		"prices": [4400],
+		"prices": [3100],
 		"nights": [43],
 		"effect": {"tips": 1.01}
 	}

@@ -1,6 +1,6 @@
 {
 	"id": "beheira",
-	"version": 1,
+	"version": 2,
 	"title": "البحيرة",
-	"needs": {"cairo": 1}
+	"needs": {"cairo": 2}
 }

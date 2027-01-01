@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 112 ج",
 		"shelf": "menu",
 		"adds": "farkha",
-		"prices": [9400],
+		"prices": [5800],
 		"nights": [194],
 		"effect": {"tips": 1.01},
 		"needs": {"grill": 2}
@@ -14,7 +14,7 @@
 		"note": "الرصيف ينوّر، والبقشيش يزيد",
 		"shelf": "decor",
 		"look": "lamps",
-		"prices": [15000],
+		"prices": [9600],
 		"nights": [199],
 		"effect": {"tips": 1.05}
 	}

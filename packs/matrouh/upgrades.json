@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 132 ج",
 		"shelf": "menu",
 		"adds": "kebab",
-		"prices": [16500],
+		"prices": [9900],
 		"nights": [314],
 		"effect": {"tips": 1.01},
 		"needs": {"grill": 3}
@@ -14,7 +14,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 52 ج",
 		"shelf": "menu",
 		"adds": "lebb",
-		"prices": [33000],
+		"prices": [20500],
 		"nights": [319],
 		"effect": {"tips": 1.01}
 	}

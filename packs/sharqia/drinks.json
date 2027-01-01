@@ -1,3 +1,3 @@
 {
-	"termes": {"name": "ترمس", "price": 34, "time": 1.3, "cup": "bowl", "color": "f0cf50"}
+	"termes": {"name": "ترمس", "price": 34, "time": 1.3, "cup": "bowl", "color": "f0cf50", "goods": {"nuts": 2}}
 }

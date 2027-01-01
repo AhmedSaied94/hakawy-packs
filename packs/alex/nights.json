@@ -202,7 +202,8 @@
 			"menu": ["lemon", "tea", "coffee", "shisha", "icecream"],
 			"people": ["n5", "n6", "dj", "dither", "n1", "n2", "regular", "hurry", "miser", "fol"],
 			"events": [{"kind": "drum", "at": 44}],
-			"vip": {"who": "n4", "after": 5, "drink": "lemon", "perfect": true}
+			"vip": {"who": "n4", "after": 5, "drink": "lemon", "perfect": true},
+			"shows": [{"act": "duffs", "at": 36}]
 		}
 	},
 	{
@@ -410,7 +411,8 @@
 			"menu": ["lemon", "mint", "tea", "coffee", "shisha", "icecream"],
 			"people": ["n1", "n2", "n3", "n4", "n5", "n6", "dj", "regular", "miser", "dither", "fol"],
 			"events": [{"kind": "drum", "at": 13}],
-			"vip": {"who": "groom", "after": 4, "drink": "lemon", "double": true}
+			"vip": {"who": "groom", "after": 4, "drink": "lemon", "double": true},
+			"shows": [{"act": "duffs", "at": 5}]
 		}
 	},
 	{
@@ -491,7 +493,8 @@
 			"menu": ["tea", "coffee", "mint", "shisha", "sahlab", "kebda", "icecream"],
 			"people": ["n3", "n1", "n2", "n4", "n5", "n6", "miser", "seller", "dj", "dither", "hurry", "fol"],
 			"events": [{"kind": "dark", "at": 26}, {"kind": "drum", "at": 60}],
-			"vip": {"who": "regular", "after": 4, "drink": "mint", "perfect": true}
+			"vip": {"who": "regular", "after": 4, "drink": "mint", "perfect": true},
+			"shows": [{"act": "duffs", "at": 52}]
 		}
 	}
 ]

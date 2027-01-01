@@ -1,6 +1,6 @@
 {
 	"id": "port_said",
-	"version": 1,
+	"version": 2,
 	"title": "بورسعيد",
-	"needs": {"cairo": 1}
+	"needs": {"cairo": 2}
 }

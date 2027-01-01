@@ -1,6 +1,6 @@
 {
 	"id": "giza",
-	"version": 1,
+	"version": 2,
 	"title": "الجيزة",
-	"needs": {"cairo": 1}
+	"needs": {"cairo": 2}
 }

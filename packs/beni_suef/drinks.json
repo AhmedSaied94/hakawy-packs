@@ -1,3 +1,3 @@
 {
-	"omali": {"name": "أم علي", "price": 74, "time": 3.4, "cup": "bowl", "color": "e8c890"}
+	"omali": {"name": "أم علي", "price": 74, "time": 3.4, "cup": "bowl", "color": "e8c890", "goods": {"milk": 4}}
 }

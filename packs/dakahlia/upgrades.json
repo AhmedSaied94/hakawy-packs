@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 62 ج",
 		"shelf": "menu",
 		"adds": "fiteer",
-		"prices": [8100],
+		"prices": [5500],
 		"nights": [86],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 48 ج",
 		"shelf": "menu",
 		"adds": "mahal",
-		"prices": [8100],
+		"prices": [5500],
 		"nights": [91],
 		"effect": {"tips": 1.01},
 		"needs": {"case": 2}

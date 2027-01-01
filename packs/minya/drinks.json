@@ -1,3 +1,3 @@
 {
-	"torta": {"name": "تورتة", "price": 80, "time": 1.8, "cup": "slice", "color": "f4a8b8"}
+	"torta": {"name": "تورتة", "price": 80, "time": 1.8, "cup": "slice", "color": "f4a8b8", "goods": {"sweets": 4}}
 }

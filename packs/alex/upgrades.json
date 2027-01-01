@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 40 ج",
 		"shelf": "menu",
 		"adds": "kebda",
-		"prices": [1600],
+		"prices": [1450],
 		"nights": [14],
 		"effect": {"tips": 1.01},
 		"needs": {"grill": 1}
@@ -14,7 +14,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 42 ج",
 		"shelf": "menu",
 		"adds": "icecream",
-		"prices": [2900],
+		"prices": [2600],
 		"nights": [19],
 		"effect": {"tips": 1.01},
 		"needs": {"case": 1}

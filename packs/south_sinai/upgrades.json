@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
 		"shelf": "menu",
 		"adds": "greent",
-		"prices": [11000],
+		"prices": [6800],
 		"nights": [182],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 90 ج",
 		"shelf": "menu",
 		"adds": "shish",
-		"prices": [9700],
+		"prices": [6000],
 		"nights": [187],
 		"effect": {"tips": 1.01},
 		"needs": {"grill": 2}

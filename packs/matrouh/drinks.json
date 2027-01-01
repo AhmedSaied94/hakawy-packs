@@ -1,4 +1,4 @@
 {
-	"kebab": {"name": "كباب", "price": 132, "time": 5.0, "cup": "plate", "color": "7a4428"},
-	"lebb": {"name": "لب", "price": 52, "time": 1.2, "cup": "bowl", "color": "e8dcc0"}
+	"kebab": {"name": "كباب", "price": 132, "time": 5.0, "cup": "plate", "color": "7a4428", "goods": {"food": 3}},
+	"lebb": {"name": "لب", "price": 52, "time": 1.2, "cup": "bowl", "color": "e8dcc0", "goods": {"nuts": 3}}
 }

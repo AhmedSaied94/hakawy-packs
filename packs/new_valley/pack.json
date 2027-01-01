@@ -1,6 +1,6 @@
 {
 	"id": "new_valley",
-	"version": 1,
+	"version": 2,
 	"title": "الوادي الجديد",
-	"needs": {"cairo": 1}
+	"needs": {"cairo": 2}
 }

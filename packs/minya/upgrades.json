@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 80 ج",
 		"shelf": "menu",
 		"adds": "torta",
-		"prices": [8700],
+		"prices": [5300],
 		"nights": [218],
 		"effect": {"tips": 1.01},
 		"needs": {"case": 3}

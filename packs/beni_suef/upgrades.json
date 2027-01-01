@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 54 ج",
 		"shelf": "menu",
 		"adds": "zabado",
-		"prices": [11500],
+		"prices": [7200],
 		"nights": [206],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 74 ج",
 		"shelf": "menu",
 		"adds": "omali",
-		"prices": [11500],
+		"prices": [6900],
 		"nights": [211],
 		"effect": {"tips": 1.01},
 		"needs": {"case": 2}

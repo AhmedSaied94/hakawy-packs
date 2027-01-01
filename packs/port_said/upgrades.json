@@ -4,7 +4,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 46 ج",
 		"shelf": "menu",
 		"adds": "nescafe",
-		"prices": [8100],
+		"prices": [5200],
 		"nights": [134],
 		"effect": {"tips": 1.01}
 	},
@@ -13,7 +13,7 @@
 		"note": "ينزل المنيو في كل محافظة، الطلب بـ 54 ج",
 		"shelf": "menu",
 		"adds": "capp",
-		"prices": [9800],
+		"prices": [6300],
 		"nights": [139],
 		"effect": {"tips": 1.01},
 		"needs": {"grind": 3}
