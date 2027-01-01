@@ -69,10 +69,13 @@ and ends hard, and every place is a little harder than the one before.
 |------|------|
 | `pack.json` | `id`, `version`, `title`, and `needs`: other packs with their lowest version |
 | `places.json` | places on the map |
-| `nights.json` | the nights: talk, choices, goal and shift |
+| `nights.json` | the nights: talk, choices, goal and shift. A choice may have `later`: after this many `nights`, somebody comes back to it with their `talk`, and brings or takes `money`, `fame` and guests (`street`, where less than nothing is good for the player) |
 | `people.json`, `groups.json` | new people, and who comes together |
 | `drinks.json` | new drinks. `cup` is `glass`, `tall`, `cup`, `mug`, `shisha`, `plate`, `slice` or `bowl`; `color` is like `a8380e` |
 | `upgrades.json` | things for the shop: `name`, `note`, a price for each level, the `effect` of one level, and `look` if it can be seen in the café. `nights` says how many nights must be won before each level, `shelf` is `tools`, `menu` or `decor`, `adds` is a drink that guests order everywhere from then on, and `needs` are other things that must be bought first |
+| `things.json` | decoration for the café: where each piece stands and the simple shapes it is made of |
+| `moves.json` | what the rival across the street does `after` so many won nights: `talk`, a `question` and two or three `choices`. An answer brings `money`, `fame` and `street` at once, and may have a `later` too. One answer must cost nothing |
+| `street.json`, `stages.json` | the rival himself, and the stages of the café. Only one pack can have each, and the game brings both |
 | `art/upgrades/<id>` | icon of something in the shop |
 | `art/places/<id>_day`, `_night` | pictures of the street |
 | `art/people/<id>.person` and `.webp` | the 3D body and the portrait of a new person |
