@@ -1,6 +1,6 @@
 {
 	"id": "beni_suef",
-	"version": 2,
+	"version": 3,
 	"title": "بني سويف",
 	"needs": {"cairo": 2}
 }

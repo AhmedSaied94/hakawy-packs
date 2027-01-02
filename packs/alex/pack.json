@@ -1,6 +1,6 @@
 {
 	"id": "alex",
-	"version": 2,
+	"version": 3,
 	"title": "إسكندرية",
 	"needs": {"cairo": 2}
 }

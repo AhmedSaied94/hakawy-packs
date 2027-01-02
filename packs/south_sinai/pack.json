@@ -1,6 +1,6 @@
 {
 	"id": "south_sinai",
-	"version": 2,
+	"version": 3,
 	"title": "جنوب سيناء",
 	"needs": {"cairo": 2}
 }

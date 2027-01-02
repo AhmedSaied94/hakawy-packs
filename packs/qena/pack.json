@@ -1,6 +1,6 @@
 {
 	"id": "qena",
-	"version": 2,
+	"version": 3,
 	"title": "قنا",
 	"needs": {"cairo": 2}
 }

@@ -36,9 +36,10 @@ def running_costs(accounts, night, income):
         return grown(facts) * (1 + facts["each"] * used)
 
     costs = {
-        "wages": sum(map(grown, accounts["workers"].values())),
+        # Who is hired later and the taxes came with chapters that were balanced with the prices as they are.
+        "wages": sum(grown(worker) for worker in accounts["workers"].values() if "job" not in worker),
         "rent": grown(accounts["rent"]) / EVENINGS * RENT_SHARE,
-        "bills": sum(map(bill, accounts["bills"].values())),
+        "bills": sum(bill(facts) for facts in accounts["bills"].values() if "of_sales" not in facts),
         "stock": income * STOCK_SHARE,
     }
     return sum(cost for chapter, cost in costs.items() if night >= accounts["chapters"][chapter]["after"])

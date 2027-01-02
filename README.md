@@ -14,6 +14,8 @@ Nights, recipes, goods and prices of all 27 places are written by `tools/stages`
 |------|------|
 | `stories.py` | nights that any place can have, and since which place |
 | `own_nights.py` | one night for each place that no other place has |
+| `scenes.py` | which night tells a recorded scene, and which scenes are small talk |
+| `take_scenes.py` | takes the recorded scenes from Hakawy-me into `words/scenes.json` |
 | `first_places.py`, `words/` | Cairo and Alexandria, which have their own words |
 | `places.py` | name, sight, food and jokes of each place |
 | `goods.py` | what the shop sells, where and when it comes, and who lives in each place |
@@ -76,7 +78,7 @@ and ends hard, and every place is a little harder than the one before.
 |------|------|
 | `pack.json` | `id`, `version`, `title`, and `needs`: other packs with their lowest version |
 | `places.json` | places on the map |
-| `nights.json` | the nights: talk, choices, goal and shift. The shift may have `shows`: acts that come in and perform in front of the counter, each `at` a second of the night. A guest who has an act of their own performs after their drink in any night. A choice may have `later`: after this many `nights`, somebody comes back to it with their `talk`, and brings or takes `money`, `fame` and guests (`street`, where less than nothing is good for the player) |
+| `nights.json` | the nights: talk, choices, goal and shift. The shift may have `shows`: acts that come in and perform in front of the counter, each `at` a second of the night. A guest who has an act of their own performs after their drink in any night. It may also have `chats`: a `talk` of two to four lines that guests say to each other, from a second `at` on, as soon as there is a quiet moment that is long enough. A choice may have `later`: after this many `nights`, somebody comes back to it with their `talk`, and brings or takes `money`, `fame` and guests (`street`, where less than nothing is good for the player) |
 | `people.json`, `groups.json` | new people, and who comes together |
 | `drinks.json` | new drinks. `cup` is `glass`, `tall`, `cup`, `mug`, `shisha`, `plate`, `slice` or `bowl`; `color` is like `a8380e`; `goods` is what one of it is made of, such as `{"tea": 1, "milk": 1}` with names from `accounts.json` |
 | `upgrades.json` | things for the shop: `name`, `note`, a price for each level, the `effect` of one level, and `look` if it can be seen in the café. `nights` says how many nights must be won before each level, `shelf` is `tools`, `menu` or `decor`, `adds` is a drink that guests order everywhere from then on, and `needs` are other things that must be bought first |
@@ -116,7 +118,9 @@ python3 tools/sounds/take_lines.py --missing ../Hakawy-me ../hakawy-packs/packs/
 ```
 
 `--missing` also lists what nobody recorded. `tools/stages/words/recorded.json` has the lines that the
-nights say in the recorded words, not in those of the stories.
+nights say in the recorded words, not in those of the stories. `words/scenes.json` has what was recorded
+about each place. Every line of it is used: in the talk before a night, in the two answers, or as small
+talk while the café is open. Do not change a word there, or the recording is not found anymore.
 
 ## Old and new games
 

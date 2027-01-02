@@ -1,6 +1,6 @@
 {
 	"id": "suez",
-	"version": 2,
+	"version": 3,
 	"title": "السويس",
 	"needs": {"cairo": 2}
 }

@@ -2,7 +2,7 @@
 
     python3 plan.py <folder of the game>
 
-Edit stories.py, own_nights.py, goods.py and shapes.py, run this, then tune.sh, then this again:
+Edit stories.py, own_nights.py, scenes.py, goods.py and shapes.py, run this, then tune.sh, then this again:
 tune.sh plays the nights and writes what it measured into numbers/. The prices of the shop follow
 from those numbers, see prices.py.
 Cairo and Alexandria keep the words of their nights; only the numbers and goals change here.
@@ -16,6 +16,7 @@ import sys
 
 import goods
 import prices
+import scenes
 import shapes
 from choose import Chooser
 from first_places import ALEX, CAIRO
@@ -77,7 +78,7 @@ class Planner:
         self._write_nights("alex", 2, self._kept_nights("alex", ONLINE / "alex", ALEX, 2))
         chooser = Chooser()
         for order, place in enumerate(IDS[2:], start=3):
-            self._write_nights(place, order, [self._story_night(place, order, spot, *pair) for spot, pair in enumerate(chooser.nights_of(place, order))])
+            self._write_nights(place, order, self._story_nights(place, order, chooser.nights_of(place, order)))
         for order, place in enumerate(IDS[1:], start=2):
             self._write_goods(place, order)
             self._write_people(place)
@@ -134,6 +135,8 @@ class Planner:
             shift["events"] = [{"kind": kind, "at": at} for kind, at in change["events"]]
         if "shows" in change:
             shift["shows"] = [{"act": act, "at": at} for act, at in change["shows"]]
+        if "chats" in change:
+            shift["chats"] = [{"at": at, "talk": scenes.SCENES[night["place"]]["banter"][number]} for at, number in change["chats"]]
         shift["menu"] = shift["menu"] + change.get("menu", [])
         shift["people"] = shift["people"] + change.get("people", [])
         return self._finish({**night, "goal": dict(change.get("goal", night["goal"])), "shift": shift})
@@ -195,12 +198,18 @@ class Planner:
 
     # The places after them
 
-    def _story_night(self, place, order, spot, story, goal):
+    def _story_nights(self, place, order, pairs):
+        told = scenes.told_by([story for story, _ in pairs])
+        nights = [self._story_night(place, order, spot, story, goal, told.get(story["key"])) for spot, (story, goal) in enumerate(pairs)]
+        scenes.add_small_talk(place, nights, told.values())
+        return nights
+
+    def _story_night(self, place, order, spot, story, goal, scene):
         number = (order - 1) * 12 + spot
         facts, dice = PLACES[place], random.Random(number)
         special = list(goods.RECIPES[place])
         drink = special[min(spot // 6, len(special) - 1)]
-        words = self._words(place, facts, drink)
+        words = self._words(place, facts, drink) | ({"{scene}": scenes.SCENES[place][scene]["title"]} if scene else {})
         kind, sentence = goal
         shift = shapes.shift(story["shape"], number, spot)
         if kind == "perfect":
@@ -217,10 +226,12 @@ class Planner:
             shift["vip"] = vip
         if "show" in story:
             shift["shows"] = shapes.shows(story["show"], shift["events"], shift["seconds"])
-        night = {"id": f"{place}-{spot + 1:02d}", "place": place, "title": self._fill(story["title"], words), "time": story["time"]}
+        night = {"id": f"{place}-{spot + 1:02d}", "place": place, "title": self._fill(story["title"], words),
+            "time": story.get("light", story["time"])}
         if "mood" in story:
             night["mood"] = story["mood"]
-        night |= {"talk": [[who if speaker == "local" else speaker, self._fill(line, words)] for speaker, line in story["talk"]],
+        talk = scenes.talk_of(story, place, scene)
+        night |= {"talk": [[who if speaker == "local" else speaker, self._fill(line, words)] for speaker, line in talk],
             "question": self._fill(story["question"], words), "choices": [self._choice(choice, night["id"], who, words) for choice in story["choices"]],
             "shop": facts["shops"][spot], "reward": 0, "goal": {"kind": kind, "count": 0, "text": self._goal_text(sentence, words)}, "shift": shift}
         if kind == "sell":

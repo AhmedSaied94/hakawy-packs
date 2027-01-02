@@ -1,6 +1,6 @@
 {
 	"id": "kafr_elsheikh",
-	"version": 2,
+	"version": 3,
 	"title": "كفر الشيخ",
 	"needs": {"cairo": 2}
 }

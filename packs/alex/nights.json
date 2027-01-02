@@ -116,7 +116,8 @@
 			"happy": 80,
 			"menu": ["lemon", "lemon", "tea", "coffee", "shisha", "kebda"],
 			"people": ["hurry", "n1", "n2", "n4", "n5", "n6", "miser", "dither", "regular", "fol"],
-			"events": [{"kind": "ball", "at": 22}, {"kind": "ball", "at": 54}]
+			"events": [{"kind": "ball", "at": 22}, {"kind": "ball", "at": 54}],
+			"chats": [{"at": 38, "talk": [["n2", "قلت للعيال بلاش البحر، رجعوا لي بشوال رمل."], ["n1", "افرشيه وخلاص، مصيّف ببلاش."]]}]
 		}
 	},
 	{
@@ -156,7 +157,8 @@
 			"happy": 68,
 			"menu": ["sahlab", "tea", "coffee", "mint", "shisha", "kebda"],
 			"people": ["n3", "n1", "n2", "miser", "regular", "n5", "hurry", "seller", "n6", "fol"],
-			"events": [{"kind": "dark", "at": 18}, {"kind": "dark", "at": 50}]
+			"events": [{"kind": "dark", "at": 18}, {"kind": "dark", "at": 50}],
+			"chats": [{"at": 32, "talk": [["n3", "البحر النهارده زعلان."], ["waiter", "حد كلّمه؟"]]}]
 		}
 	},
 	{
@@ -452,7 +454,8 @@
 			"happy": 70,
 			"menu": ["tea", "coffee", "lemon", "shisha", "mint", "kebda", "icecream"],
 			"people": ["dither", "hurry", "n1", "n2", "n3", "n4", "n5", "n6", "miser", "seller", "regular", "fol"],
-			"events": [{"kind": "ball", "at": 26}, {"kind": "cat", "at": 56}]
+			"events": [{"kind": "ball", "at": 26}, {"kind": "cat", "at": 56}],
+			"chats": [{"at": 40, "talk": [["n5", "المكروباص هنا اسمه مشروع، والمشروع عمره ما خلص."], ["n4", "زي مشروع تخرّجي بالظبط."]]}]
 		}
 	},
 	{

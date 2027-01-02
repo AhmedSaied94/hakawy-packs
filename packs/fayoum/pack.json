@@ -1,6 +1,6 @@
 {
 	"id": "fayoum",
-	"version": 2,
+	"version": 3,
 	"title": "الفيوم",
 	"needs": {"cairo": 2}
 }

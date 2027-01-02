@@ -1,6 +1,6 @@
 {
 	"id": "qalyubia",
-	"version": 2,
+	"version": 3,
 	"title": "القليوبية",
 	"needs": {"cairo": 2}
 }
